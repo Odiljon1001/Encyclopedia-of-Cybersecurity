@@ -170,3 +170,4 @@ Burger menyudagi «Amaliyot» → «Testlar»: mavzuni tanlaysiz (Protokollar, F
 - **Planshet/telefon (<1024px)**: burger `MenuDrawer` va pastki `BottomNav`; kontent ostidagi bo‘sh joy `lg` gacha qoldiriladi.
 - Panel faqat desktopda render qilinadi (`useMediaQuery`), shuning uchun DOMda takroriy havolalar yo‘q.
 - Ranglar va mavzu (`index.css` tokenlari), logotip (`ShieldCheck`) o‘zgarmagan.
+"# Encyclopedia-of-Cybersecurity" 
