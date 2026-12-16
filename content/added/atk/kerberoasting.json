@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "kerberoasting",
+      "section": "atk",
+      "n": "Kerberoasting",
+      "yr": "2014",
+      "t": "Zaiflik va ekspluat",
+      "davr": "2014 — hozirgacha",
+      "ta": "Active Directory’da xizmat hisoblari uchun Kerberos chiptalarini so‘rab, ularning parolini oflayn tanlash hujumi.",
+      "tas": "Har qanday domen foydalanuvchisi xizmat hisobi uchun chipta so‘rashi mumkin. Chipta xizmat hisobi parolining xeshi bilan shifrlangani uchun uni oflayn tanlab, parolni topish mumkin.",
+      "kel": "2014-yilda Tim Medin DerbyCon konferensiyasida taqdim etgan.",
+      "mua": "Tim Medin (tadqiqotchi).",
+      "zai": "Xizmat hisoblarida zaif parollar va eski shifrlash turlari (RC4).",
+      "mex": "Hujumchi domen hisobi bilan SPN’li hisoblarning chiptalarini oladi va hashcat kabi vositada tanlaydi. Aniqlansa, hisob ko‘pincha yuqori huquqli bo‘ladi.",
+      "oqi": "Xizmat hisobi, ko‘pincha domen administratori huquqi olinadi.",
+      "re": "Real hujumlarda ransomware guruhlari domenni egallashda ko‘p ishlatadi.",
+      "hi": "Xizmat hisoblari uchun uzun (25+ belgi) parollar yoki gMSA; AES shifrlashni majburlash; SPN’li hisoblarni auditlash; keraksiz chipta so‘rovlarini monitoring qilish",
+      "so": "Pass-the-Hash va Golden Ticket bilan bir oilada.",
+      "L": "K"
+    }
+  ]
+}

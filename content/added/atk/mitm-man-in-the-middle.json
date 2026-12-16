@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "mitm-man-in-the-middle",
+      "section": "atk",
+      "n": "MITM (Man-in-the-Middle)",
+      "yr": "1990-yillar",
+      "t": "Zaiflik va ekspluat",
+      "davr": "Tarmoqlar paydo bo‘lgandan beri",
+      "ta": "Hujumchi ikki tomon orasiga kirib, ular o‘rtasidagi aloqani yashirincha tinglaydi yoki o‘zgartiradi.",
+      "tas": "Hujumchi o‘zini server sifatida mijozga, mijoz sifatida serverga ko‘rsatadi. Trafik hujumchi orqali o‘tadi, tomonlar esa bevosita ulanganiga ishonadi.",
+      "kel": "Tushuncha kriptografiyada Diffie-Hellman kalit almashinuvi muhokamasi bilan paydo bo‘lgan.",
+      "mua": "Hujumlar sinfi.",
+      "zai": "Shifrlanmagan yoki tekshirilmagan kanal; soxta Wi-Fi, ARP/DNS soxtalashtirish, noto‘g‘ri sertifikatni qabul qilish.",
+      "mex": "Usullar: ARP spoofing, DNS spoofing, ochiq Wi-Fi’da soxta nuqta, soxta TLS sertifikat. Shifrlanmagan HTTP trafikda ma’lumot ochiq ko‘rinadi.",
+      "oqi": "Parol, cookie, xabarlarning o‘g‘irlanishi; trafikka zararli kod qo‘shilishi.",
+      "re": "2011-yilda DigiNotar sertifikat markazi buzilib, Eron foydalanuvchilariga qarshi soxta Google sertifikatlari chiqarilgan (bu bazada alohida mavzu).",
+      "hi": "HTTPS va HSTS; sertifikat tekshiruvi; ochiq Wi-Fi’da VPN; ARP inspection (DAI); DNSSEC; sertifikat pinning",
+      "so": "Sessiyani o‘g‘irlash (session hijacking) MITM natijasi bo‘lishi mumkin.",
+      "L": "M"
+    }
+  ]
+}

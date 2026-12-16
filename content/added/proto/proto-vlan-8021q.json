@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-vlan-8021q",
+      "section": "proto",
+      "cat": "Lokal tarmoq (kanal qatlami)",
+      "n": "VLAN va 802.1Q — tarmoqni mantiqiy bo‘lish",
+      "yr": "1998",
+      "ta": "Bitta jismoniy tarmoqni bir nechta alohida mantiqiy tarmoqqa bo‘lish texnologiyasi. 802.1Q kadrga VLAN ID yorlig‘ini qo‘shadi.",
+      "odd": "Bitta uyda alohida eshikli xonalar: umumiy bino, lekin har xona alohida.",
+      "kim": "IEEE 802.1Q standarti",
+      "qan": "Switch portlari VLAN’larga biriktiriladi. Trunk port bir nechta VLAN trafigini yorliq bilan o‘tkazadi. VLAN’lar orasida aloqa router yoki L3 switch orqali bo‘ladi.",
+      "qay": "Korporativ tarmoq: xodimlar, serverlar, mehmonlar va IP-kameralar uchun alohida VLAN.",
+      "afz": "Trafikni ajratish; broadcast’ni kamaytirish; xavfsizlik siyosatini oson qo‘llash.",
+      "kam": "Noto‘g‘ri sozlansa, VLAN hopping (double tagging) hujumi mumkin; VLAN o‘zi to‘liq xavfsizlik emas.",
+      "mis": "Mehmon Wi-Fi’ni alohida VLAN’ga qo‘yib, uni ichki serverlardan ajratish.",
+      "sv": [
+        "VLAN nima uchun xavfsizlikda foydali?",
+        "U tarmoqni mantiqiy bo‘laklarga ajratadi, shuning uchun bir bo‘lakdagi muammo yoki hujum boshqasiga oson o‘tmaydi."
+      ],
+      "qat": "Kanal (L2)"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "watering-hole",
+      "section": "atk",
+      "n": "Watering Hole (Suv ichish joyi hujumi)",
+      "yr": "2012",
+      "t": "Zaiflik va ekspluat",
+      "davr": "2000-yillar — hozirgacha",
+      "ta": "Maqsadli guruh tez-tez tashrif buyuradigan veb-saytni buzib, uni zararlash va tashrif buyuruvchilarni zararlantirish.",
+      "tas": "Hujumchi nishon guruh (masalan, bir sohadagi mutaxassislar) qaysi saytlarga kirishini aniqlaydi, shu saytni buzadi va unga zararli kod joylaydi.",
+      "kel": "Atama yirtqich hayvonning suv ichish joyida o‘ljani kutishiga o‘xshatilgan.",
+      "mua": "Asosan davlat qo‘llab-quvvatlaydigan guruhlar.",
+      "zai": "Brauzer va plaginlardagi zaifliklar, ishonchli saytning himoyasi zaifligi.",
+      "mex": "Tashrif buyuruvchining brauzeri yangilanmagan bo‘lsa, sahifadan zararli kod yuklanib, qurilma zararlanadi. Odatda faqat tanlangan IP yoki foydalanuvchiga ko‘rsatiladi.",
+      "oqi": "Aniq tashkilotlarga kirish, josuslik.",
+      "re": "2012-yil dekabrida Council on Foreign Relations sayti buzilib, Internet Explorer zaifligidan foydalangan hujumga ishlatilgan.",
+      "hi": "Brauzer va plaginlarni yangilash; brauzerni izolyatsiya qilish; zaifliklarni tez tuzatish; EDR; sayt mulkdorlari uchun veb-ilovani himoya qilish",
+      "so": "Supply chain hujumi bilan o‘xshash: ishonchli manba orqali hujum.",
+      "L": "W"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fund-windows-security-basics",
+      "section": "fund",
+      "cat": "Asosiy tushunchalar",
+      "n": "Windows xavfsizligi asoslari",
+      "yr": "Hozirgacha",
+      "ta": "Windows’ni himoya qilish: yangilanishlar, Microsoft Defender, BitLocker, UAC, oddiy foydalanuvchi hisobi va firewall.",
+      "odd": "Uy eshigiga qulf, signalizatsiya va qo‘riqchini birgalikda o‘rnatish.",
+      "kim": "Microsoft Security Baselines va CIS Benchmarks",
+      "qan": "Windows Update tuzatmalarni o‘rnatadi; Defender virus va xavfni aniqlaydi; BitLocker diskni shifrlaydi; UAC administrator amallarini tasdiqlatadi; Windows Defender Firewall trafikni nazorat qiladi.",
+      "qay": "Ofis va uy kompyuterlari.",
+      "afz": "Ko‘p himoya tizim ichida tayyor; markazlashgan boshqaruv (Group Policy, Intune).",
+      "kam": "Foydalanuvchilar ogohlantirishlarni ko‘pincha beparvo qabul qiladi; eski versiyalar yangilanmaydi.",
+      "mis": "BitLocker yoqilgan noutbuk o‘g‘irlansa ham diskdagi ma’lumot o‘qilmaydi.",
+      "sv": [
+        "BitLocker nimadan himoya qiladi?",
+        "Qurilma yo‘qolsa yoki o‘g‘irlansa, disk ma’lumotini ruxsatsiz o‘qishdan."
+      ]
+    }
+  ]
+}

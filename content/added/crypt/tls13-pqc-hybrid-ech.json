@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "tls13-pqc-hybrid-ech",
+      "section": "crypt",
+      "cat": "Protokollar",
+      "yr": "2024",
+      "n": "TLS 1.3 Post-Quantum Hybrid (X25519MLKEM768) va ECH",
+      "ta": "Kelajakdagi kvant kompyuterlari hujumidan himoyalovchi gibrid kalit almashinuvi hamda TLS ulanish boshidagi domen nomini (SNI) yashiruvchi ECH texnologiyasi.",
+      "qan": "Handshake jarayonida klassik elliptik egri chiziq (X25519) va post-kvant panjara algoritmi (ML-KEM-768 / Kyber) birgalikda sessiya kalitini hosil qiladi. Encrypted Client Hello (ECH) esa ochiq matnda uzatiladigan SNI maydonini shifrlab, tarmoq kuzatuvchilaridan foydalanuvchi qaysi saytga kirayotganini yashiradi.",
+      "qay": "Zamonaviy brauzerlar (Chrome, Firefox, Edge), Cloudflare, OpenSSL 3.5+, bank API’lari va yuqori maxfiylik talab etiladigan veb-xizmatlarda qo‘llaniladi.",
+      "afz": "«Hozir yig‘ib ol, keyinroq deshifrla» (Harvest Now, Decrypt Later) kvant hujumlaridan himoyalaydi va SNI metadata sizishini bartaraf etadi.",
+      "kam": "ClientHello paketi hajmi ~1.2 KB ga kattalashadi, bu esa eskirgan middlebox va noto‘g‘ri sozlangan firewalllarda paket bo‘linishi muammosini keltirib chiqarishi mumkin.",
+      "mis": "Foydalanuvchi HTTPS saytga ulanganda Wireshark trafikda ochiq SNI domen nomini ham, kvant kompyuteri buza oladigan klassik kalit almashinuvini ham ko‘ra olmaydi.",
+      "sv": [
+        "TLS 1.3 da ECH (Encrypted Client Hello) qaysi maxfiylik muammosini hal qiladi?",
+        "TLS ulanish boshida ochiq matnda uzatiladigan SNI (Server Name Indication — tashrif buyurilayotgan domen nomi) maydonini shifrlaydi."
+      ]
+    }
+  ]
+}

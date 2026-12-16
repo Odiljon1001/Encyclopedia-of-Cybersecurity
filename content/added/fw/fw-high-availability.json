@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fw-high-availability",
+      "section": "fw",
+      "cat": "Joylashuvi va arxitektura",
+      "n": "Firewall High Availability (HA) va failover",
+      "yr": "2000-yillar",
+      "ta": "Ikki va undan ortiq firewall juftligi: biri ishdan chiqsa, ikkinchisi avtomatik ishni davom ettiradi. Himoya yagona nuqtadagi nosozlik tufayli uzilmaydi.",
+      "odd": "Asosiy va zaxira qo‘riqchi: biri charchasa, ikkinchisi darrov o‘rnini oladi.",
+      "kim": "Barcha yirik firewall ishlab chiqaruvchilarida mavjud (Active/Passive va Active/Active)",
+      "qan": "Qurilmalar o‘zaro «heartbeat» orqali aloqada bo‘ladi va ulanish jadvalini sinxronlaydi. Nosozlikda zaxira qurilma virtual IP’ni oladi.",
+      "qay": "Bank, provayder, korporativ chegara.",
+      "afz": "Uzluksiz ishlash; texnik xizmat vaqtida uzilishsiz yangilash.",
+      "kam": "Narxi yuqori; sinxron konfiguratsiya zarur; noto‘g‘ri sozlansa «split-brain» xavfi.",
+      "mis": "Firewall yangilanayotganda zaxira qurilma trafikni o‘tkazib turadi.",
+      "sv": [
+        "Active/Passive HA rejimida zaxira firewall qachon ishlaydi?",
+        "Asosiy qurilma ishdan chiqqanda, u avtomatik trafikni o‘z zimmasiga oladi."
+      ],
+      "qat": "Arxitektura"
+    }
+  ]
+}

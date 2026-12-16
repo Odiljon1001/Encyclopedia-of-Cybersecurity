@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "pass-the-hash",
+      "section": "atk",
+      "n": "Pass-the-Hash",
+      "yr": "1997",
+      "t": "Zaiflik va ekspluat",
+      "davr": "1997 — hozirgacha",
+      "ta": "Windows tarmog‘ida parolning o‘zini bilmasdan, uning xeshini o‘g‘irlab, shu xesh bilan boshqa tizimlarga kirish hujumi.",
+      "tas": "NTLM autentifikatsiyasida parol xeshi o‘zi kirish uchun yetarli. Hujumchi xotiradan xeshni olib, boshqa kompyuterga xuddi parol kabi taqdim etadi.",
+      "kel": "Usul 1997-yilda Paul Ashton tomonidan tasvirlangan; Mimikatz (2011) uni ommalashtirgan.",
+      "mua": "Paul Ashton (usul), Benjamin Delpy (Mimikatz muallifi).",
+      "zai": "NTLM protokoli va xeshning xotirada saqlanishi.",
+      "mex": "Hujumchi bitta kompyuterda administratorlik huquqiga ega bo‘lgach, LSASS xotirasidan xeshlarni oladi va tarmoq bo‘ylab yon harakat (lateral movement) qiladi.",
+      "oqi": "Domen administratori huquqigacha ko‘tarilish, butun tarmoqning buzilishi.",
+      "re": "NotPetya (2017) kabi hujumlar tarmoqda tarqalish uchun hisob ma’lumotlarini o‘g‘irlash usullaridan foydalangan.",
+      "hi": "Credential Guard; NTLM’ni o‘chirish yoki cheklash; administrator hisoblarini bo‘lish (tiering); LAPS; LSASS himoyasi; EDR",
+      "so": "Kerberoasting va Golden Ticket — Kerberos’ga qarshi o‘xshash usullar.",
+      "L": "P"
+    }
+  ]
+}

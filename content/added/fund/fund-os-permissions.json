@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fund-os-permissions",
+      "section": "fund",
+      "cat": "Asosiy tushunchalar",
+      "n": "Operatsion tizim: jarayonlar, huquqlar va foydalanuvchilar",
+      "yr": "1970-yillar",
+      "ta": "OS dasturlarni (jarayon) boshqaradi va resurslarga kirishni foydalanuvchi huquqlari bilan cheklaydi. Xavfsizlik huquqlarni to‘g‘ri berishga asoslanadi.",
+      "odd": "Ofisdagi kalit tizimi: har kim faqat o‘z xonasiga kira oladi.",
+      "kim": "Unix va Windows xavfsizlik modellari",
+      "qan": "Linux’da fayllar uchun egasi, guruh va boshqalar huquqlari (r, w, x) mavjud; root — eng yuqori hisob. Windows’da ACL va UAC administrator huquqlarini so‘rab beradi. Jarayon o‘z foydalanuvchisining huquqi bilan ishlaydi.",
+      "qay": "Barcha kompyuter va serverlar.",
+      "afz": "Ruxsat berilgan amallar chegaralanadi; xato yoki hujumning zarari kamayadi.",
+      "kam": "Haddan tashqari huquq (masalan, hammaga administrator) hujum yuzasini oshiradi.",
+      "mis": "Oddiy hisob bilan ishlash zararli dasturning tizim fayllarini o‘zgartirishiga to‘sqinlik qiladi.",
+      "sv": [
+        "Nima uchun kundalik ishda administrator hisobidan foydalanmaslik kerak?",
+        "Zararli dastur yoki xato shu foydalanuvchi huquqi bilan ishlaydi; oddiy hisobda zarar chegaralangan bo‘ladi."
+      ]
+    }
+  ]
+}

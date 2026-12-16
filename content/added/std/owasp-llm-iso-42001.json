@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "owasp-llm-iso-42001",
+      "section": "std",
+      "cat": "Texnik ramkalar",
+      "yr": "2023",
+      "n": "OWASP Top 10 for LLM va ISO/IEC 42001",
+      "ta": "Sun’iy intellekt va katta til modellari (LLM) xavfsizligini ta’minlash bo‘yicha yetakchi texnik zaifliklar ro‘yxati hamda xalqaro AI boshqaruv tizimi standarti.",
+      "qan": "OWASP Top 10 for LLM ilovalardagi eng kritik 10 ta xavfni (LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM06 Excessive Agency va b.) tasniflaydi va himoya choralarini beradi. ISO/IEC 42001 esa tashkilotlarda AI tizimlarini xavfsiz, shaffof va etik jihatdan to‘g‘ri ishlab chiqish hamda boshqarish (AIMS) talablarini belgilaydi.",
+      "qay": "AI asosidagi veb-ilovalar, korporativ chatbotlar, avtomatlashtirilgan qaror qabul qilish tizimlari auditi va xavfsizlik sertifikatsiyasida qo‘llaniladi.",
+      "afz": "AI tizimlari uchun aniq xavf modeli beradi; an’anaviy veb-xavfsizlik (OWASP Web Top 10) qamrab ololmaydigan LLM zaifliklarini yopadi.",
+      "kam": "AI texnologiyalari juda tez rivojlanayotgani sababli hujum vektorlari standart yangilanishidan tezroq o‘zgarib turadi.",
+      "mis": "Kompaniya ichki RAG chatbotini ishga tushirishdan oldin uni OWASP LLM Top 10 bo‘yicha pentestdan o‘tkazadi va ma’lumotlar boshqaruvini ISO/IEC 42001 asosida hujjatlashtiradi.",
+      "sv": [
+        "Nega an’anaviy OWASP Web Top 10 AI ilovalarni himoyalash uchun yetarli emas?",
+        "Chunki LLM tizimlarida SQL Injection o‘rniga Prompt Injection, ma’lumotlar bazasi o‘rniga esa model konteksti va o‘qitish ma’lumotlari orqali sizish kabi o‘ziga xos zaifliklar mavjud."
+      ]
+    }
+  ]
+}

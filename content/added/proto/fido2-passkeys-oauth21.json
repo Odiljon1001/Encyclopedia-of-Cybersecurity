@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fido2-passkeys-oauth21",
+      "section": "proto",
+      "cat": "Xavfsizlik va masofaviy kirish",
+      "yr": "2023",
+      "n": "FIDO2 / WebAuthn (Passkeys) va OAuth 2.1",
+      "ta": "Parolsiz kriptografik autentifikatsiya (Passkeys) hamda zamonaviy ilovalar uchun kuchaytirilgan avtorizatsiya protokoli (OAuth 2.1 — hozircha IETF loyihasi, hali yakuniy standart emas).",
+      "qan": "FIDO2/WebAuthn foydalanuvchi qurilmasidagi Secure Enclave/TPM ichida har bir sayt domeni (RP ID) uchun alohida asimmetrik kalit juftligini yaratadi va kirishda challenge’ni ECDSA/Ed25519 bilan imzolaydi. OAuth 2.1 (hozircha IETF loyihasi: hali yakuniy RFC emas) esa OAuth 2.0 ning eng yaxshi amaliyotlarini jamlaydi: xavfsiz bo‘lmagan Implicit flow’ni olib tashlaydi va avtorizatsiya kodi oqimida PKCE (Proof Key for Code Exchange) ni majburiy qiladi.",
+      "qay": "Google, Apple, Microsoft hisoblari, bank ilovalari, GitHub va zamonaviy SaaS platformalarda asosiy autentifikatsiya standarti sifatida qo‘llaniladi.",
+      "afz": "Phishingga juda chidamli (kalit faqat haqiqiy domen bilan ishlaydi) va server bazasi buzilsa ham parol sizib chiqmaydi, chunki serverda parol saqlanmaydi, faqat ochiq kalit turadi.",
+      "kam": "Foydalanuvchi barcha qurilmalarini yo‘qotganda hisobni tiklash (account recovery) jarayonini puxta loyihalash talab etiladi. Phishingga chidamli bo‘lsa ham, mutlaq himoya emas: qurilma yoki hisobni tiklash jarayoni, zararli dastur yoki sessiya tokenlarini o‘g‘irlash xavfi qoladi.",
+      "mis": "Xodim soxta phishing havolaga kirsa ham, brauzer domen mos kelmagani sababli Passkey imzosini umuman yubormaydi.",
+      "sv": [
+        "Nega FIDO2 Passkeys phishing saytlarga qarshi juda yaxshi himoya beradi?",
+        "Chunki kriptografik imzo brauzer tomonidan haqiqiy domen nomiga (Origin/RP ID) bog‘lab yaratiladi va soxta domenda ishlamaydi. Biroq bu mutlaq himoya emas: qurilmani yoki hisobni tiklash jarayoni hamda zararli dastur xavf bo‘lib qoladi."
+      ],
+      "odd": "Parol o‘rniga qurilmangizda maxfiy kalit saqlanadi. Sayt «o‘zingizmisiz?» deb so‘raydi, qurilma esa faqat haqiqiy sayt uchun imzo beradi. Soxta sayt bu imzoni ola olmaydi."
+    }
+  ]
+}

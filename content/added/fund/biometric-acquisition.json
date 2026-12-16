@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "biometric-acquisition",
+      "section": "fund",
+      "cat": "Jarayonlar va boshqaruv",
+      "n": "Biometrik autentifikatsiya (Ko‘z, Barmoq, Harakat, Ovoz)",
+      "ta": "Fiziologik (kamalak parda, barmoq izi) va xulq-atvor (ovoz, yurish, klaviatura dinamikasi) belgilarini olish, liveness-tekshiruv va soxtalashtirishdan himoyalash.",
+      "qan": "Sensor (NIR kamera, ultratovushli/sig‘imli skaner, mikrofon, IMU) xom signalni qabul qiladi, shovqinni filtrlaydi va matematik vektor (IrisCode, minutiae, MFCC/x-vector) ajratib oladi. Tiriklikni tekshirish (ISO/IEC 30107 Liveness Detection) bosma rasm, silikon nusxa yoki deepfake ovozni bloklaydi.",
+      "qay": "Smartfonlarni qulfdan chiqarish (FIDO2/Passkeys), bank tizimlari, chegara nazorati (e-Passport) va Zero Trust uzluksiz autentifikatsiyada qo‘llaniladi.",
+      "mis": "Qualcomm 3D Sonic ultratovushli barmoq skaneri teri osti relyefini o‘lchaydi; bank call-markazlari esa suhbat davomida ovoz x-vector shablonini tekshiradi.",
+      "sv": [
+        "Nega barmoq izi va ko‘z skanerlarida Liveness Detection (tiriklikni tekshirish) majburiy?",
+        "Chunki yuqori sifatli rasm, silikon qolip yoki neyron ovoz kloni (deepfake) statik tekshiruvni osongina aldashi mumkin."
+      ]
+    }
+  ]
+}

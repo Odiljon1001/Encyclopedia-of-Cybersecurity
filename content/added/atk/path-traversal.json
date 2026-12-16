@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "path-traversal",
+      "section": "atk",
+      "n": "Path Traversal (Directory Traversal)",
+      "yr": "2021",
+      "t": "Zaiflik va ekspluat",
+      "davr": "Hozirgacha",
+      "ta": "Fayl yo‘lidagi «../» ketma-ketligi yordamida veb-ilova ruxsat bergan papkadan tashqaridagi fayllarni o‘qish.",
+      "tas": "Ilova fayl nomini foydalanuvchidan olib, tekshirmay diskdan o‘qisa, hujumchi «../../etc/passwd» kabi yo‘l kiritib tizim fayllarini ko‘radi.",
+      "kel": "Hujumlar sinfi, OWASP Top 10 da kirish nazoratining buzilishi toifasiga kiradi.",
+      "mua": "Hujumlar sinfi.",
+      "zai": "Fayl yo‘lini normallashtirmaslik va ruxsat etilgan papkani tekshirmaslik.",
+      "mex": "So‘rovda fayl nomi parametrida yuqoriga chiquvchi yo‘l yuboriladi; ba’zan URL kodlash (%2e%2e%2f) bilan filtrlar aldanadi.",
+      "oqi": "Konfiguratsiya, kalit va parol fayllarining o‘qilishi; ba’zan kod bajarilishi.",
+      "re": "2021-yilda Apache HTTP Server 2.4.49 dagi CVE-2021-41773 zaifligi fayllarni o‘qish va ayrim sharoitda kod bajarishga olib kelgan.",
+      "hi": "Foydalanuvchidan fayl yo‘li olmaslik, ID bo‘yicha xarita ishlatish; yo‘lni normallashtirib, ruxsat etilgan papkada ekanini tekshirish; veb-serverni yangilash; minimal fayl huquqlari",
+      "so": "Command injection bilan birga «Injection va kirish nazorati» oilasi.",
+      "L": "P"
+    }
+  ]
+}

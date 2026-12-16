@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "shadow-ai-data-leakage",
+      "section": "atk",
+      "n": "Shadow AI va LLM orqali ma’lumot sizishi",
+      "yr": "2023",
+      "t": "Ma’lumot sizishi",
+      "davr": "2023 — hozirgacha",
+      "ta": "Xodimlarning tashkilot xavfsizlik nazoratisiz ommaviy AI xizmatlariga maxfiy kod, kalit va ichki hujjatlarni kiritishi natijasida yuzaga keladigan ma’lumot sizishi.",
+      "tas": "Dasturchilar, tahlilchilar yoki menejerlar ishni tezlashtirish maqsadida kompaniyaning tijorat siri, mijozlar bazasi yoki .env fayllarini Zero Data Retention (ZDR) kafolati bo‘lmagan bepul AI chatlariga yuklaydi.",
+      "kel": "Tashkilotda rasmiy AI siyosati va korporativ (Enterprise) AI vositalarining yo‘qligi hamda DLP nazoratining sustligi.",
+      "mua": "Barcha sohadagi korxonalar, davlat tashkilotlari, banklar va IT kompaniyalar.",
+      "zai": "OWASP LLM02 (Sensitive Information Disclosure) va nazoratsiz Cloud/SaaS (Shadow IT).",
+      "mex": "Xodim maxfiy matnni ommaviy AI veb-interfeysiga nusxalaydi. Provayder ma’lumotlarni bulutda saqlaydi va RLHF/Fine-tuning jarayonida modelni qayta o‘qitishda ishlatishi mumkin, natijada ma’lumotlar tashkilot nazoratidan chiqib ketadi.",
+      "oqi": "Intellektual mulk va manba kodining yo‘qotilishi, API kalitlarning fosh bo‘lishi, GDPR hamda «Shaxsga doir ma’lumotlar to‘g‘risida»gi qonun talablarining buzilishi.",
+      "re": "Yuklangan sekret va parollarni darhol bekor qilish, xodimlar bilan insident tahlili o‘tkazish va provayder sozlamalarida ma’lumotlar tarixini o‘chirish.",
+      "hi": "DPA va ZDR shartnomasiga ega Enterprise AI yoki lokal (on-premise) LLM joriy etish; brauzer/proksi darajasida AI-DLP filtrlari o‘rnatish; xodimlarni o‘qitish.",
+      "so": "OWASP LLM02 / NIST AI RMF",
+      "L": "S"
+    }
+  ]
+}

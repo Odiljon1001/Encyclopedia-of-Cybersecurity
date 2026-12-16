@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "privilege-escalation",
+      "section": "atk",
+      "n": "Privilege Escalation (Huquqlarni oshirish)",
+      "yr": "2016",
+      "t": "Zaiflik va ekspluat",
+      "davr": "Hozirgacha",
+      "ta": "Tizimga cheklangan huquq bilan kirgan hujumchi yoki dastur zaiflik orqali administrator yoki root darajasiga chiqishi.",
+      "tas": "Oddiy foydalanuvchi hisobi bilan kirilgach, hujumchi tizimdagi xato yoki noto‘g‘ri sozlamadan foydalanib yuqori huquq oladi. Vertikal (past → yuqori) va gorizontal (boshqa foydalanuvchi huquqi) turlari bor.",
+      "kel": "Hujumlar sinfi, hujumning ikkinchi bosqichi sifatida ishlatiladi.",
+      "mua": "Hujumlar sinfi.",
+      "zai": "Yadro va xizmatlardagi xatolar, noto‘g‘ri SUID/sudo sozlamalari, zaif xizmat hisoblari, parolning fayllarda saqlanishi.",
+      "mex": "Misol: Linux’da noto‘g‘ri sozlangan sudo qoidasi yoki yadro xatosi orqali root olish; Windows’da xizmat yo‘lidagi bo‘shliq (unquoted service path) orqali SYSTEM olish.",
+      "oqi": "To‘liq tizim nazorati, ma’lumotlarni o‘g‘irlash, yashirin qolish (persistence).",
+      "re": "2016-yilda Linux yadrosidagi «Dirty COW» (CVE-2016-5195) zaifligi oddiy foydalanuvchiga root huquqini olish imkonini bergan.",
+      "hi": "Eng kam imtiyoz tamoyili; tez-tez yangilash; sudo va SUID’ni auditlash; EDR; hisoblarni muntazam tekshirish",
+      "so": "Lateral movement: boshqa tizimlarga o‘tish; ko‘pincha huquqlarni oshirishdan keyin amalga oshiriladi.",
+      "L": "P"
+    }
+  ]
+}

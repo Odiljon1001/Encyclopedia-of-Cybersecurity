@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "dlp-data-loss-prevention",
+      "section": "fund",
+      "cat": "Jarayonlar va boshqaruv",
+      "n": "DLP (Data Loss Prevention) — Ma’lumotlar sizishining oldini olish",
+      "ta": "Tashkilotning maxfiy, moliyaviy va shaxsga doir ma’lumotlarini ruxsatsiz tashqariga uzatish, nusxalash yoki ommaviy bulut/AI xizmatlariga yuklashni aniqlovchi va bloklovchi himoya tizimi.",
+      "qan": "DLP agentlari va tarmoq shlyuzlari ma’lumotlarni uch holatda nazorat qiladi: Data in Motion (tarmoq trafigi, email, veb-yuklamalar), Data in Use (USB, bufer/clipboard, AI chatga matn kiritish) va Data at Rest (server va kompyuter disklaridagi fayllar). Regular ifodalar (Regex), raqamli barmoq izi (fingerprinting) va mashinaviy o‘rganish orqali karta raqamlari, pasport ma’lumotlari va API kalitlar aniqlanib bloklanadi.",
+      "qay": "Bank va moliya sektori, davlat idoralari, IT kompaniyalar, SOC markazlari hamda PCI DSS, GDPR va O‘RQ-547 talablarini bajarishda qo‘llaniladi.",
+      "mis": "Dasturchi ishlab chiqarish (production) .env faylidagi API kalitni ommaviy AI chatiga joylamoqchi bo‘lganda, Endpoint/Browser DLP kengaytmasi matndagi sekret shablonini aniqlab, so‘rovni bloklaydi va SOC tizimiga ogohlantirish yuboradi.",
+      "sv": [
+        "DLP tizimi ma’lumotlarni qaysi uchta holatda nazorat qiladi?",
+        "Data in Motion (uzatishdagi), Data in Use (foydalanishdagi) va Data at Rest (saqlanayotgan)."
+      ]
+    }
+  ]
+}

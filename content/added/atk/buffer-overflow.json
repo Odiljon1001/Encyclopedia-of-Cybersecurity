@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "buffer-overflow",
+      "section": "atk",
+      "n": "Buffer Overflow (Bufer to‘lishi)",
+      "yr": "1988",
+      "t": "Zaiflik va ekspluat",
+      "davr": "1988 — hozirgacha",
+      "ta": "Dastur ajratilgan xotira hajmidan ko‘proq ma’lumot yozilishi natijasida qo‘shni xotira buzilib, hujumchi o‘z kodini bajartirishi mumkin bo‘lgan zaiflik.",
+      "tas": "Dastur kiritilgan ma’lumot uzunligini tekshirmasa, ortiqcha bayt qaytish manzili yoki boshqa muhim ma’lumotni qayta yozadi. Hujumchi shu orqali dastur oqimini o‘z kodiga yo‘naltiradi.",
+      "kel": "1988-yildagi Morris chervi fingerd dasturidagi bufer to‘lishidan foydalangan; 1996-yilda Aleph One «Smashing the Stack for Fun and Profit» maqolasini e’lon qilgan.",
+      "mua": "Hujumlar sinfi.",
+      "zai": "C va C++ tillarida xotirani qo‘lda boshqarish, chegarani tekshirmaslik.",
+      "mex": "Stack va heap to‘lishi mavjud. Zamonaviy himoyalarni (ASLR, DEP) aylanib o‘tish uchun ROP kabi usullar qo‘llanadi.",
+      "oqi": "Masofadan kod bajarish (RCE), dastur ishdan chiqishi, huquqlarni oshirish.",
+      "re": "Morris Worm (1988) va Code Red (2001) bufer to‘lishidan foydalangan (bu bazada alohida mavzular).",
+      "hi": "Xavfsiz tillar (Rust, Go, Java); chegara tekshiruvi; kompilyator himoyalari (stack canary); ASLR va DEP; fuzzing; dasturlarni yangilash",
+      "so": "Heartbleed ham chegara tekshirmaslik (bufer o‘qish) xatosi.",
+      "L": "B"
+    }
+  ]
+}

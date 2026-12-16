@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "encrypted-dns-doh-dot-doq",
+      "section": "proto",
+      "cat": "Internet va manzillash",
+      "yr": "2022",
+      "n": "Shifrlangan DNS: DoH, DoT va DoQ (RFC 9250)",
+      "ta": "An’anaviy ochiq matnli DNS (53-port) so‘rovlarini shifrlash va DNS spoofing hamda trafik kuzatuvidan himoyalash protokollari.",
+      "qan": "DoT (DNS over TLS) 853-portda alohida TLS kanali ochadi; DoH (DNS over HTTPS) DNS so‘rovlarini standart HTTPS 443-port trafigi ichida uzatadi; DoQ (DNS over QUIC) esa QUIC transporti ustida eng kam kechikish bilan shifrlangan DNS almashinuvini ta’minlaydi.",
+      "qay": "Windows 11, Android, iOS, macOS, Cloudflare (1.1.1.1), Google DNS (8.8.8.8) va korporativ Zero Trust DNS resolverlarda qo‘llaniladi.",
+      "afz": "Internet provayder yoki mahalliy tarmoqdagi MITM hujumchining DNS so‘rovlarni ko‘rishi va soxta IP manzilga yo‘naltirishini (DNS Hijacking) bloklaydi.",
+      "kam": "Korporativ tarmoqlarda nazoratsiz DoH (443-port) ishlatilsa, ichki DNS filtrlari zararli domenlarni ko‘ra olmay qolishi mumkin.",
+      "mis": "Ochiq kafedagi Wi-Fi tarmog‘ida hujumchi ARP spoofing qilsa ham, DoH/DoQ yoqilgan qurilma bank domenini soxta IP-ga yo‘naltirishiga yo‘l qo‘ymaydi.",
+      "sv": [
+        "DoT va DoH protokollarining asosiy farqi nimada?",
+        "DoT alohida 853-port va TLS dan foydalanadi (tarmoqda oson ajratiladi), DoH esa standart HTTPS 443-port orqali oddiy veb-trafik ichida uzatiladi."
+      ],
+      "odd": "DNS — internetning telefon daftari: sayt nomini manzilga aylantiradi. Oddiy DNS so‘rovi ochiq otkritkaga o‘xshaydi, yo‘ldagi har kim o‘qiy oladi; shifrlangan DNS esa muhrlangan konvertdir."
+    }
+  ]
+}

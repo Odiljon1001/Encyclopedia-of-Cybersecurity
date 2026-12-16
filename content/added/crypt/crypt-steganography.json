@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "crypt-steganography",
+      "section": "crypt",
+      "cat": "Asosiy tushunchalar",
+      "n": "Steganografiya — ma’lumotni yashirish",
+      "yr": "Qadimdan",
+      "ta": "Xabarni shifrlashdan tashqari uning mavjudligini ham yashirish: masalan, rasm piksellarining oxirgi bitlariga yozish. Kriptografiya mazmunni, steganografiya esa faktni yashiradi.",
+      "odd": "Maktubni shifrlash o‘rniga uni oddiy rasm ichiga yashirish.",
+      "kim": "Qadimgi Yunonistondan (Herodot misollari); raqamli usullar 1990-yillardan",
+      "qan": "Eng oddiy usul — LSB: rasm pikseli oxirgi bitini xabar biti bilan almashtirish. Tashqi ko‘rinish deyarli o‘zgarmaydi. Steganalyz statistik usullar bilan aniqlaydi.",
+      "qay": "Maxfiy aloqa, suv belgisi (watermark), zararli dasturlar buyruqlarini yashirish.",
+      "afz": "Aloqa faktini yashiradi.",
+      "kam": "Statistik tahlil bilan aniqlanishi mumkin; hajmi cheklangan; mustaqil himoya emas.",
+      "mis": "Zararli dastur C2 manzilini oddiy PNG rasm ichiga yashiradi (steganografik tashuvchi).",
+      "sv": [
+        "Steganografiya kriptografiyadan nimasi bilan farq qiladi?",
+        "Kriptografiya xabar mazmunini yashiradi, steganografiya esa xabar mavjudligini yashiradi."
+      ]
+    }
+  ]
+}

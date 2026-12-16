@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "ai-powered-ngfw-ja4",
+      "section": "fw",
+      "cat": "Firewall turlari",
+      "n": "AI-Powered NGFW va JA4+ TLS Fingerprinting",
+      "qat": "L3–L7 (Tarmoq, transport va ilova darajasi)",
+      "kim": "Korporativ tarmoq muhandislari, SOC tahlilchilari va perimeter xavfsizligi jamoalari",
+      "ta": "Deep Packet Inspection (DPI) va real vaqt rejimidagi mashinaviy o‘rganish (Inline ML/DL) orqali Zero-Day tahdidlar hamda shifrlangan C2 kanallarni aniqlovchi yangi avlod firewall.",
+      "qan": "An’anaviy signatura bazasi o‘rniga inline neyron modellar paket hajmi, vaqt oralig‘i va TLS ClientHello parametrlaridan (JA4/JA4+ barmoq izi) foydalanib, HTTPS trafikni to‘liq deshifrlamasdan turib zararli dastur va C2 serverlarni aniqlaydi.",
+      "qay": "Yirik korxonalar, ma’lumotlar markazlari (Data Center) va bulutli shlyuzlarda (Palo Alto Precision AI, FortiOS 7.4/7.6, Cisco Secure Firewall) qo‘llaniladi.",
+      "afz": "Hali signaturasi chiqmagan Zero-Day hujumlarni bloklaydi va TLS 1.3 / ECH shifrlangan trafikda ham anomaliyalarni ushlaydi.",
+      "kam": "Yuqori unumdorlikdagi maxsus NPU/ASIC apparat resurslari talab qiladi va noto‘g‘ri sozlanganda false-positive berishi mumkin.",
+      "mis": "Cobalt Strike yoki Sliver C2 bekoni standart HTTPS 443-port orqali chiqishga uringanda, AI-NGFW uning JA4 TLS izi va paket intervallaridan hujumni bloklaydi.",
+      "sv": [
+        "AI-Powered NGFW shifrlangan TLS 1.3 trafikni deshifrlamasdan turib qanday aniqlaydi?",
+        "Paketlarning vaqt oralig‘i, hajm statistikasi va JA4+ TLS handshake barmoq izlarini inline ML modellari orqali tahlil qilish yordamida."
+      ]
+    }
+  ]
+}

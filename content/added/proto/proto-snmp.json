@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-snmp",
+      "section": "proto",
+      "cat": "Xavfsizlik va masofaviy kirish",
+      "n": "SNMP — tarmoq qurilmalarini kuzatish protokoli",
+      "yr": "1988",
+      "ta": "Router, switch, printer kabi qurilmalardan holat ma’lumotini yig‘ish va ularni sozlash protokoli (UDP 161/162). SNMPv3 autentifikatsiya va shifrlashni qo‘llab-quvvatlaydi.",
+      "odd": "Qurilmalarga «holing qanday?» deb so‘rab, javobni jadvalga yozib boradigan nazoratchi.",
+      "kim": "IETF (RFC 1065–1067, keyin RFC 3411–3418 — SNMPv3)",
+      "qan": "Monitoring tizimi (manager) qurilmadagi agentdan MIB daraxtidagi OID bo‘yicha qiymat so‘raydi (GET) yoki o‘rnatadi (SET). Agent muhim hodisada trap yuboradi.",
+      "qay": "Tarmoq monitoringi (Zabbix, Nagios, PRTG), korporativ tarmoq uskunalari.",
+      "afz": "Ko‘p ishlab chiqaruvchi qo‘llab-quvvatlaydi; markazlashgan nazorat.",
+      "kam": "SNMPv1/v2c da «community string» (parol) ochiq matnda; standart «public/private» juda xavfli; SET orqali qurilma sozlamasini o‘zgartirish mumkin.",
+      "mis": "Qurilmada standart «public» community qoldirilsa, hujumchi tarmoq xaritasini oson oladi.",
+      "sv": [
+        "SNMP’ning qaysi versiyasi xavfsizroq?",
+        "SNMPv3: u foydalanuvchi autentifikatsiyasi va shifrlashni beradi, v1/v2c esa community string’ni ochiq yuboradi."
+      ],
+      "qat": "Ilova (L7), UDP/161"
+    }
+  ]
+}

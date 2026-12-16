@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-email-auth",
+      "section": "proto",
+      "cat": "Elektron pochta",
+      "n": "SPF, DKIM va DMARC — pochta soxtalashtirishdan himoya",
+      "yr": "2012",
+      "ta": "Xatning haqiqatan shu domendan kelganini tekshiradigan uchta texnologiya. Ular fishing va BEC xatlarini kamaytiradi.",
+      "odd": "Xat konvertidagi uch xil tekshiruv: jo‘natuvchi manzili ruxsat etilganmi, xat imzosi to‘g‘rimi, siyosat nima qilsin.",
+      "kim": "IETF: SPF (RFC 7208), DKIM (RFC 6376), DMARC (RFC 7489)",
+      "qan": "SPF — domen uchun ruxsat etilgan serverlar ro‘yxati. DKIM — xatga raqamli imzo. DMARC — SPF/DKIM bajarilmasa nima qilish (none, quarantine, reject) va hisobot yuborish.",
+      "qay": "Barcha tashkilot domenlari, Gmail va Microsoft kabi provayderlar talablari.",
+      "afz": "Domen soxtalashtirish qiyinlashadi; xat yetkazish yaxshilanadi.",
+      "kam": "To‘g‘ri sozlash vaqt oladi; yo‘naltirilgan xatlar SPF’ni buzishi mumkin.",
+      "mis": "DMARC reject bo‘lsa, kompaniya nomidan soxta xat spam yoki rad etiladi.",
+      "sv": [
+        "DMARC siyosati nima uchun kerak?",
+        "U SPF yoki DKIM tekshiruvidan o‘tmagan xat bilan nima qilishni (rad etish yoki karantin) pochta serveriga ko‘rsatadi."
+      ],
+      "qat": "Ilova (L7), SMTP"
+    }
+  ]
+}

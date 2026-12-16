@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "evil-twin-wifi",
+      "section": "atk",
+      "n": "Evil Twin (Soxta Wi-Fi nuqtasi)",
+      "yr": "2000-yillar",
+      "t": "Zaiflik va ekspluat",
+      "davr": "Hozirgacha",
+      "ta": "Hujumchi haqiqiy Wi-Fi tarmog‘ining nomini (SSID) nusxalab soxta nuqta ochadi va unga ulangan foydalanuvchilar trafigini nazorat qiladi.",
+      "tas": "Foydalanuvchilar qurilmasi bir xil nomli kuchliroq signalga ulanadi. Hujumchi trafikni tutadi, soxta kirish sahifasi ko‘rsatib parol so‘raydi yoki HTTPS’dan tushirishga urinadi.",
+      "kel": "Ochiq Wi-Fi’lar ommalashgach keng tarqalgan.",
+      "mua": "Hujumlar sinfi.",
+      "zai": "Ochiq Wi-Fi, nuqtani tasdiqlamaslik, tarmoq nomiga ishonish.",
+      "mex": "Hujumchi deauth paketlari bilan foydalanuvchini haqiqiy nuqtadan uzishi va soxta nuqtaga ulanishga majburlashi mumkin.",
+      "oqi": "Parol va sessiyalarning o‘g‘irlanishi.",
+      "re": "Aeroport, kafe va mehmonxonalardagi ochiq tarmoqlarda tez-tez hujjatlashtirilgan.",
+      "hi": "Ochiq Wi-Fi’da VPN; WPA3; 802.1X (korporativ); ulanishdan oldin nuqtani tekshirish; avtoulanishni o‘chirish; HTTPS",
+      "so": "KRACK — WPA2 protokolidagi alohida zaiflik.",
+      "L": "E"
+    }
+  ]
+}

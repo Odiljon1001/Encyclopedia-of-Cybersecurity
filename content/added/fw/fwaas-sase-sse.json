@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fwaas-sase-sse",
+      "section": "fw",
+      "cat": "Joylashuvi va arxitektura",
+      "n": "FWaaS (Firewall-as-a-Service) va SASE / SSE arxitekturasi",
+      "qat": "L3–L7 (Bulutli perimeter va Zero Trust darajasi)",
+      "kim": "Taqsimlangan filiallar va masofaviy xodimlarga ega kompaniyalar",
+      "ta": "Tarmoq xavfsizligini (FWaaS, SWG, CASB, ZTNA) yagona bulutli platformaga birlashtiruvchi va an’anaviy VPN hamda ofis perimetrini almashtiruvchi arxitektura.",
+      "qan": "Barcha filiallar va masofaviy foydalanuvchilar trafigi eng yaqin bulutli PoP (Point of Presence) tuguniga yo‘naltiriladi. U yerda yagona siyosat asosida FWaaS L3–L7 filtratsiya, DLP va ZTNA (Zero Trust Network Access) tekshiruvi bajariladi.",
+      "qay": "Gibrid ish rejimiga o‘tgan tashkilotlar, ko‘p filialli banklar va SD-WAN tarmoqlarida (Zscaler, Cloudflare One, Palo Alto Prisma Access) qo‘llaniladi.",
+      "afz": "Barcha trafigini markaziy ofis orqali aylantirish (hairpinning) muammosini yo‘qotadi, global masshtablanadi va VPN zaifliklaridan xalos qiladi.",
+      "kam": "Bulut provayderiga bog‘liqlik (vendor lock-in) va internet kanali barqarorligiga yuqori talab qo‘yadi.",
+      "mis": "Masofaviy dasturchi ichki Git serveriga ulanganda, eski korporativ VPN o‘rniga SSE/ZTNA agenti uning qurilma holati va identitetini tekshirib, faqat bitta portga ruxsat beradi.",
+      "sv": [
+        "SASE/SSE arxitekturasida an’anaviy korporativ VPN o‘rnini qaysi texnologiya egalladi?",
+        "ZTNA (Zero Trust Network Access) va bulutli FWaaS."
+      ]
+    }
+  ]
+}

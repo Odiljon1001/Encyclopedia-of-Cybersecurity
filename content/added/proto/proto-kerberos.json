@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-kerberos",
+      "section": "proto",
+      "cat": "Xavfsizlik va masofaviy kirish",
+      "n": "Kerberos — chiptalar orqali autentifikatsiya",
+      "yr": "1988",
+      "ta": "Parolni tarmoqqa yubormay, vaqtinchalik «chipta» (ticket) orqali foydalanuvchini tasdiqlovchi autentifikatsiya protokoli. Windows domenlarida asosiy usul.",
+      "odd": "Kino kassasidan chipta olib, keyin har bir zalda parol aytmasdan, shu chipta bilan kirish.",
+      "kim": "MIT (Athena loyihasi); zamonaviy versiya RFC 4120",
+      "qan": "Foydalanuvchi KDC’dan TGT chiptasi oladi, keyin u bilan har bir xizmat uchun alohida xizmat chiptasini (TGS) so‘raydi. Chiptalar parol xeshidan hosil qilingan kalit bilan shifrlangan va vaqt (odatda ±5 daqiqa) bo‘yicha tekshiriladi.",
+      "qay": "Active Directory domenlari, korporativ tarmoqlar, Linux’da MIT Kerberos.",
+      "afz": "Parol tarmoqda yuborilmaydi; Single Sign-On; o‘zaro autentifikatsiya.",
+      "kam": "KDC yagona nuqta; vaqt sinxronligi shart; Kerberoasting, Golden Ticket kabi hujumlar mavjud.",
+      "mis": "Windows’da kompyuterga kirgach, fayl serveriga yana parol so‘ramasdan ulanasiz — Kerberos chiptasi sabab.",
+      "sv": [
+        "Kerberos’da nima uchun soat sinxronligi muhim?",
+        "Chiptalar vaqt tamg‘asiga ega va faqat qisqa vaqt amal qiladi; soat farqi katta bo‘lsa, autentifikatsiya rad etiladi."
+      ],
+      "qat": "Ilova (L7), UDP/TCP 88"
+    }
+  ]
+}

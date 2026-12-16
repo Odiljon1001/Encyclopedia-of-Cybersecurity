@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-ldap",
+      "section": "proto",
+      "cat": "Xavfsizlik va masofaviy kirish",
+      "n": "LDAP — katalog xizmati protokoli",
+      "yr": "1993",
+      "ta": "Foydalanuvchi, guruh va qurilma ma’lumotlarini markazlashgan katalogdan qidirish va boshqarish protokoli (389-port, LDAPS 636). Active Directory uning asosida qurilgan.",
+      "odd": "Korxonaning umumiy «telefon kitobi», bunda har bir xodimning ismi, guruhi va huquqi yozilgan.",
+      "kim": "Tim Howes va boshqalar (Michigan universiteti), keyin IETF (RFC 4511)",
+      "qan": "Mijoz katalogga bind (kirish) qiladi va filtr bilan qidiradi (masalan, uid=ali). Server mos yozuvlarni qaytaradi.",
+      "qay": "Active Directory, OpenLDAP, korporativ SSO, VPN va pochta autentifikatsiyasi.",
+      "afz": "Markazlashgan hisob boshqaruvi; ko‘p tizimlarda bir xil login.",
+      "kam": "Shifrlanmagan LDAP’da parol ochiq o‘tadi (LDAPS yoki StartTLS kerak); LDAP injection xavfi.",
+      "mis": "Ilova foydalanuvchini tekshirish uchun LDAP serveriga so‘rov yuboradi, shu sabab bitta akkaunt butun tizimda ishlaydi.",
+      "sv": [
+        "LDAP trafigini qanday himoya qilish kerak?",
+        "LDAPS (636-port) yoki StartTLS bilan TLS shifrlashni yoqish kerak."
+      ],
+      "qat": "Ilova (L7), TCP/389 va 636"
+    }
+  ]
+}

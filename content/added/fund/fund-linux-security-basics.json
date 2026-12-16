@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fund-linux-security-basics",
+      "section": "fund",
+      "cat": "Asosiy tushunchalar",
+      "n": "Linux xavfsizligi asoslari",
+      "yr": "Hozirgacha",
+      "ta": "Linux serverini himoyalash: yangilanishlar, kuchsiz xizmatlarni o‘chirish, SSH kalit bilan kirish, firewall va loglarni kuzatish.",
+      "odd": "Yangi kvartirani qabul qilgach, eshik qulflari va derazalarni tekshirish.",
+      "kim": "CIS Benchmarks va distributiv hujjatlari",
+      "qan": "Asosiy qadamlar: paketlarni yangilash; keraksiz xizmatlarni o‘chirish; root’ga SSH kirishni taqiqlash va kalit ishlatish; ufw/nftables bilan faqat kerakli portlarni ochish; sudo’ni cheklash; /var/log va auditd’ni kuzatish.",
+      "qay": "Veb-serverlar, bulut VM, konteyner xostlari.",
+      "afz": "Bitta qoidalar to‘plami bilan tez va takrorlanadigan himoya.",
+      "kam": "Standart sozlamalar ko‘pincha yetarli emas; yangilanish intizomi kerak.",
+      "mis": "Yangi VPS’da avval «apt update && apt upgrade», keyin SSH kalitiga o‘tish.",
+      "sv": [
+        "Linux serverida SSH uchun qaysi sozlama xavfsizroq?",
+        "Parolni o‘chirib, kalit bilan kirishga o‘tish va root orqali to‘g‘ridan-to‘g‘ri kirishni taqiqlash."
+      ]
+    }
+  ]
+}

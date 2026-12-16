@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-dnssec",
+      "section": "proto",
+      "cat": "Internet va manzillash",
+      "n": "DNSSEC — DNS javoblarini imzolash",
+      "yr": "2005",
+      "ta": "DNS javoblariga raqamli imzo qo‘shib, ularning haqiqiyligini va o‘zgartirilmaganini tekshirish kengaytmasi. U DNS spoofing’dan himoya qiladi.",
+      "odd": "DNS javobiga rasmiy muhr bosish: soxta javobda muhr bo‘lmaydi.",
+      "kim": "IETF (RFC 4033–4035)",
+      "qan": "Zona egasi yozuvlarni maxfiy kalit bilan imzolaydi; rezolver ochiq kalit bilan tekshiradi. Ishonch zanjiri ildiz zonadan boshlanadi (DS yozuvlari).",
+      "qay": "Domen egalari va rezolverlar; ko‘p TLD’larda yoqilgan.",
+      "afz": "Soxta DNS javoblari aniqlanadi.",
+      "kam": "Shifrlamaydi (maxfiylikni DoH/DoT beradi); sozlash murakkab; kalit almashtirishda xatolar saytni ishdan chiqarishi mumkin.",
+      "mis": "DNSSEC yoqilgan domenda soxta IP qaytsa, imzo mos kelmay javob rad etiladi.",
+      "sv": [
+        "DNSSEC nimani ta’minlaydi?",
+        "DNS javoblarining haqiqiyligi va yaxlitligini (imzo orqali), lekin maxfiylikni emas."
+      ],
+      "qat": "Ilova (L7), DNS"
+    }
+  ]
+}

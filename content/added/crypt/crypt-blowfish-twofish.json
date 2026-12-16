@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "crypt-blowfish-twofish",
+      "section": "crypt",
+      "cat": "Simmetrik shifrlash",
+      "n": "Blowfish va Twofish",
+      "yr": "1993–1998",
+      "ta": "Bruce Schneier yaratgan simmetrik blok shifrlari. Blowfish 64 bitli blok, Twofish esa AES tanlovining finalisti (128 bitli blok).",
+      "odd": "Ikkalasi ham AES’dan oldin paydo bo‘lgan «raqobatchi qulflar».",
+      "kim": "Bruce Schneier (Blowfish — 1993, Twofish — 1998)",
+      "qan": "Feistel tarmog‘i bo‘yicha ko‘p raundli almashtirish. Blowfish kalit uzunligi 32–448 bit; Twofish 128/192/256 bit.",
+      "qay": "Ba’zi fayl shifrlash dasturlari; Blowfish — bcrypt parol xeshining asosi.",
+      "afz": "Ochiq (patentsiz); yaxshi kriptoanalizdan o‘tgan.",
+      "kam": "Blowfish 64 bitli bloki katta hajmda xavfli (Sweet32 hujumi); AES’ning tezlik va qo‘llab-quvvatlashi ustun.",
+      "mis": "Yangi tizim uchun AES yoki ChaCha20 tanlanadi.",
+      "sv": [
+        "Blowfish nima uchun yangi loyihalarda tavsiya qilinmaydi?",
+        "Uning 64 bitli bloki katta hajmli ma’lumotda to‘qnashuv hujumlariga (Sweet32) imkon beradi; AES bundan xoli."
+      ]
+    }
+  ]
+}

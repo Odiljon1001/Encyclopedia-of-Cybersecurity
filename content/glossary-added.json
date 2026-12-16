@@ -1,0 +1,441 @@
+{
+ "version": 1,
+ "add": [
+  {
+   "a": "ARP SPOOFING",
+   "d": "Lokal tarmoqda soxta ARP javoblari yuborib, trafikni hujumchi orqali yo‘naltirish hujumi."
+  },
+  {
+   "a": "BRUTE FORCE",
+   "d": "Parolni barcha mumkin variantlarni ketma-ket sinab topish hujumi."
+  },
+  {
+   "a": "CREDENTIAL STUFFING",
+   "d": "Boshqa saytdan sizib chiqqan login-parol juftliklarini boshqa saytlarda sinash hujumi."
+  },
+  {
+   "a": "PASSWORD SPRAYING",
+   "d": "Bitta (yoki bir necha) keng tarqalgan parolni ko‘p akkauntda sinash; qulflanishdan qochish uchun."
+  },
+  {
+   "a": "CLICKJACKING",
+   "d": "Foydalanuvchini ko‘rinmas elementga bosishga majburlab, u bilmagan amalni bajartirish."
+  },
+  {
+   "a": "BUFFER OVERFLOW",
+   "d": "Dastur xotira buferidan tashqariga yozib, qo‘shni ma’lumotni buzishi; kod bajarilishiga olib kelishi mumkin."
+  },
+  {
+   "a": "PRIVILEGE ESCALATION",
+   "d": "Cheklangan huquqdan administrator yoki root darajasiga chiqish."
+  },
+  {
+   "a": "LATERAL MOVEMENT",
+   "d": "Hujumchining bitta buzilgan tizimdan tarmoqdagi boshqa tizimlarga o‘tishi."
+  },
+  {
+   "a": "PERSISTENCE",
+   "d": "Hujumchining tizim qayta ishga tushganda ham kirishni saqlab qolish usullari."
+  },
+  {
+   "a": "C2 (COMMAND AND CONTROL)",
+   "d": "Zararli dastur hujumchining serveridan buyruq oladigan boshqaruv kanali."
+  },
+  {
+   "a": "EXFILTRATION",
+   "d": "Ma’lumotni tashkilotdan yashirincha tashqariga chiqarib yuborish."
+  },
+  {
+   "a": "PAYLOAD",
+   "d": "Zararli dasturning asosiy zarar yetkazuvchi qismi."
+  },
+  {
+   "a": "EXPLOIT",
+   "d": "Zaiflikdan foydalanuvchi kod yoki usul."
+  },
+  {
+   "a": "VIRUS",
+   "d": "Boshqa faylga yopishib, ishga tushirilganda tarqaladigan zararli dastur."
+  },
+  {
+   "a": "WORM",
+   "d": "Foydalanuvchi harakatisiz tarmoq orqali o‘zi tarqaladigan zararli dastur (cherv)."
+  },
+  {
+   "a": "TROJAN",
+   "d": "Foydali dastur niqobidagi zararli dastur."
+  },
+  {
+   "a": "RAT",
+   "d": "Remote Access Trojan — qurilmani masofadan yashirincha boshqarish imkonini beruvchi troyan."
+  },
+  {
+   "a": "SPYWARE",
+   "d": "Foydalanuvchi faoliyatini yashirin kuzatib, ma’lumot yig‘uvchi dastur."
+  },
+  {
+   "a": "KEYLOGGER",
+   "d": "Klaviatura bosishlarini yashirincha yozib oluvchi dastur yoki qurilma."
+  },
+  {
+   "a": "ROOTKIT",
+   "d": "Tizimning chuqur qatlamida o‘zini va boshqa zararli dasturlarni yashiruvchi dastur."
+  },
+  {
+   "a": "CRYPTOJACKING",
+   "d": "Boshqa odamning qurilmasi quvvatidan ruxsatsiz kriptovalyuta qazishda foydalanish."
+  },
+  {
+   "a": "BOOTKIT",
+   "d": "Operatsion tizim yuklanishidan oldin ishga tushadigan rootkit turi."
+  },
+  {
+   "a": "VISHING",
+   "d": "Telefon qo‘ng‘irog‘i orqali aldash (voice phishing)."
+  },
+  {
+   "a": "SMISHING",
+   "d": "SMS orqali fishing."
+  },
+  {
+   "a": "SPEAR PHISHING",
+   "d": "Aniq odam yoki tashkilotga moslashtirilgan fishing hujumi."
+  },
+  {
+   "a": "WATERING HOLE",
+   "d": "Maqsadli guruh tez-tez kiradigan saytni zararlab, ularni zararlantirish hujumi."
+  },
+  {
+   "a": "TYPOSQUATTING",
+   "d": "Mashhur nomga o‘xshash nom ro‘yxatdan o‘tkazib, xato yozganlarni aldash."
+  },
+  {
+   "a": "DEEPFAKE",
+   "d": "Sun’iy intellekt yordamida yaratilgan soxta video, rasm yoki ovoz."
+  },
+  {
+   "a": "MFA FATIGUE",
+   "d": "Ko‘p marta MFA so‘rovi yuborib, foydalanuvchini tasdiqlashga charchatish hujumi."
+  },
+  {
+   "a": "IDOR",
+   "d": "Insecure Direct Object Reference — ID o‘zgartirish orqali boshqa odam ma’lumotiga kirish zaifligi."
+  },
+  {
+   "a": "XXE",
+   "d": "XML External Entity — XML tahlilchisi tashqi obyektni qayta ishlashidan foydalanish zaifligi."
+  },
+  {
+   "a": "DESERIALIZATION",
+   "d": "Baytlardan obyektni qayta tiklash; ishonchsiz ma’lumotda xavfli bo‘lishi mumkin."
+  },
+  {
+   "a": "SESSION HIJACKING",
+   "d": "Foydalanuvchining sessiya identifikatorini o‘g‘irlab, uning nomidan kirish."
+  },
+  {
+   "a": "KERBEROASTING",
+   "d": "Kerberos xizmat chiptalarini so‘rab, xizmat hisobi parolini oflayn tanlash hujumi."
+  },
+  {
+   "a": "PASS-THE-HASH",
+   "d": "Parolni emas, uning xeshini taqdim etib tizimga kirish hujumi."
+  },
+  {
+   "a": "MIMIKATZ",
+   "d": "Windows xotirasidan parol va xeshlarni olish uchun mashhur vosita (Benjamin Delpy)."
+  },
+  {
+   "a": "EVIL TWIN",
+   "d": "Haqiqiy Wi-Fi tarmog‘ining soxta nusxasi."
+  },
+  {
+   "a": "DNS TUNNELING",
+   "d": "Ma’lumotni DNS so‘rovlari ichiga yashirib uzatish usuli."
+  },
+  {
+   "a": "DNS SPOOFING",
+   "d": "DNS javobini soxtalashtirib, foydalanuvchini noto‘g‘ri manzilga yo‘naltirish."
+  },
+  {
+   "a": "SYN FLOOD",
+   "d": "TCP yarim ochiq ulanishlari bilan serverni to‘ldirib yuboruvchi DDoS usuli."
+  },
+  {
+   "a": "AMPLIFICATION",
+   "d": "Kichik so‘rov bilan katta javob oldirib, DDoS trafigini ko‘paytirish usuli."
+  },
+  {
+   "a": "BOT",
+   "d": "Avtomatik ishlaydigan dastur; zararli kontekstda — botnetdagi zararlangan qurilma."
+  },
+  {
+   "a": "SANDBOX",
+   "d": "Dasturni ajratilgan, xavfsiz muhitda ishga tushirib, ta’sirini cheklash."
+  },
+  {
+   "a": "FUZZING",
+   "d": "Dasturga tasodifiy yoki noto‘g‘ri kirishlar yuborib, xato va zaifliklarni topish usuli."
+  },
+  {
+   "a": "PENTEST",
+   "d": "Penetration test — ruxsat bilan tizimning haqiqiy hujumga chidamliligini tekshirish."
+  },
+  {
+   "a": "BUG BOUNTY",
+   "d": "Zaiflikni topib xabar bergan tadqiqotchiga mukofot beradigan dastur."
+  },
+  {
+   "a": "THREAT INTELLIGENCE",
+   "d": "Tahdidlar, hujumchilar va ularning usullari haqidagi tahlil qilingan ma’lumot."
+  },
+  {
+   "a": "THREAT HUNTING",
+   "d": "Avtomatik ogohlantirish kutmasdan, tarmoqdan yashirin hujum izlarini faol qidirish."
+  },
+  {
+   "a": "FORENSICS",
+   "d": "Hodisa dalillarini saqlab, tahlil qilish (raqamli kriminalistika)."
+  },
+  {
+   "a": "CHAIN OF CUSTODY",
+   "d": "Dalilni yig‘ishdan sudgacha kim va qachon ushlaganini hujjatlashtirish tartibi."
+  },
+  {
+   "a": "BACKDOOR",
+   "d": "Odatiy autentifikatsiyani chetlab o‘tuvchi yashirin kirish yo‘li."
+  },
+  {
+   "a": "PEPPER",
+   "d": "Parol xeshlashda maxfiy, bazadan tashqarida saqlanadigan qo‘shimcha qiymat."
+  },
+  {
+   "a": "RAINBOW TABLE",
+   "d": "Oldindan hisoblangan xeshlar jadvali; salt bu usulni samarasiz qiladi."
+  },
+  {
+   "a": "COLLISION",
+   "d": "Ikki turli kirish bir xil xesh bersa — to‘qnashuv."
+  },
+  {
+   "a": "NONCE",
+   "d": "Faqat bir marta ishlatilishi kerak bo‘lgan qiymat (number used once)."
+  },
+  {
+   "a": "IV",
+   "d": "Initialization Vector — shifrlashni boshlash uchun tasodifiy boshlang‘ich qiymat."
+  },
+  {
+   "a": "BLOCK CIPHER",
+   "d": "Ma’lumotni qat’iy o‘lchamli bloklarga bo‘lib shifrlaydigan shifr (AES)."
+  },
+  {
+   "a": "STREAM CIPHER",
+   "d": "Ma’lumotni bit yoki bayt oqimi sifatida shifrlaydigan shifr (ChaCha20)."
+  },
+  {
+   "a": "SYMMETRIC ENCRYPTION",
+   "d": "Shifrlash va ochish uchun bitta umumiy kalit ishlatiladigan shifrlash."
+  },
+  {
+   "a": "ASYMMETRIC ENCRYPTION",
+   "d": "Ochiq va maxfiy kalit juftligi ishlatiladigan shifrlash (RSA, ECC)."
+  },
+  {
+   "a": "ECC",
+   "d": "Elliptik egri chiziqlar kriptografiyasi: RSA ga nisbatan kichik kalit bilan teng himoya."
+  },
+  {
+   "a": "ECDSA",
+   "d": "Elliptik egri chiziqlar asosidagi raqamli imzo algoritmi."
+  },
+  {
+   "a": "ED25519",
+   "d": "Tez va xavfsiz elliptik egri chiziq imzo algoritmi (EdDSA)."
+  },
+  {
+   "a": "DIFFIE-HELLMAN",
+   "d": "Ochiq kanal orqali umumiy maxfiy kalit kelishish usuli."
+  },
+  {
+   "a": "PFS",
+   "d": "Perfect Forward Secrecy — kalit o‘g‘irlansa ham oldingi seanslar ochilmasligi xususiyati."
+  },
+  {
+   "a": "HASH",
+   "d": "Ixtiyoriy ma’lumotdan qat’iy uzunlikdagi «barmoq izi» hosil qiluvchi bir tomonlama funksiya."
+  },
+  {
+   "a": "DIGITAL SIGNATURE",
+   "d": "Maxfiy kalit bilan yaratilgan imzo; haqiqiylik va yaxlitlikni isbotlaydi."
+  },
+  {
+   "a": "CERTIFICATE",
+   "d": "Ochiq kalitni egasi bilan bog‘lovchi, CA imzolagan raqamli hujjat."
+  },
+  {
+   "a": "STEGANOGRAPHY",
+   "d": "Ma’lumotning mavjudligini boshqa fayl ichiga yashirish usuli."
+  },
+  {
+   "a": "ZERO-KNOWLEDGE PROOF",
+   "d": "Bilimni oshkor qilmasdan, uni bilishni isbotlash usuli."
+  },
+  {
+   "a": "HOMOMORPHIC ENCRYPTION",
+   "d": "Shifrlangan ma’lumot ustida uni ochmasdan hisoblash imkonini beruvchi shifrlash."
+  },
+  {
+   "a": "ONE-TIME PAD",
+   "d": "Tasodifiy, xabar uzunligidagi va bir marta ishlatiladigan kalit bilan nazariy mukammal shifr."
+  },
+  {
+   "a": "SECRET SHARING",
+   "d": "Sirni ulushlarga bo‘lib, uni tiklash uchun ma’lum miqdordagi ulush talab qilish usuli."
+  },
+  {
+   "a": "EGRESS FILTERING",
+   "d": "Tarmoqdan chiquvchi trafikni cheklash va tekshirish."
+  },
+  {
+   "a": "INGRESS FILTERING",
+   "d": "Tarmoqqa kiruvchi trafikni cheklash va tekshirish."
+  },
+  {
+   "a": "STATEFUL",
+   "d": "Ulanishlar holatini kuzatuvchi (firewall turi)."
+  },
+  {
+   "a": "DPI",
+   "d": "Deep Packet Inspection — paketning tarkibini chuqur tekshirish."
+  },
+  {
+   "a": "PORT KNOCKING",
+   "d": "Portni oldindan kelishilgan ketma-ketlikdan keyin ochish usuli."
+  },
+  {
+   "a": "RATE LIMITING",
+   "d": "Ma’lum vaqtda ruxsat etilgan so‘rovlar sonini cheklash."
+  },
+  {
+   "a": "FAILOVER",
+   "d": "Asosiy tizim ishdan chiqqanda zaxira tizimga avtomatik o‘tish."
+  },
+  {
+   "a": "SPLIT-BRAIN",
+   "d": "HA juftligida ikkala qurilma o‘zini asosiy deb hisoblab, ziddiyat tug‘dirishi."
+  },
+  {
+   "a": "GEO-BLOCKING",
+   "d": "Trafikni geografik joylashuv bo‘yicha cheklash."
+  },
+  {
+   "a": "IP REPUTATION",
+   "d": "IP-manzilning avvalgi zararli faolligi bo‘yicha baholanishi."
+  },
+  {
+   "a": "802.1X",
+   "d": "Port asosida tarmoqqa kirish nazorati standarti."
+  },
+  {
+   "a": "EAP",
+   "d": "Extensible Authentication Protocol — turli autentifikatsiya usullari uchun kengaytiriladigan asos."
+  },
+  {
+   "a": "AAA",
+   "d": "Authentication, Authorization, Accounting — autentifikatsiya, avtorizatsiya va hisobga olish."
+  },
+  {
+   "a": "SNMP",
+   "d": "Tarmoq qurilmalarini kuzatish va boshqarish protokoli."
+  },
+  {
+   "a": "MQTT",
+   "d": "IoT uchun yengil publish/subscribe protokoli."
+  },
+  {
+   "a": "OSPF",
+   "d": "Link-state ichki marshrutlash protokoli."
+  },
+  {
+   "a": "IPV6",
+   "d": "128 bitli manzillarga ega yangi avlod IP protokoli."
+  },
+  {
+   "a": "DKIM",
+   "d": "Chiquvchi xatni raqamli imzo bilan tasdiqlovchi pochta texnologiyasi."
+  },
+  {
+   "a": "SYSLOG",
+   "d": "Log xabarlarini markaziy serverga yuborish protokoli."
+  },
+  {
+   "a": "TELNET",
+   "d": "Shifrlanmagan masofaviy terminal protokoli; SSH bilan almashtirilgan."
+  },
+  {
+   "a": "NLA",
+   "d": "Network Level Authentication — RDP ulanishidan oldin autentifikatsiya talab qilish."
+  },
+  {
+   "a": "UAC",
+   "d": "User Account Control — Windows’da administrator amallarini tasdiqlash oynasi."
+  },
+  {
+   "a": "BITLOCKER",
+   "d": "Windows’da disk shifrlash vositasi."
+  },
+  {
+   "a": "LUKS",
+   "d": "Linux’da disk shifrlash standarti."
+  },
+  {
+   "a": "SUDO",
+   "d": "Linux’da vaqtincha yuqori huquq bilan buyruq bajarish vositasi."
+  },
+  {
+   "a": "OAUTH 2.0",
+   "d": "Parol bermasdan cheklangan kirish huquqini berish protokoli."
+  },
+  {
+   "a": "PATCH",
+   "d": "Zaiflik yoki xatoni tuzatuvchi dastur yangilanishi."
+  },
+  {
+   "a": "HARDENING",
+   "d": "Tizimni keraksiz xizmatlarni o‘chirib, sozlamalarni qattiqlashtirib himoyalash."
+  },
+  {
+   "a": "BASELINE",
+   "d": "Xavfsiz sozlamalarning tayanch to‘plami."
+  },
+  {
+   "a": "SHARED RESPONSIBILITY",
+   "d": "Bulutda xavfsizlik mas’uliyati provayder va mijoz o‘rtasida bo‘lingan model."
+  },
+  {
+   "a": "IAAS",
+   "d": "Infrastructure as a Service — bulutda virtual infratuzilma xizmati."
+  },
+  {
+   "a": "SAAS",
+   "d": "Software as a Service — tayyor dastur xizmati."
+  },
+  {
+   "a": "DEVSECOPS",
+   "d": "Xavfsizlikni dasturiy ta’minot ishlab chiqish jarayoniga boshidan kiritish yondashuvi."
+  },
+  {
+   "a": "SAST",
+   "d": "Static Application Security Testing — kodni ishga tushirmasdan tekshirish."
+  },
+  {
+   "a": "DAST",
+   "d": "Dynamic Application Security Testing — ishlab turgan ilovani tashqaridan tekshirish."
+  },
+  {
+   "a": "CI/CD",
+   "d": "Kodni avtomatik yig‘ish, sinash va joylashtirish jarayoni."
+  }
+ ]
+}

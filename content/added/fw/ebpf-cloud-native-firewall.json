@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "ebpf-cloud-native-firewall",
+      "section": "fw",
+      "cat": "Firewall turlari",
+      "n": "Cloud-Native va eBPF / XDP yadro firewallari (Cilium)",
+      "qat": "L2–L7 (Linux yadrosi va Kubernetes podlar darajasi)",
+      "kim": "DevSecOps muhandislari, Kubernetes administratorlari va bulut arxitektorlari",
+      "ta": "Linux yadrosi ichida (eBPF/XDP) iptables’siz ishlaydigan va IP-manzilga emas, mikroservis kriptografik identitetiga asoslangan konteyner firewalli.",
+      "qan": "eBPF dasturlari to‘g‘ridan-to‘g‘ri Linux yadrosidagi tarmoq soketlari va XDP drayveriga ulanadi. SPIFFE/SPIRE identitetlari orqali har bir Kubernetes podning kriptografik pasporti tekshiriladi va L7 (HTTP/gRPC/Kafka) darajasida ruxsat beriladi.",
+      "qay": "Kubernetes klasterlari, yuqori yuklamali mikroservislar va bulutli konteyner infratuzilmasida (Cilium, Tetragon) qo‘llaniladi.",
+      "afz": "iptables qoidalaridagi sekinlashuvni bartaraf etadi, paketlarni user-space’ga o‘tkazmasdan yadroda millionlab PPS tezlikda filtrlaydi.",
+      "kam": "Zamonaviy Linux yadrosi (5.10+) va chuqur DevSecOps bilimlarini talab qiladi.",
+      "mis": "To‘lov mikroservisi komprometatsiya qilinganda, Cilium eBPF siyosati uning boshqa ichki servislarga gRPC so‘rov yuborishini yadro darajasida bloklaydi.",
+      "sv": [
+        "Nega Kubernetes muhitida eBPF firewalllar an’anaviy IP-manzilga asoslangan qoidalardan ustun?",
+        "Chunki konteynerlar IP-manzili doim o‘zgarib turadi; eBPF esa IP o‘rniga servisning kriptografik identitetini yadro darajasida tekshiradi."
+      ]
+    }
+  ]
+}

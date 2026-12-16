@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "sql-injection",
+      "section": "atk",
+      "n": "SQL Injection (SQLi)",
+      "yr": "1998",
+      "t": "Zaiflik va ekspluat",
+      "davr": "1998 — hozirgacha",
+      "ta": "Veb-ilova ma’lumotlar bazasiga yuboriladigan SQL so‘roviga foydalanuvchi kiritgan matn orqali o‘z buyrug‘ini qo‘shib, bazani o‘qish yoki o‘zgartirish hujumi.",
+      "tas": "Hujumchi login maydoni, qidiruv satri yoki URL parametriga maxsus belgilar (masalan, apostrof) va SQL bo‘laklarini kiritadi. Dastur bu matnni so‘rovga to‘g‘ridan-to‘g‘ri ulagani uchun baza hujumchi yozgan buyruqni bajaradi.",
+      "kel": "Usul 1998-yil dekabrida «rain.forest.puppy» taxallusli tadqiqotchi Phrack jurnalida e’lon qilgan maqola bilan keng tanilgan.",
+      "mua": "Muallifi yagona emas: bu hujumlar sinfi. Keyinchalik sqlmap kabi ochiq avtomatlashtirish vositalari paydo bo‘lgan.",
+      "zai": "Foydalanuvchi kiritgan ma’lumotni so‘rov matniga qo‘shib yuborish (string concatenation) va kiritishni tekshirmaslik.",
+      "mex": "Misol: «OR 1=1» qo‘shilsa, shart doim to‘g‘ri bo‘lib, parolsiz kirish mumkin bo‘ladi. UNION SELECT yordamida boshqa jadvallar o‘qiladi, ba’zan baza serverida buyruq ham bajariladi.",
+      "oqi": "Foydalanuvchi bazasi, parollar xeshlari va karta ma’lumotlarining sizib chiqishi, ma’lumotlarning o‘zgartirilishi yoki o‘chirilishi.",
+      "re": "Heartland Payment Systems (2008): SQL injection orqali kiritilgan zararli dastur millionlab karta operatsiyalarini o‘g‘irlagan. TalkTalk (2015, Buyuk Britaniya): SQLi orqali mijozlar ma’lumotlari chiqib ketgan.",
+      "hi": "Parametrlashtirilgan so‘rovlar (prepared statements); ORM ishlatish; kiritilgan ma’lumotni tekshirish; bazaga minimal huquqli hisob bilan ulanish; WAF; xato xabarlarini foydalanuvchiga ko‘rsatmaslik",
+      "so": "OWASP Top 10 da «Injection» toifasiga kiradi; command injection va XSS ham injeksiya oilasiga mansub.",
+      "L": "S"
+    }
+  ]
+}

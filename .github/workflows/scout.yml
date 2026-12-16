@@ -1,0 +1,49 @@
+name: Kiber-razvedka (yangi tahdidlar)
+
+# Har hafta CISA KEV ro‘yxatidan yangi faol ekspluatatsiya qilinayotgan zaifliklarni topadi.
+# Har biri uchun ALOHIDA Pull Request ochadi: "Merge" = saytga qo‘shish, "Close" = rad etish.
+# Hech narsa siz tasdiqlamaguningizcha saytga tushmaydi.
+on:
+  schedule:
+    - cron: '0 5 * * 1' # har dushanba 05:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Oldin taklif qilingan (ochiq, qo‘shilgan yoki rad etilgan) id lar
+        id: seen
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          SEEN=$(gh pr list --state all --limit 500 --json headRefName --jq '[.[].headRefName | select(startswith("scout/")) | sub("^scout/"; "")] | join(",")')
+          echo "ids=$SEEN" >> "$GITHUB_OUTPUT"
+      - name: Yangi qoralamalarni yaratish
+        run: node scripts/scout.mjs --skip "${{ steps.seen.outputs.ids }}"
+      - name: Har bir qoralama uchun PR ochish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "cyber-scout"
+          git config user.email "cyber-scout@users.noreply.github.com"
+          BASE=$(git rev-parse --abbrev-ref HEAD)
+          for f in $(git ls-files --others --exclude-standard content/added); do
+            id=$(basename "$f" .json)
+            git checkout -b "scout/$id"
+            git add "$f"
+            git commit -m "Yangi mavzu qoralamasi: $id"
+            git push origin "scout/$id"
+            gh pr create --base "$BASE" --head "scout/$id" \
+              --title "Yangi tahdid: $id" \
+              --body "CISA KEV ro‘yxatidan avtomatik qoralama. Matn qisman inglizcha: tarjima/tahrirni shu PR ichida \`$f\` faylida qiling. **Merge** — saytga qo‘shiladi. **Close** — rad etiladi (qayta taklif qilinmaydi)."
+            git checkout "$BASE"
+          done

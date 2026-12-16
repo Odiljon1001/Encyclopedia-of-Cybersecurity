@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fw-evasion-techniques",
+      "section": "fw",
+      "cat": "Amaliyot va sozlash",
+      "n": "Firewall’ni aylanib o‘tish usullari (himoyachi uchun)",
+      "yr": "2000-yillar",
+      "ta": "Hujumchilar firewall qoidalarini aylanib o‘tish uchun ishlatadigan usullar: paketni bo‘laklash, tunnel, shifrlangan kanal va ruxsat etilgan portdan foydalanish. Ularni bilish himoyani kuchaytiradi.",
+      "odd": "Qo‘riqchi eshikni nazorat qilsa, hujumchi devordagi teshik yoki xizmat eshigini qidiradi.",
+      "kim": "Penetratsion test va tarmoq xavfsizligi amaliyoti",
+      "qan": "Misollar: fragmentatsiya, ruxsat etilgan 443/53 portlar orqali tunnel (HTTPS, DNS tunneling), standart bo‘lmagan portda xizmat, ichkaridan boshlangan teskari ulanish (reverse shell).",
+      "qay": "Pentestlarda firewall samaradorligini tekshirish; himoyachilar uchun test.",
+      "afz": "Himoyadagi bo‘shliqlarni oldindan topish imkonini beradi.",
+      "kam": "Ularni oldini olish uchun egress filtering, chuqur paket tekshiruvi (DPI) va monitoring birgalikda kerak.",
+      "mis": "Ichkaridagi zararli dastur 443-port orqali tashqi serverga teskari ulanish ochadi.",
+      "sv": [
+        "Reverse shell nima uchun oddiy firewall’dan o‘tib ketadi?",
+        "Ulanish ichkaridan tashqariga boshlanadi va ruxsat etilgan portdan (masalan, 443) o‘tadi, shuning uchun kiruvchi qoidalar uni to‘smaydi."
+      ],
+      "qat": "L3–L7"
+    }
+  ]
+}

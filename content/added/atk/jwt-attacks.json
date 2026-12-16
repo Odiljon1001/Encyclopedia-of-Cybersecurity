@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "jwt-attacks",
+      "section": "atk",
+      "n": "JWT hujumlari (alg=none va zaif kalit)",
+      "yr": "2015",
+      "t": "Zaiflik va ekspluat",
+      "davr": "2015 — hozirgacha",
+      "ta": "JSON Web Token’ni noto‘g‘ri tekshirish natijasida hujumchi o‘z tokenini yaratishi yoki foydalanuvchi ma’lumotini o‘zgartirishi.",
+      "tas": "JWT sarlavhasida imzo algoritmi ko‘rsatiladi. Ba’zi kutubxonalar «alg: none» ni qabul qilib, imzosiz tokenni haqiqiy deb hisoblagan; yoki zaif maxfiy kalit tanlab topilgan.",
+      "kel": "2015-yilda Tim McLean JWT kutubxonalaridagi shu zaifliklarni e’lon qilgan.",
+      "mua": "Tim McLean (tadqiqotchi).",
+      "zai": "Imzo algoritmini token ichidan olish va zaif kalit.",
+      "mex": "Hujumchi tokenning rolini «admin» ga o‘zgartirib, algoritmni none qiladi yoki HS256 maxfiy kalitini oflayn tanlaydi.",
+      "oqi": "Autentifikatsiyani chetlab o‘tish, huquqlarni oshirish.",
+      "re": "2015-yilda bir qancha JWT kutubxonalari shu sabab yangilangan.",
+      "hi": "Algoritmni serverda qat’iy belgilash; none ni rad etish; uzun tasodifiy kalit yoki RS256/EdDSA; qisqa muddat; kutubxonani yangilash",
+      "so": "Session hijacking: token o‘g‘irlansa ham oldinga kirish mumkin.",
+      "L": "J"
+    }
+  ]
+}

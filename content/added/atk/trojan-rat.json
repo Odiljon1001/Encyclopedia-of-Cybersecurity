@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "trojan-rat",
+      "section": "atk",
+      "n": "Trojan va RAT (Masofaviy boshqaruv troyani)",
+      "yr": "1998",
+      "t": "Zararli dastur",
+      "davr": "1980-yillar — hozirgacha",
+      "ta": "Foydali dastur ko‘rinishida kelib, yashirincha hujumchiga masofadan boshqaruv beradigan zararli dastur.",
+      "tas": "Foydalanuvchi o‘zi dasturni ishga tushiradi (o‘yin, hujjat, kreyk). Dastur fonda hujumchi serveri bilan bog‘lanib, ekran, kamera, fayllarni boshqarish imkonini beradi.",
+      "kel": "1998-yilda Cult of the Dead Cow guruhi Back Orifice vositasini e’lon qilgan.",
+      "mua": "Jinoiy guruhlar va davlat guruhlari.",
+      "zai": "Odamning ishonchi, dasturlar manbasini tekshirmaslik.",
+      "mex": "Troyan o‘zini ko‘paytirmaydi (virus/cherv emas). RAT: ekranni ko‘rish, tugmalar bosilishini yozish, fayl yuklash.",
+      "oqi": "Josuslik, ma’lumot o‘g‘irlash, keyingi hujumlar uchun tayanch nuqta.",
+      "re": "Zeus troyani banklarga qaratilgan (bu bazada alohida mavzu).",
+      "hi": "Dasturlarni faqat rasmiy manbalardan o‘rnatish; EDR/antivirus; ilovalar allowlist’i; chiquvchi trafikni monitoring; makroslarni cheklash",
+      "so": "Cherv (worm) o‘zi tarqaladi, troyan esa yo‘q.",
+      "L": "T"
+    }
+  ]
+}

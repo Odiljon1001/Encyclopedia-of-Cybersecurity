@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "spectre-meltdown",
+      "section": "atk",
+      "n": "Spectre va Meltdown",
+      "yr": "2018",
+      "t": "Zaiflik va ekspluat",
+      "davr": "2018-yil — hozirgacha",
+      "ta": "Zamonaviy protsessorlar tezlashtirish uchun qiladigan spekulyativ bajarish xususiyatidan foydalanib, boshqa dastur xotirasidagi maxfiy ma’lumotni o‘qish hujumlari.",
+      "tas": "Protsessor buyruqni oldindan taxmin bilan bajaradi, keyin natijani bekor qiladi, lekin kesh holati o‘zgarib qoladi. Hujumchi vaqt o‘lchab, maxfiy qiymatni tiklaydi.",
+      "kel": "2018-yil 3-yanvarda Google Project Zero va boshqa tadqiqotchilar e’lon qilgan.",
+      "mua": "Jann Horn (Project Zero) va boshqa tadqiqotchilar.",
+      "zai": "Protsessor arxitekturasidagi (apparat) xususiyat; dasturiy xato emas.",
+      "mex": "Meltdown yadro xotirasini foydalanuvchi dasturidan o‘qishga imkon bergan; Spectre turli dasturlar chegarasini buzadi.",
+      "oqi": "Parol, kalit va boshqa jarayonlar ma’lumotlarining sizishi, bulutda boshqa mijoz ma’lumotiga xavf.",
+      "re": "2018-yil boshida Intel, AMD, ARM protsessorlari uchun operatsion tizim va brauzer yangilanishlari chiqarilgan.",
+      "hi": "Operatsion tizim, brauzer va mikrokod yangilanishlari; bulutda izolyatsiya; kritik ilovalarda xavfsiz kodlash; yangi protsessor avlodlari",
+      "so": "Apparat darajasidagi zaiflik programmadan farq qiladi: tuzatish unumdorlikka ta’sir qilishi mumkin.",
+      "L": "S"
+    }
+  ]
+}

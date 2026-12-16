@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "arp-spoofing",
+      "section": "atk",
+      "n": "ARP Spoofing (ARP Poisoning)",
+      "yr": "1990-yillar",
+      "t": "Zaiflik va ekspluat",
+      "davr": "Hozirgacha",
+      "ta": "Lokal tarmoqda soxta ARP javoblari yuborib, boshqa qurilmalarning trafigini o‘z kompyuteriga yo‘naltirish hujumi.",
+      "tas": "ARP protokoli autentifikatsiyasiz ishlaydi. Hujumchi «bu IP-manzil menda» deb soxta javob yuboradi va qurilmalar o‘z jadvalini yangilaydi, natijada trafik hujumchi orqali o‘tadi.",
+      "kel": "ARP 1982-yilda (RFC 826) yaratilgan; unda himoya mexanizmi nazarda tutilmagan.",
+      "mua": "Hujumlar sinfi; Ettercap, arpspoof kabi vositalar mavjud.",
+      "zai": "ARP protokolida javobni tasdiqlash yo‘qligi.",
+      "mex": "Hujumchi gateway va qurilmaga alohida soxta ARP yuboradi; ikkala tomon trafigi hujumchi orqali o‘tadi (MITM). Faqat bir xil lokal tarmoqda ishlaydi.",
+      "oqi": "Parol va sessiyalarning tutib olinishi, trafikning o‘zgartirilishi, xizmat uzilishi.",
+      "re": "Ommaviy hodisa sifatida emas, korporativ va ochiq Wi-Fi tarmoqlarida pentestlarda keng uchraydi.",
+      "hi": "Dynamic ARP Inspection (DAI) va DHCP snooping; port security; tarmoqni VLAN’larga bo‘lish; HTTPS/VPN; ARP jadvali o‘zgarishini monitoring qilish",
+      "so": "MITM’ning lokal tarmoqdagi eng keng tarqalgan ko‘rinishi.",
+      "L": "A"
+    }
+  ]
+}

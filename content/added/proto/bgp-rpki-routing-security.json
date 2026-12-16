@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "bgp-rpki-routing-security",
+      "section": "proto",
+      "cat": "Internet va manzillash",
+      "yr": "2023",
+      "n": "BGP RPKI (Route Origin Validation) marshrut xavfsizligi",
+      "ta": "Internet magistral tarmoqlarida IP-prefikslarni noqonuniy e’lon qilish (BGP Hijacking) hujumlarining oldini oluvchi kriptografik marshrut tekshiruvi.",
+      "qan": "Mintaqaviy internet registratorlari (RIPE NCC, ARIN) IP-manzil egasiga ROA (Route Origin Authorization) raqamli sertifikatini beradi. Magistral routerlar BGP e’lonlarini RPKI kesh-serveri bilan solishtirib, imzosi noto‘g‘ri (Invalid) marshrutlarni avtomatik rad etadi.",
+      "qay": "Internet provayderlar (ISP), IXP trafik almashinuv nuqtalari, Cloudflare, AWS va yirik avtonom tizimlarda (AS) qo‘llaniladi.",
+      "afz": "Kripto-birjalar, banklar va davlat saytlari trafigini boshqa davlat yoki operator orqali yashirincha burib olish (BGP Hijacking) hujumlarini to‘xtatadi.",
+      "kam": "ROA sertifikatini noto‘g‘ri yangilash legitim IP-prefiksning internetdan uzilib qolishiga olib kelishi mumkin.",
+      "mis": "Begona avtonom tizim bankning IP-diapazonini o‘ziniki deb e’lon qilganda, RPKI ROV yoqilgan routerlar bu marshrutni `Invalid` deb belgilab bloklaydi.",
+      "sv": [
+        "BGP RPKI qanday kiberhujumning oldini oladi?",
+        "BGP Hijacking (begona avtonom tizim tomonidan IP-manzillar diapazonini noqonuniy e’lon qilib, trafikni o‘g‘irlash) hujumining."
+      ],
+      "odd": "BGP — internetdagi yo‘l ko‘rsatkichlari. RPKI esa «bu manzil haqiqatan shu tashkilotniki» deydigan rasmiy muhr. Kimdir soxta yo‘l e’lon qilsa, muhri mos kelmagani uchun rad etiladi."
+    }
+  ]
+}

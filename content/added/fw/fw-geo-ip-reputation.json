@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fw-geo-ip-reputation",
+      "section": "fw",
+      "cat": "Amaliyot va sozlash",
+      "n": "Geo-blocking va IP reputatsiyasi",
+      "yr": "2000-yillar",
+      "ta": "Trafikni mamlakat (geolokatsiya) yoki IP-manzilning zararli tarixi (reputatsiya ro‘yxatlari) bo‘yicha bloklash. Ommaviy skanerlash va botlarni kamaytiradi.",
+      "odd": "Shubhali tarixga ega kishilarni qora ro‘yxat bo‘yicha eshikdan o‘tkazmaslik.",
+      "kim": "Firewall va threat intelligence mahsulotlarida keng qo‘llanadi",
+      "qan": "Firewall IP-manzillarni geolokatsiya bazasi va reputatsiya ro‘yxatlari (masalan, qora ro‘yxatlar, threat feed) bilan solishtiradi. Mos kelsa, ruxsat bermaydi yoki qo‘shimcha tekshiradi.",
+      "qay": "Veb-serverlar, VPN shlyuzlari, boshqaruv panellari.",
+      "afz": "Ommaviy avtomatlashtirilgan hujumlar kamayadi.",
+      "kam": "Geolokatsiya aniq emas; VPN va proksi orqali aylanib o‘tiladi; haqiqiy foydalanuvchi bloklanishi mumkin (false positive).",
+      "mis": "Faqat O‘zbekistondagi foydalanuvchilar uchun mo‘ljallangan ichki xizmat boshqa davlat IP’laridan yopiladi.",
+      "sv": [
+        "Geo-blocking nima uchun yagona himoya bo‘la olmaydi?",
+        "Hujumchi VPN yoki proksi orqali kerakli mamlakat manzilini ishlatishi mumkin va geolokatsiya ba’zan noto‘g‘ri bo‘ladi."
+      ],
+      "qat": "L3–L4"
+    }
+  ]
+}

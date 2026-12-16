@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "eu-nis2-dora",
+      "section": "std",
+      "cat": "Mintaqaviy qonunlar",
+      "yr": "2024",
+      "n": "EU NIS2 Direktivasi va DORA reglamenti",
+      "ta": "Yevropa Ittifoqida kritik infratuzilma (NIS2) hamda moliya-bank sektori (DORA) uchun qabul qilingan qat’iy kiberbarqarorlik qonunlari.",
+      "qan": "NIS2 18 ta kritik sektorni (energetika, transport, sog‘liqni saqlash, raqamli infratuzilma) qamrab olib, jiddiy insident haqida 24 soat ichida dastlabki ogohlantirish berish va rahbariyatning shaxsiy javobgarligini belgilaydi. DORA esa banklar, sug‘urta va ularning bulut/IT provayderlari uchun majburiy TLPT (Threat-Led Penetration Testing) talabini qo‘yadi.",
+      "qay": "Yevropa bozorida ishlovchi banklar, bulut xizmatlari, telekommunikatsiya operatorlari va xalqaro IT pudratchilarda qo‘llaniladi.",
+      "afz": "Kiberxavfsizlikni faqat IT bo‘limi emas, kompaniya direktorlar kengashi darajasidagi majburiyatga aylantiradi.",
+      "kam": "Talablarni bajarmagan tashkilotlarga global aylanmaning 2% gacha yoki 10 mln yevrogacha jarima qo‘llaniladi.",
+      "mis": "Yevropa bankiga xizmat ko‘rsatuvchi bulut provayderi DORA doirasida har 3 yilda bir marta qizil jamoa (Red Team / TLPT) sinovidan o‘tishi shart.",
+      "sv": [
+        "NIS2 direktivasiga ko‘ra tashkilot jiddiy kiberinsident aniqlangandan so‘ng necha soat ichida dastlabki ogohlantirish yuborishi shart?",
+        "24 soat ichida."
+      ]
+    }
+  ]
+}

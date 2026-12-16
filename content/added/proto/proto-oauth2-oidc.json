@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-oauth2-oidc",
+      "section": "proto",
+      "cat": "Xavfsizlik va masofaviy kirish",
+      "n": "OAuth 2.0 va OpenID Connect",
+      "yr": "2012",
+      "ta": "OAuth 2.0 — ilovaga parol bermasdan cheklangan kirish huquqini berish (avtorizatsiya). OpenID Connect esa uning ustidagi autentifikatsiya qatlami («Google bilan kirish»).",
+      "odd": "Mehmonxona kalit kartasi: sizga faqat xonangizni ochish huquqi beriladi, butun mehmonxonani emas.",
+      "kim": "IETF (RFC 6749, RFC 6750); OpenID Foundation (OIDC)",
+      "qan": "Foydalanuvchi provayderda (masalan, Google) tizimga kiradi va ilovaga ruxsat beradi. Ilova authorization code orqali access token oladi, OIDC esa ID token bilan foydalanuvchi kimligini beradi.",
+      "qay": "«Google/Apple bilan kirish», API himoyasi, SSO.",
+      "afz": "Parol ilovaga berilmaydi; ruxsatni qaytarib olish mumkin.",
+      "kam": "Noto‘g‘ri redirect URI yoki token saqlash xavfli; OAuth o‘zi autentifikatsiya emas.",
+      "mis": "Telegram yoki GitHub bilan boshqa saytga kirishda parol saytga emas, provayderga kiritiladi.",
+      "sv": [
+        "OAuth 2.0 va OpenID Connect farqi nima?",
+        "OAuth 2.0 — avtorizatsiya (kirish huquqi berish), OpenID Connect esa uning ustida autentifikatsiya (kimligini tasdiqlash)."
+      ],
+      "qat": "Ilova (L7), HTTPS"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-radius",
+      "section": "proto",
+      "cat": "Xavfsizlik va masofaviy kirish",
+      "n": "RADIUS — tarmoqqa kirish nazorati (AAA)",
+      "yr": "1991",
+      "ta": "Wi-Fi, VPN va kommutatorlarga ulanayotgan foydalanuvchini markaziy serverda tekshiradigan protokol. AAA — autentifikatsiya, avtorizatsiya va hisobga olish.",
+      "odd": "Ofis kirish eshigidagi qo‘riqchi: har bir kiruvchini umumiy ro‘yxat bilan solishtiradi.",
+      "kim": "Livingston Enterprises, keyin IETF (RFC 2865)",
+      "qan": "Tarmoq qurilmasi (NAS) foydalanuvchi ma’lumotini RADIUS serveriga yuboradi; server qabul qiladi yoki rad etadi va ruxsatlarni qaytaradi. 802.1X bilan birga ishlaydi.",
+      "qay": "Korporativ Wi-Fi (WPA2/WPA3-Enterprise), VPN, tarmoq kommutatorlari.",
+      "afz": "Barcha qurilmalar uchun yagona hisob boshqaruvi; ishdan ketgan xodimni bir joyda o‘chirish.",
+      "kam": "Eski RADIUS faqat parol maydonini shifrlaydi; server yagona nuqta bo‘lishi mumkin.",
+      "mis": "Xodim ishdan ketsa, uning hisobi RADIUS’da o‘chiriladi va Wi-Fi hamda VPN’ga kira olmaydi.",
+      "sv": [
+        "AAA qisqartmasi nimani bildiradi?",
+        "Authentication (autentifikatsiya), Authorization (avtorizatsiya) va Accounting (hisobga olish)."
+      ],
+      "qat": "Ilova (L7), UDP/1812–1813"
+    }
+  ]
+}

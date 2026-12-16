@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "ssrf-server-side-request-forgery",
+      "section": "atk",
+      "n": "SSRF (Server-Side Request Forgery)",
+      "yr": "2019",
+      "t": "Zaiflik va ekspluat",
+      "davr": "2010-yillar — hozirgacha",
+      "ta": "Serverni aldab, uning nomidan ichki yoki yopiq manzillarga so‘rov yuborishga majburlash zaifligi.",
+      "tas": "Ilova foydalanuvchi bergan URL’ga o‘zi so‘rov yuborsa (rasm yuklash, webhook), hujumchi URL o‘rniga ichki xizmat yoki bulut metadata manzilini beradi va server javobini qaytaradi.",
+      "kel": "OWASP Top 10 (2021) da alohida toifa sifatida kiritilgan.",
+      "mua": "Hujumlar sinfi.",
+      "zai": "Foydalanuvchi URL’ini tekshirmay serverdan chaqirish; ichki xizmatlar autentifikatsiyasiz ishlashi.",
+      "mex": "Hujumchi http://169.254.169.254/ kabi bulut metadata manziliga so‘rov yuborib vaqtincha kirish kalitlarini oladi.",
+      "oqi": "Bulut kalitlari, ichki xizmatlar va ma’lumotlar bazasiga kirish.",
+      "re": "2019-yilda Capital One’da noto‘g‘ri sozlangan WAF orqali SSRF yordamida AWS metadata xizmatidan kalitlar olinib, ko‘p mijoz ma’lumotlari chiqib ketgan.",
+      "hi": "Chiquvchi so‘rovlar uchun ruxsat etilgan manzillar ro‘yxati (allowlist); IMDSv2; ichki xizmatlarni autentifikatsiya bilan yopish; tarmoq darajasida chiqishni cheklash",
+      "so": "Capital One hodisasi bulut sozlamalarining ham muhimligini ko‘rsatadi.",
+      "L": "S"
+    }
+  ]
+}

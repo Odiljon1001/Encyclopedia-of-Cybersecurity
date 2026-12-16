@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "crypt-one-time-pad",
+      "section": "crypt",
+      "cat": "Asosiy tushunchalar",
+      "n": "One-Time Pad (bir martalik blokнот)",
+      "yr": "1917",
+      "ta": "Kaliti xabar uzunligida, haqiqiy tasodifiy va faqat bir marta ishlatiladigan shifr. To‘g‘ri qo‘llansa, nazariy jihatdan buzib bo‘lmaydi.",
+      "odd": "Har xat uchun yangi, hech kim bilmaydigan alohida qulf.",
+      "kim": "Gilbert Vernam (1917); Claude Shannon mukammal maxfiylikni isbotlagan (1949)",
+      "qan": "Xabar bitlari kalit bitlari bilan XOR qilinadi. Kalit xabar kabi uzun, tasodifiy bo‘lishi va qayta ishlatilmasligi shart.",
+      "qay": "Tarixiy diplomatik va razvedka aloqasi; amalda kalit tarqatish qiyinligi sababli kam.",
+      "afz": "Mukammal maxfiylik (shartlar bajarilsa).",
+      "kam": "Kalitni xavfsiz yetkazish qiyin; kalit qayta ishlatilsa, shifr darrov buziladi.",
+      "mis": "Sovet «Venona» xabarlarida kalit qayta ishlatilgani sababli AQSh ularning ba’zisini ocha olgan.",
+      "sv": [
+        "One-Time Pad qachon buziladi?",
+        "Kalit qayta ishlatilsa, tasodifiy bo‘lmasa yoki xabardan qisqa bo‘lsa."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "dns-tunneling",
+      "section": "atk",
+      "n": "DNS Tunneling",
+      "yr": "2010-yillar",
+      "t": "Zaiflik va ekspluat",
+      "davr": "Hozirgacha",
+      "ta": "Ma’lumotlarni DNS so‘rov va javoblari ichiga yashirib, firewall’dan o‘tkazish usuli.",
+      "tas": "DNS odatda ruxsat etilgani uchun hujumchi domen nomining pastki qismida ma’lumotni kodlab yuboradi. Hujumchining DNS serveri so‘rovni qabul qilib, javobda buyruq qaytaradi.",
+      "kel": "DNS ochiq portlardan foydalanishi tufayli yashirin kanal sifatida ishlatilgan.",
+      "mua": "Turli hujumchi guruhlar (masalan, OilRig guruhi DNS tunnelingdan foydalangani tadqiqotchilar tomonidan hujjatlashtirilgan).",
+      "zai": "DNS trafigi kam tekshirilishi va chiquvchi DNS’ga ruxsat berilishi.",
+      "mex": "Zararli dastur uzun, tasodifiy ko‘rinishdagi subdomenlarga so‘rov yuboradi («xk39…hujumchi.com»), ma’lumot shu nomlarda chiqadi.",
+      "oqi": "Yashirin boshqaruv (C2), ma’lumot sizishi.",
+      "re": "OilRig (APT34) guruhi kampaniyalarida DNS tunneling aniqlangan.",
+      "hi": "Faqat korporativ DNS rezolverga ruxsat berish; DNS trafigi anomaliyasi (uzun nomlar, ko‘p so‘rov) monitoringi; DNS filtr; chiquvchi 53-portni bloklash",
+      "so": "Egress filtering: chiquvchi trafikni cheklash tushunchasi bilan bog‘liq.",
+      "L": "D"
+    }
+  ]
+}

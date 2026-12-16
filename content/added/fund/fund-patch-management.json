@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fund-patch-management",
+      "section": "fund",
+      "cat": "Jarayonlar va boshqaruv",
+      "n": "Patch management — yangilanishlarni boshqarish",
+      "yr": "2000-yillar",
+      "ta": "Dastur va tizimlardagi zaifliklarni tuzatuvchi yangilanishlarni vaqtida aniqlash, sinash va o‘rnatish jarayoni.",
+      "odd": "Tomdagi teshikni yomg‘irdan oldin yopish.",
+      "kim": "CIS Controls, NIST SP 800-40",
+      "qan": "Jarayon: inventarizatsiya → zaiflikni baholash → ustuvorlik (kritik va ekspluatatsiya qilinayotganlar birinchi) → sinov → o‘rnatish → tekshirish. Ustuvorlik uchun CISA KEV va CVSS ishlatiladi.",
+      "qay": "Barcha tashkilot tizimlari.",
+      "afz": "Ko‘p hujumlar yangilanmagan zaiflikdan foydalanadi.",
+      "kam": "Ishlab chiqarish tizimini to‘xtatish xavfi; eski qurilmalar yangilanmaydi.",
+      "mis": "WannaCry’ga qarshi tuzatma hujumdan ikki oy oldin mavjud edi, lekin ko‘pchilik o‘rnatmagan.",
+      "sv": [
+        "Nima uchun yangilash kechiktirilmasligi kerak?",
+        "Hujumchilar e’lon qilingan zaiflikdan tez foydalanadi; yangilanmagan tizimlar eng oson nishon."
+      ]
+    }
+  ]
+}

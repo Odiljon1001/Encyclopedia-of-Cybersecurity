@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "waap-api-protection",
+      "section": "fw",
+      "cat": "Firewall turlari",
+      "n": "WAAP (Web Application and API Protection)",
+      "qat": "L7 (HTTP/2, HTTP/3, REST, GraphQL va gRPC darajasi)",
+      "kim": "AppSec muhandislari, veb-dasturchilar va bulut xavfsizligi jamoalari",
+      "ta": "Klassik WAF, API Security (OpenAPI/GraphQL sxema validatsiyasi), Bot Management va L7 DDoS himoyasini birlashtiruvchi yagona ilova himoya platformasi.",
+      "qan": "WAAP avtomatik ravishda barcha REST/GraphQL endpointlarni kashf etadi (API Discovery), kiruvchi JSON so‘rovlarni OpenAPI sxemasi bilan solishtiradi, BOLA/IDOR urinishlarini hamda brauzer telemetriyasi orqali zararli botlarni bloklaydi.",
+      "qay": "Mobil ilovalar backend’i, fintech API shlyuzlari, e-commerce platformalar va SaaS xizmatlarida (Cloudflare WAAP, AWS WAF, Akamai) qo‘llaniladi.",
+      "afz": "Shadow API va BOLA kabi biznes-mantiq zaifliklarini himoyalaydi, credential stuffing va scraping botlarini to‘xtatadi.",
+      "kam": "Murakkab GraphQL yoki dinamik API sxemalarini doimiy sinxronizatsiya qilishni talab etadi.",
+      "mis": "Hujumchi `/api/v1/users/1002/balance` so‘rovida ID raqamini almashtirib o‘zga hisobni ko‘rmoqchi bo‘lganda, WAAP sessiya tokeni va obyekt egasi mos emasligini aniqlab bloklaydi.",
+      "sv": [
+        "WAAP klassik WAF dan nimasi bilan farq qiladi?",
+        "Klassik WAF asosan XSS/SQLi signaturalarini tekshirsa, WAAP qo‘shimcha ravishda API sxema validatsiyasi, Bot Management va L7 DDoS himoyasini birlashtiradi."
+      ]
+    }
+  ]
+}

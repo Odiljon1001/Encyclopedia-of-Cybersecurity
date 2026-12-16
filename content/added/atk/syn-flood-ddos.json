@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "syn-flood-ddos",
+      "section": "atk",
+      "n": "SYN Flood va Hajmiy DDoS",
+      "yr": "1996",
+      "t": "DDoS",
+      "davr": "1996 — hozirgacha",
+      "ta": "Serverga juda ko‘p ulanish so‘rovi yoki trafik yuborib, uni qonuniy foydalanuvchilarga xizmat ko‘rsata olmaydigan holga keltirish.",
+      "tas": "SYN flood TCP ulanishining uch bosqichli «qo‘l siqish» jarayonini suiiste’mol qiladi: hujumchi SYN paketlarini yuboradi, javobni kutmaydi, server esa yarim ochiq ulanishlarni saqlab resursni to‘ldiradi.",
+      "kel": "1996-yil sentabrida Panix provayderiga qaratilgan SYN flood keng tanilgan; shundan so‘ng CERT ogohlantirish chiqargan (CA-1996-21).",
+      "mua": "Hujumchi guruhlar, botnetlar (masalan, Mirai).",
+      "zai": "TCP protokolining holat saqlashi va manzilni soxtalashtirish imkoniyati.",
+      "mex": "Turlari: hajmiy (bandwidth to‘ldirish), protokolga qaratilgan (SYN flood), ilova darajasidagi (HTTP flood). Kuchaytirish (amplification) usullarida DNS yoki NTP serverlari trafikni ko‘paytiradi.",
+      "oqi": "Xizmat ishlamay qoladi, daromad va obro‘ yo‘qoladi.",
+      "re": "1996-yilda Panix; 2016-yilda Dyn’ga qarshi Mirai botneti (bu bazada alohida mavzular).",
+      "hi": "SYN cookies; tarmoq chegarasida rate limiting; CDN va anti-DDoS xizmatlari; BCP38 (manzil soxtalashtirishni filtrlash); keraksiz UDP xizmatlarni yopish",
+      "so": "Slowloris kabi sekin L7 hujumlar kam trafik bilan serverni band qiladi.",
+      "L": "S"
+    }
+  ]
+}

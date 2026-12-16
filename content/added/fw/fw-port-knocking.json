@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fw-port-knocking",
+      "section": "fw",
+      "cat": "Amaliyot va sozlash",
+      "n": "Port knocking — «taqillatish» orqali ochiladigan port",
+      "yr": "2003",
+      "ta": "Xizmat porti odatda yopiq turadi va faqat oldindan kelishilgan ketma-ketlikdagi portlarga «taqillatilgach» ochiladi. Skanerlashda xizmat ko‘rinmaydi.",
+      "odd": "Maxfiy taqillatish: eshik faqat to‘g‘ri ritmda taqillatsangiz ochiladi.",
+      "kim": "Martin Krzywinski (2003, g‘oya ommalashgan)",
+      "qan": "Firewall yopiq portlarga kelgan urinishlar ketma-ketligini kuzatadi. To‘g‘ri ketma-ketlik kelsa, shu IP uchun vaqtincha SSH kabi portni ochadi.",
+      "qay": "Administratorlar uchun qo‘shimcha himoya qatlami (SSH, boshqaruv).",
+      "afz": "Port skaner uchun yopiq ko‘rinadi.",
+      "kam": "«Maxfiylik orqali xavfsizlik»: ketma-ketlik tutib olinsa takrorlash mumkin; asosiy himoyani almashtirmaydi.",
+      "mis": "SSH porti oddiy skanerlashda yopiq ko‘rinadi, faqat to‘g‘ri taqillatishdan keyin ochiladi.",
+      "sv": [
+        "Port knocking nimaga xizmat qiladi?",
+        "Xizmat portini odatda yopiq tutib, faqat to‘g‘ri ketma-ketlikdan keyin ochadi."
+      ],
+      "qat": "L4"
+    }
+  ]
+}

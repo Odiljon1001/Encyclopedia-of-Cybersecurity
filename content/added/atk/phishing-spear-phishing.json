@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "phishing-spear-phishing",
+      "section": "atk",
+      "n": "Phishing va Spear Phishing",
+      "yr": "1996",
+      "t": "Moliyaviy kiberjinoyat",
+      "davr": "1996 — hozirgacha",
+      "ta": "Soxta xat, sayt yoki xabar orqali foydalanuvchini aldab, parol, karta yoki boshqa maxfiy ma’lumotni olish.",
+      "tas": "Hujumchi bank, kompaniya yoki tanish odam nomidan xabar yuboradi va foydalanuvchini soxta sahifaga kirishga yoki fayl ochishga undaydi. Spear phishing aniq odam yoki tashkilotga moslashtirilgan bo‘ladi.",
+      "kel": "«Phishing» atamasi 1990-yillar o‘rtasida AOL foydalanuvchilariga qaratilgan hujumlar bilan tarqalgan.",
+      "mua": "Jinoiy guruhlar va davlat qo‘llab-quvvatlaydigan guruhlar.",
+      "zai": "Odamning ishonchi, shoshilinchlik hissi, tekshirmaslik.",
+      "mex": "Odatiy belgi: shoshiltirish, shubhali domen, ilova. Zamonaviy variantlar: soxta kirish oynasi (MFA tokenini ham tutadi), QR-kod phishing (quishing).",
+      "oqi": "Akkaunt va pul o‘g‘irlanishi, korporativ tarmoqqa kirish nuqtasi.",
+      "re": "2016-yilda AQSh Demokratik partiyasi Milliy komiteti (DNC) hamda Jon Podesta pochtasiga qaratilgan spear phishing hujumi keng muhokama qilingan.",
+      "hi": "Foydalanuvchilarni o‘qitish va fishing simulyatsiyalari; SPF, DKIM, DMARC; pochta filtri; FIDO2/passkey (soxta saytda ishlamaydi); havolani bosishdan oldin domenni tekshirish",
+      "so": "Vishing — telefon orqali, smishing — SMS orqali; BEC — biznes pochtasini aldash.",
+      "L": "P"
+    }
+  ]
+}

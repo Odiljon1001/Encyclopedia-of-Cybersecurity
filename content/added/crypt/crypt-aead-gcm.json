@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "crypt-aead-gcm",
+      "section": "crypt",
+      "cat": "Simmetrik shifrlash",
+      "n": "AEAD va AES-GCM — shifrlash va yaxlitlik birgalikda",
+      "yr": "2007",
+      "ta": "AEAD shifrlash usullari ma’lumotni shifrlaydi va uning o‘zgartirilmaganini bir vaqtda tasdiqlaydi. AES-GCM va ChaCha20-Poly1305 eng keng tarqalgan.",
+      "odd": "Xatni konvertga solib, ustiga bir vaqtda muhr bosish: ochilsa yoki o‘zgarsa, muhr buziladi.",
+      "kim": "NIST SP 800-38D (GCM); RFC 8439 (ChaCha20-Poly1305)",
+      "qan": "Shifrlash va autentifikatsiya tegi (tag) birgalikda hisoblanadi. Qabul qiluvchi avval tegni tekshiradi; teg mos kelmasa, ma’lumot rad etiladi. Har shifrlashda noyob nonce (IV) kerak.",
+      "qay": "TLS 1.3, IPsec, Wi-Fi (WPA3), disk va fayl shifrlash.",
+      "afz": "Maxfiylik va yaxlitlikni bitta amalda beradi; tez.",
+      "kam": "GCM’da bir xil kalit va nonce takrorlansa, xavfsizlik butunlay buziladi.",
+      "mis": "HTTPS’da TLS 1.3 faqat AEAD shifrlarini qo‘llaydi.",
+      "sv": [
+        "Nima uchun AEAD oddiy CBC’dan yaxshiroq?",
+        "U shifrlash bilan birga ma’lumot o‘zgartirilmaganini tekshiradi, CBC esa yaxlitlikni o‘zi bermaydi."
+      ]
+    }
+  ]
+}

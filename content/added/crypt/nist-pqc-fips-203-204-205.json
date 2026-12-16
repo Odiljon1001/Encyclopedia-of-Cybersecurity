@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "nist-pqc-fips-203-204-205",
+      "section": "crypt",
+      "cat": "Kelajak kriptografiyasi",
+      "yr": "2024",
+      "n": "NIST Post-Quantum Cryptography (FIPS 203, 204, 205)",
+      "ta": "Kvant kompyuterlarining Shor algoritmi hujumiga chidamli ilk rasmiy AQSH/xalqaro kriptografik standartlar to‘plami.",
+      "qan": "RSA va ECC o‘rniga matematik panjaralar (Lattice) va xesh-funksiyalarga asoslangan algoritmlar tasdiqlandi: FIPS 203 (ML-KEM / Kyber) — kalitlarni shifrlash va almashish uchun; FIPS 204 (ML-DSA / Dilithium) va FIPS 205 (SLH-DSA / SPHINCS+) — raqamli imzolar uchun.",
+      "qay": "TLS 1.3, VPN, PKI sertifikatlar, apparat xavfsizlik modullari (HSM), dasturiy ta’minot imzolari va davlat aloqa tizimlarida qo‘llaniladi.",
+      "afz": "Kvant kompyuterlari paydo bo‘lganda ham shifrlangan ma’lumotlar va raqamli imzolar buzilmasligini ta’minlaydi.",
+      "kam": "Ochiq kalit va imzo hajmi RSA/ECDSA ga nisbatan bir necha barobar katta (masalan, ML-DSA imzosi ~2.4 KB).",
+      "mis": "Bulut provayderlari va brauzerlar TLS ulanishlarda RSA/ECDH o‘rniga FIPS 203 (ML-KEM-768) algoritmiga o‘tishni boshladi.",
+      "sv": [
+        "NIST PQC standartlarida FIPS 203 va FIPS 204 nima uchun ishlatiladi?",
+        "FIPS 203 (ML-KEM) kalit almashinuvi va shifrlash uchun, FIPS 204 (ML-DSA) esa raqamli imzolar uchun."
+      ]
+    }
+  ]
+}

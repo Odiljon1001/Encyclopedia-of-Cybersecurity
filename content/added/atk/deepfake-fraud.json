@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "deepfake-fraud",
+      "section": "atk",
+      "n": "Deepfake va Ovoz klonlash orqali firibgarlik",
+      "yr": "2024",
+      "t": "Moliyaviy kiberjinoyat",
+      "davr": "2019 — hozirgacha",
+      "ta": "Sun’iy intellekt yordamida soxta video yoki ovoz yaratib, odamni aldash.",
+      "tas": "Hujumchi ochiq yozuvlardan rahbar yoki qarindosh ovozi va yuzini sintez qiladi, video qo‘ng‘iroq yoki ovozli xabar orqali pul o‘tkazishni so‘raydi.",
+      "kel": "Generativ AI modellari arzon va ommabop bo‘lgach tarqalgan.",
+      "mua": "Jinoiy guruhlar.",
+      "zai": "Ovoz va videoga ishonch, ikkinchi kanal orqali tekshirmaslik.",
+      "mex": "Tayyor vositalar bilan bir necha daqiqalik namunadan ovoz klonlanadi.",
+      "oqi": "Moliyaviy yo‘qotish, obro‘ zarari.",
+      "re": "2024-yilda Gonkongdagi Arup kompaniyasi xodimi soxta video qo‘ng‘iroq orqali taxminan 25 million dollarga aldangan (kompaniya tasdiqlagan).",
+      "hi": "Pul o‘tkazish uchun qo‘shimcha tasdiqlash kanali; oldindan kelishilgan maxfiy so‘z; kutilmagan shoshilinch so‘rovlarga shubha; xodimlarni o‘qitish; kontent kelib chiqishini tekshirish",
+      "so": "BEC va vishing’ning yangi shakli.",
+      "L": "D"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "edit": {
+    "fund-cia": {
+      "odd": "Uchta va’da: sir saqlansin (faqat kerakli odam ko‘rsin), o‘zgartirilmasin, kerak paytda ochilsin. Masalan, bank hisobingiz: boshqa odam ko‘rmasin, summani o‘zgartirmasin, kirmoqchi bo‘lsangiz ishlasin."
+    },
+    "fund-authn-authz": {
+      "odd": "Avval «Siz kimsiz?» (autentifikatsiya: parol, kod), keyin «Sizga nima mumkin?» (avtorizatsiya). Bino kirishida: avval propusk ko‘rsatasiz, keyin faqat o‘z xonangizga kira olasiz."
+    },
+    "fund-defense": {
+      "odd": "Bitta qulf o‘rniga bir nechta qatlam: eshik, signalizatsiya, kamera. Bittasi buzilsa, boshqalari to‘xtatadi."
+    },
+    "fund-threat": {
+      "odd": "Tahdid — zarar yetkazishi mumkin bo‘lgan narsa yoki odam. Avval «kim va nima uchun hujum qilishi mumkin?» deb o‘ylaymiz, keyin himoya tanlaymiz."
+    },
+    "fund-zerotrust": {
+      "odd": "«Hech kimga ishonma, har safar tekshir». Ofis ichidagi odam ham avtomatik ishonchli hisoblanmaydi."
+    },
+    "fund-killchain": {
+      "odd": "Hujum bir zarbada emas, zanjir bosqichlari bilan bo‘ladi: razvedka, kirish, mustahkamlanish, maqsad. Zanjirning istalgan halqasini uzsangiz, hujum to‘xtaydi."
+    },
+    "fund-risk": {
+      "odd": "Xavf = ehtimollik × zarar. Eng ko‘p zarar beradigan va tez-tez bo‘ladigan narsalardan boshlab himoya qilamiz."
+    },
+    "fund-ir": {
+      "odd": "Hodisa bo‘lganda tayyor reja: aniqlash, to‘xtatish, tozalash, tiklash, xulosa chiqarish. Yong‘in rejasi kabi: oldindan tayyor bo‘lsa, vahima kamayadi."
+    },
+    "fund-backup": {
+      "odd": "Muhim fayllarning nusxasini boshqa joyda saqlash. Tizim buzilsa yoki viruslansa, nusxadan qayta tiklaysiz. Nusxani ba’zan tiklab sinab turing."
+    },
+    "fund-social": {
+      "odd": "Dasturni emas, odamni aldash: «Men IT bo‘limdanman, parolingizni ayting». Texnika kuchli bo‘lsa ham, odam eng zaif halqa bo‘lishi mumkin."
+    },
+    "crypt-aes": {
+      "odd": "Bir xil kalit bilan qulflab, shu kalit bilan ochiladigan juda tez qulf. Katta fayllar va trafikni shifrlashda ishlatiladi."
+    },
+    "crypt-rsa": {
+      "odd": "Ikki kalit: ochiq kalit (hamma biladi) bilan qulflanadi, faqat maxfiy kalit bilan ochiladi. Pochta qutisi: xat tashlash hammaga mumkin, ochish faqat egasida."
+    },
+    "crypt-dh": {
+      "odd": "Ikki kishi ochiq kanalda gaplashib, kuzatuvchi bilmaydigan umumiy sirni hosil qiladi. Rang aralashtirish misoli: umumiy rangni hamma biladi, shaxsiy rangni hech kim."
+    },
+    "crypt-pki": {
+      "odd": "«Bu ochiq kalit rostdan shu saytniki» ekanini kafolatlovchi tizim. Sertifikat — saytning raqamli pasporti, uni ishonchli tashkilot (CA) imzolaydi."
+    },
+    "crypt-caesar": {
+      "odd": "Har harfni alifboda bir necha o‘rin siljitish. Eng oddiy shifr; bolalar o‘yinidek, lekin g‘oyani tushunishga yaxshi. Bugun osongina buziladi."
+    },
+    "fw-stateful": {
+      "odd": "Firewall suhbatni eslab qoladi: sizning so‘rovingizga javob kelsa, o‘tkazadi; so‘ralmagan begona paketni to‘xtatadi."
+    },
+    "fw-nat": {
+      "odd": "Uydagi ko‘p qurilma internetda bitta umumiy manzil bilan ko‘rinadi. Router «kim nima so‘ragan»ni jadvalda yozib, javobni to‘g‘ri qurilmaga yetkazadi."
+    },
+    "tl-mfa": {
+      "odd": "Parolga qo‘shimcha ikkinchi tasdiq: telefondagi kod yoki barmoq izi. Parol o‘g‘irlansa ham, kirish qiyin bo‘ladi.",
+      "sv": [
+        "Parolga qo‘shimcha ikkinchi omil (kod, kalit) so‘raydigan himoya usuli qaysi?",
+        "MFA"
+      ]
+    },
+    "tl-vpn": {
+      "odd": "Internetdagi shaxsiy yopiq «quvur»: ma’lumotingiz shifrlanib, ochiq Wi‑Fi'da ham begona ko‘rmaydi.",
+      "sv": [
+        "Qurilma bilan tarmoq orasida shifrlangan tunnel hosil qiladigan texnologiya qaysi?",
+        "VPN"
+      ]
+    },
+    "tl-siem": {
+      "odd": "Hamma qurilma va dasturlarning jurnallarini bir joyga yig‘ib, shubhali holatda ogohlantiruvchi markaziy «kuzatuv xonasi».",
+      "sv": [
+        "Turli manbalardagi jurnal va hodisalarni bir joyga yig‘ib, o‘zaro bog‘lab tahlil qiladigan tizim turi qaysi?",
+        "SIEM"
+      ]
+    },
+    "tl-wireshark": {
+      "sv": [
+        "Tarmoqdagi paketlarni grafik oynada ushlab, protokollar bo‘yicha tahlil qiladigan dastur qaysi?",
+        "Wireshark"
+      ]
+    },
+    "tl-nmap": {
+      "sv": [
+        "Tarmoqdagi qurilmalar va ularning ochiq portlarini aniqlaydigan mashhur skaner qaysi?",
+        "Nmap"
+      ]
+    },
+    "tl-zeek": {
+      "sv": [
+        "Trafikni jurnallarga aylantirib, tarmoqni chuqur kuzatadigan ochiq tarmoq monitoringi platformasi qaysi?",
+        "Zeek"
+      ]
+    },
+    "tl-nessus": {
+      "sv": [
+        "Tenable kompaniyasining tijoriy zaiflik skaneri qaysi?",
+        "Nessus"
+      ]
+    },
+    "tl-openvas": {
+      "sv": [
+        "Nessus’ga ochiq kodli muqobil sifatida paydo bo‘lgan zaiflik skaneri qaysi?",
+        "OpenVAS (Greenbone)"
+      ]
+    },
+    "tl-zap": {
+      "sv": [
+        "OWASP loyihasining veb-ilovalardagi zaifliklarni topuvchi bepul skaneri qaysi?",
+        "OWASP ZAP"
+      ]
+    },
+    "tl-metasploit": {
+      "sv": [
+        "Tayyor ekspluat modullari to‘plami bo‘lgan penetratsion test freymvorki qaysi?",
+        "Metasploit Framework"
+      ]
+    },
+    "tl-burp": {
+      "sv": [
+        "Brauzer va sayt orasidagi so‘rovlarni to‘xtatib o‘zgartirishga imkon beradigan veb-xavfsizlik vositasi qaysi?",
+        "Burp Suite"
+      ]
+    },
+    "tl-kali": {
+      "sv": [
+        "Xavfsizlik vositalari oldindan o‘rnatilgan, penetratsion testlar uchun Linux distributivi qaysi?",
+        "Kali Linux"
+      ]
+    },
+    "tl-ids": {
+      "sv": [
+        "Qaysi tizim hujumni faqat aniqlab ogohlantiradi, IPS esa uni to‘sadi?",
+        "IDS"
+      ]
+    },
+    "tl-snort": {
+      "sv": [
+        "Cisco’ga tegishli, qoidalarga asoslangan klassik ochiq kodli IDS/IPS qaysi?",
+        "Snort"
+      ]
+    },
+    "tl-suricata": {
+      "sv": [
+        "Ko‘p oqimli (multi-thread) ishlaydigan ochiq kodli IDS/IPS qaysi?",
+        "Suricata"
+      ]
+    },
+    "tl-splunk": {
+      "sv": [
+        "Mashina ma’lumotlarini yig‘ib qidirish va tahlil qilishga mo‘ljallangan tijoriy platforma qaysi?",
+        "Splunk"
+      ]
+    },
+    "tl-wazuh": {
+      "sv": [
+        "SIEM va XDR imkoniyatlarini birlashtirgan ochiq kodli platforma qaysi?",
+        "Wazuh"
+      ]
+    },
+    "tl-edr": {
+      "sv": [
+        "Kompyuter va serverlardagi shubhali faoliyatni aniqlab, unga javob beradigan yechim turi qaysi?",
+        "EDR"
+      ]
+    },
+    "tl-jtr": {
+      "sv": [
+        "Parol xeshlarining kuchsizligini tekshiradigan klassik dastur qaysi?",
+        "John the Ripper"
+      ]
+    },
+    "tl-hashcat": {
+      "sv": [
+        "GPU kuchidan foydalanib parol xeshlarini juda tez tekshiradigan dastur qaysi?",
+        "Hashcat"
+      ]
+    },
+    "tl-veracrypt": {
+      "sv": [
+        "Butun disk yoki fayl konteynerini shifrlaydigan ochiq dastur qaysi?",
+        "VeraCrypt"
+      ]
+    },
+    "tl-pm": {
+      "sv": [
+        "Har bir sayt uchun noyob parollarni xavfsiz saqlab beradigan dastur turi qaysi?",
+        "Parol menejeri"
+      ]
+    },
+    "tl-autopsy": {
+      "sv": [
+        "Disk imijini tahlil qilish uchun ishlatiladigan forensika dasturi qaysi?",
+        "Autopsy"
+      ]
+    },
+    "tl-volatility": {
+      "sv": [
+        "Kompyuter operativ xotirasi (RAM) tasvirini tahlil qiladigan forensika vositasi qaysi?",
+        "Volatility"
+      ]
+    },
+    "tl-av": {
+      "sv": [
+        "Zararli dasturlarni imzo va xatti-harakat bo‘yicha aniqlab o‘chiradigan himoya dasturi qaysi?",
+        "Antivirus"
+      ]
+    },
+    "tl-crowdstrike": {
+      "sv": [
+        "Bulutga asoslangan EDR/XDR platformasi bo‘lgan Falcon qaysi kompaniyaniki?",
+        "CrowdStrike Falcon"
+      ]
+    },
+    "tl-sentinelone": {
+      "sv": [
+        "AI yordamida zararli faoliyatni real vaqtda avtomatik to‘xtatadigan EDR/XDR qaysi?",
+        "SentinelOne"
+      ]
+    },
+    "tl-defender": {
+      "sv": [
+        "Microsoft ekotizimiga chuqur integratsiyalangan EDR/XDR yechimi qaysi?",
+        "Microsoft Defender for Endpoint"
+      ]
+    },
+    "tl-elastic": {
+      "sv": [
+        "ELK steki asosidagi ochiq kodli SIEM va jurnal tahlil platformasi qaysi?",
+        "Elastic Security (ELK)"
+      ]
+    },
+    "tl-qradar": {
+      "sv": [
+        "IBM kompaniyasining korporativ SIEM tizimi qaysi?",
+        "IBM QRadar"
+      ]
+    },
+    "tl-sqlmap": {
+      "sv": [
+        "SQL injection zaifligini avtomatik topib ekspluat qiladigan ochiq vosita qaysi?",
+        "sqlmap"
+      ]
+    },
+    "tl-ghidra": {
+      "sv": [
+        "Binar faylni decompile qiladigan, AQSh NSA ishlab chiqqan bepul reverse engineering vositasi qaysi?",
+        "Ghidra"
+      ]
+    },
+    "tl-ida": {
+      "sv": [
+        "Tijoriy reverse engineering standarti hisoblangan disassembler qaysi?",
+        "IDA Pro"
+      ]
+    },
+    "tl-ftk": {
+      "sv": [
+        "Raqamli forensika uchun dalil buzilmasdan disk imijini olish vositasi qaysi?",
+        "FTK Imager"
+      ]
+    },
+    "tl-tcpdump": {
+      "sv": [
+        "Buyruq qatorida (CLI) paketlarni ushlaydigan klassik vosita qaysi?",
+        "tcpdump"
+      ]
+    },
+    "tl-yara": {
+      "sv": [
+        "Zararli dasturlarni matn va bayt namunalari bo‘yicha aniqlovchi qoidalar formati qaysi?",
+        "YARA"
+      ]
+    },
+    "tl-sigma": {
+      "sv": [
+        "SIEM turiga bog‘liq bo‘lmagan, jurnalni aniqlash qoidalari uchun ochiq format qaysi?",
+        "Sigma"
+      ]
+    },
+    "tl-mitre-attack": {
+      "sv": [
+        "Hujumchilarning taktika va texnikalari katalogi (matritsa) qaysi?",
+        "MITRE ATT&CK"
+      ]
+    },
+    "tl-ossem": {
+      "sv": [
+        "Jurnal ma’lumotlari modeli va normalizatsiyasi uchun ochiq freymvork qaysi?",
+        "OSSEM"
+      ]
+    }
+  },
+  "hide": [
+    "std-csf",
+    "std-iso",
+    "std-nis2",
+    "std-nist",
+    "std-pci"
+  ],
+  "add": []
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "csrf-cross-site-request-forgery",
+      "section": "atk",
+      "n": "CSRF (Cross-Site Request Forgery)",
+      "yr": "2001",
+      "t": "Zaiflik va ekspluat",
+      "davr": "2001 — hozirgacha",
+      "ta": "Foydalanuvchi tizimga kirgan holatida uning brauzerini aldab, boshqa saytga uning nomidan so‘rov yuborishga majburlaydigan hujum.",
+      "tas": "Brauzer cookie’ni har bir so‘rovga avtomatik qo‘shadi. Hujumchi zararli sahifa yoki rasm orqali bank, pochta yoki admin panelga so‘rov yuborishni uyushtiradi, sayt esa so‘rovni qonuniy deb hisoblaydi.",
+      "kel": "Atama va hujum tavsifi 2001-yilda xavfsizlik ro‘yxatlarida muhokama qilingan.",
+      "mua": "Hujumlar sinfi.",
+      "zai": "Sayt so‘rov foydalanuvchi niyatidan kelganini tekshirmaydi, faqat cookie’ga tayanadi.",
+      "mex": "Foydalanuvchi tizimga kirgan holda hujumchining sahifasini ochadi; sahifadagi yashirin forma parolni o‘zgartirish yoki pul o‘tkazish so‘rovini avtomatik yuboradi.",
+      "oqi": "Parol yoki pochtani o‘zgartirish, pul o‘tkazish, ma’lumotlarni o‘chirish — foydalanuvchining huquqlari doirasida.",
+      "re": "2008-yilda Princeton tadqiqotchilari ING Direct kabi mashhur saytlarda CSRF zaifliklarini ko‘rsatib bergan.",
+      "hi": "CSRF-token (har bir forma uchun tasodifiy qiymat); SameSite cookie atributi; muhim amallarda qayta autentifikatsiya; Origin va Referer sarlavhalarini tekshirish",
+      "so": "XSS dan farqi: CSRF javobni o‘qiy olmaydi, faqat amal bajartiradi.",
+      "L": "C"
+    }
+  ]
+}

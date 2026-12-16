@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-rdp",
+      "section": "proto",
+      "cat": "Xavfsizlik va masofaviy kirish",
+      "n": "RDP — Windows masofaviy ish stoli",
+      "yr": "1998",
+      "ta": "Boshqa kompyuter ish stolini tarmoq orqali ko‘rish va boshqarish protokoli (3389-port). Ransomware hujumlarining eng ko‘p kirish nuqtalaridan biri.",
+      "odd": "Boshqa shahardagi kompyuter oldida o‘tirgandek ishlash.",
+      "kim": "Microsoft (Terminal Services)",
+      "qan": "Mijoz serverga ulanadi va ekran tasviri hamda klaviatura/sichqoncha hodisalari almashiladi. Zamonaviy versiyalar TLS va NLA (Network Level Authentication) qo‘llaydi.",
+      "qay": "Ofis xodimlarining uydan ishlashi, administratorlar, bulut virtual mashinalari.",
+      "afz": "Qulay; to‘liq grafik muhit.",
+      "kam": "Internetga ochiq 3389 doimiy brute force nishoni; BlueKeep kabi zaifliklar.",
+      "mis": "Hujumchilar ochiq RDP ni skanerlab parolni tanlaydi va ransomware o‘rnatadi.",
+      "sv": [
+        "RDP ni xavfsiz ishlatish uchun nima qilish kerak?",
+        "Uni to‘g‘ridan-to‘g‘ri internetga ochmaslik, VPN yoki shlyuz orqali, NLA va MFA bilan ishlatish."
+      ],
+      "qat": "Ilova (L7), TCP/3389"
+    }
+  ]
+}

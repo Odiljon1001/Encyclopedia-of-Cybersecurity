@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fund-digital-hygiene",
+      "section": "fund",
+      "cat": "Asosiy tushunchalar",
+      "n": "Raqamli gigiena — har kunlik xavfsiz odatlar",
+      "yr": "Hozirgacha",
+      "ta": "Oddiy odatlar xavfning katta qismini oldini oladi: yangilash, MFA, noyob parollar, zaxira nusxa, shubhali havolaga bosmaslik va ommaviy Wi-Fi’da ehtiyot bo‘lish.",
+      "odd": "Tishni tozalash kabi: har kuni kichik odat, kattaroq muammolarni oldini oladi.",
+      "kim": "NIST va CISA «Cybersecurity Basics»",
+      "qan": "Tavsiyalar: qurilma va ilovalarni yangilash; barcha muhim akkauntda MFA; parol menejeri; 3-2-1 zaxira; ijtimoiy tarmoqda shaxsiy ma’lumotni cheklash; shubhali xatni tekshirish.",
+      "qay": "Har bir foydalanuvchi.",
+      "afz": "Arzon va juda samarali.",
+      "kam": "Intizom talab qiladi; bir marta emas, doimiy.",
+      "mis": "Havolani ochishdan oldin domenni tekshirib, so‘ng parolni kiritish.",
+      "sv": [
+        "Qaysi odat shaxsiy xavfsizlikka eng katta ta’sir qiladi?",
+        "Barcha muhim akkauntlarda MFA yoqish va noyob parollardan foydalanish."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "xss-cross-site-scripting",
+      "section": "atk",
+      "n": "XSS (Cross-Site Scripting)",
+      "yr": "1999",
+      "t": "Zaiflik va ekspluat",
+      "davr": "1999 — hozirgacha",
+      "ta": "Ishonchli veb-sahifaga hujumchining JavaScript kodi kiritilib, u boshqa foydalanuvchilar brauzerida shu saytning nomidan ishga tushadigan hujum.",
+      "tas": "Sayt foydalanuvchi matnini (izoh, qidiruv, profil) tozalamasdan sahifaga chiqarsa, hujumchi yozgan skript har bir tashrif buyuruvchining brauzerida bajariladi. Skript cookie, sessiya tokeni yoki sahifa mazmunini o‘qib, hujumchiga yuborishi mumkin.",
+      "kel": "Atama 1999-yilda Microsoft xavfsizlik mutaxassislari muhokamasida paydo bo‘lgan.",
+      "mua": "Hujumlar sinfi, muallifi yo‘q.",
+      "zai": "Foydalanuvchi ma’lumotini HTML ga chiqarishda kodlamaslik (output encoding yo‘qligi).",
+      "mex": "Uch turi bor: Stored (kod serverda saqlanadi), Reflected (kod havola orqali qaytariladi), DOM-based (brauzerdagi JavaScript xatosi). Foydalanuvchi zararli havolani ochsa yoki ifloslangan sahifani ko‘rsa, skript ishga tushadi.",
+      "oqi": "Sessiyani o‘g‘irlash, soxta kirish oynasi ko‘rsatish, foydalanuvchi nomidan amal bajarish.",
+      "re": "2005-yilda MySpace’dagi «Samy» chervi XSS orqali taxminan 20 soat ichida bir milliondan ortiq profilga tarqalgan.",
+      "hi": "Chiqarishda kontekstga mos kodlash (HTML, atribut, JavaScript); Content-Security-Policy; HttpOnly va Secure cookie; zamonaviy freymvorklarning avtomatik escape imkoniyatidan foydalanish; kiritishni tekshirish",
+      "so": "CSRF foydalanuvchi brauzeriga ishonchdan, XSS esa saytga brauzerning ishonchidan foydalanadi.",
+      "L": "X"
+    }
+  ]
+}

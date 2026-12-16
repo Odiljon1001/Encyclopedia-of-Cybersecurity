@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "cryptojacking",
+      "section": "atk",
+      "n": "Cryptojacking",
+      "yr": "2017",
+      "t": "Zararli dastur",
+      "davr": "2017 — hozirgacha",
+      "ta": "Boshqa odamning kompyuteri yoki bulut resursini ruxsatsiz kriptovalyuta qazishga ishlatish.",
+      "tas": "Zararli skript yoki dastur protsessor va GPU quvvatini yashirincha qazish uchun ishlatadi. Qurilma sekinlashadi, elektr va bulut hisobi oshadi.",
+      "kel": "2017-yilda brauzer ichida ishlovchi Coinhive xizmati keng ommalashgan (2019-yilda yopilgan).",
+      "mua": "Jinoiy guruhlar.",
+      "zai": "Himoyasiz bulut konsollari, yangilanmagan serverlar, zararlangan sayt.",
+      "mex": "Yo‘llar: zararli sayt skripti, zararlangan dastur, noto‘g‘ri sozlangan konteyner yoki bulut API.",
+      "oqi": "Resurs sarfi, ish tezligining pasayishi, katta bulut hisobi.",
+      "re": "2018-yilda Tesla’ning Kubernetes boshqaruv konsoli himoyasiz bo‘lgani uchun bulut resurslari qazish uchun ishlatilgan (RedLock tadqiqotchilari xabar bergan).",
+      "hi": "Bulut konsollarini parol va tarmoq cheklovi bilan himoya qilish; resurs sarfi monitoringi va ogohlantirish; reklama/skript bloklash; konteyner tasvirlarini tekshirish",
+      "so": "Ransomware’dan farqi: ma’lumotni emas, hisoblash quvvatini o‘g‘irlaydi.",
+      "L": "C"
+    }
+  ]
+}

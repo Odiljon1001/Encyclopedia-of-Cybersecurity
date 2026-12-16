@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-syslog",
+      "section": "proto",
+      "cat": "Xavfsizlik va masofaviy kirish",
+      "n": "Syslog — hodisa jurnallarini markazlashtirish",
+      "yr": "1980",
+      "ta": "Qurilma va serverlardan log xabarlarini markaziy serverga yuborish protokoli (UDP/TCP 514, TLS bilan 6514). SIEM tizimlarining asosiy manbalaridan biri.",
+      "odd": "Har bir bo‘limdan kunlik hisobotni bitta arxivga yig‘ish.",
+      "kim": "Eric Allman (sendmail), keyinroq IETF (RFC 5424)",
+      "qan": "Qurilma log xabarini severity (darajasi) va facility (manbasi) bilan yuboradi. Markaziy server yig‘ib, saqlaydi va tahlil qiladi.",
+      "qay": "Router, firewall, Linux serverlar, SIEM.",
+      "afz": "Hodisani tekshirish uchun yagona joy; hujumchi lokal logni o‘chirsa ham nusxa qoladi.",
+      "kam": "UDP’da xabarlar yo‘qolishi mumkin; shifrlanmagan syslog soxtalashtirilishi mumkin.",
+      "mis": "Firewall loglari Syslog orqali SIEM’ga yuboriladi va shubhali skanerlash ogohlantirishi hosil bo‘ladi.",
+      "sv": [
+        "Loglarni markaziy serverga yuborishning xavfsizlikdagi foydasi nima?",
+        "Hujumchi qurilmadagi lokal logni o‘chirsa ham, hodisa izlari markaziy serverda saqlanadi."
+      ],
+      "qat": "Ilova (L7), UDP/TCP 514"
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+ "protoCats": [
+  "Asosiy tushunchalar",
+  "Internet va manzillash",
+  "Lokal tarmoq (kanal qatlami)",
+  "Veb va fayllar",
+  "Elektron pochta",
+  "Xavfsizlik va masofaviy kirish"
+ ],
+ "proto": [
+  {
+   "id": "proto-nima",
+   "cat": "Asosiy tushunchalar",
+   "n": "Protokol nima? (Kompyuterlar muloqot qoidasi)",
+   "yr": "1969-yildan",
+   "kim": "ARPANET va IETF muhandislari",
+   "odd": "Tasavvur qil, sen do‘sting bilan ratsiya (walkie-talkie) orqali gaplashyapsan. Gaplashishdan oldin qoida kelishib olasizlar: «Avval ‘Alo’ deymiz, gap tugagach ‘Qabul’ deymiz, eshitilmasa ‘Qaytar’ deymiz». Kompyuter va telefonlar ham bir-biri bilan adashmasdan gaplashishi uchun shunday kelishilgan qoidalar to‘plamidan foydalanadi — ana shu qoidalar PROTOKOL deyiladi!",
+   "ta": "Tarmoq protokoli — kompyuter, telefon va serverlar o‘rtasida ma’lumot almashish tartibi, formati va xatolarni tekshirish qoidalari to‘plami.",
+   "qan": "Har bir protokol 3 savolga javob beradi: 1) Muloqotni kim va qanday boshlaydi? 2) Ma’lumot qanday qadoqlanadi (sarlavha, manzil, matn)? 3) Paket yo‘qolsa yoki xato kelsa nima qilinadi?",
+   "qay": "Internetdagi har bir harakatda: sayt ochish, YouTube ko‘rish, Telegramda yozish, Wi-Fi ga ulanish.",
+   "afz": "Turli kompaniyalar yaratgan qurilmalar (iPhone, Windows, Linux server) bir-birini xatosiz tushunadi.",
+   "kam": "Eski protokollarda (HTTP, FTP, Telnet) ma’lumotlar shifrlanmagan — ularni zamonaviy xavfsiz turlariga almashtirish kerak.",
+   "mis": "Brauzerda bitta saytni ochganingizda bir vaqtning o‘zida DNS, TCP, TLS, HTTPS va IP protokollari hamjihat ishlaydi.",
+   "sv": [
+    "Tarmoq protokoli nima vazifani bajaradi?",
+    "Qurilmalar o‘rtasida ma’lumot almashishning umumiy qoidalari va tartibini belgilaydi."
+   ],
+   "y": 1969,
+   "tl": "Asosiy tushunchalar: Har bir protokol 3 savolga javob beradi: 1) Muloqotni kim va qanday boshlaydi?"
+  },
+  {
+   "id": "proto-ip",
+   "cat": "Internet va manzillash",
+   "n": "IP (Internet Protocol) — Internetdagi uy manzili",
+   "yr": "1974 (IPv4); 1998 (IPv6)",
+   "kim": "Vint Cerf va Bob Kahn",
+   "odd": "Pochta xati do‘stingga yetib borishi uchun konvert ustiga uning shahri, ko‘chasi va uy raqami yoziladi. Internetda har bir telefon va kompyuterning o‘z «uy manzili» bor — bu IP-manzil. IP protokoli ma’lumot paketlari ustiga «kimdan» va «kimga» ekanini yozib, routerlar orqali to‘g‘ri uyga yetkazib beradi.",
+   "ta": "Tarmoq darajasidagi (L3) asosiy protokol bo‘lib, har bir qurilmaga noyob IP-manzil beradi va paketlarni tarmoqlararo marshrutlaydi.",
+   "qan": "Ma’lumot kichik paketlarga bo‘linadi va har bir paket sarlavhasiga manba IP hamda manzil IP yoziladi. Routerlar paketni manzilga eng yaqin keyingi routerga uzatadi. IPv4 32-bitli (masalan, 192.168.1.1), IPv6 esa 128-bitli manzillardan foydalanadi.",
+   "qay": "Barcha internet va lokal tarmoq qurilmalarida (kompyuter, smartfon, server, router).",
+   "afz": "Dunyodagi milliardlab qurilmalarni yagona tarmoqqa birlashtiradi.",
+   "kam": "IP ning o‘zi paket yetib borganini kafolatlamaydi va shifrlamaydi (buning uchun TCP va TLS qo‘shiladi).",
+   "mis": "Google serverining IPv4 manzili: 142.250.185.78 — barcha so‘rovlar shu manzilga yo‘naltiriladi.",
+   "sv": [
+    "IP protokolining asosiy vazifasi nima?",
+    "Qurilmalarga IP-manzil berish va paketlarni manzilgacha marshrutlash."
+   ],
+   "y": 1974,
+   "tl": "Internet va manzillash: Ma’lumot kichik paketlarga bo‘linadi va har bir paket sarlavhasiga manba IP hamda manzil IP yoziladi."
+  },
+  {
+   "id": "proto-tcp",
+   "cat": "Internet va manzillash",
+   "n": "TCP — Ishonchli va tartibli kuryer",
+   "yr": "1974",
+   "kim": "Vint Cerf va Bob Kahn",
+   "odd": "Katta 1000 bo‘lakli pazlni do‘stingga pochta orqali yubormoqchisan. TCP har bir bo‘lakka raqam qo‘yadi (1, 2, 3...), do‘sting qo‘ng‘iroq qilib «tayyorman» deganidan keyin jo‘natadi va har bir quti yetib borganini tekshiradi. Agar 7-quti yo‘lda tushib qolsa, TCP uni qaytadan yuboradi va oxirida barcha bo‘laklarni 1 dan 1000 gacha tartiblab terib chiqadi!",
+   "ta": "Transport darajasidagi (L4) ulanishga asoslangan (connection-oriented) protokol — ma’lumotlarning to‘liq, xatosiz va aniq tartibda yetib borishini kafolatlaydi.",
+   "qan": "Avval 3 bosqichli «qo‘l siqish» (SYN → SYN-ACK → ACK) bilan ulanish o‘rnatiladi. Ma’lumot raqamlangan segmentlarga bo‘linadi; qabul qiluvchi har birini ACK bilan tasdiqlaydi, yo‘qolgan paket qayta yuboriladi.",
+   "qay": "Veb-saytlar (HTTP/HTTPS), elektron pochta (SMTP/IMAP), fayl yuklash, bank ilovalari.",
+   "afz": "100% ishonchli: birorta bayt ham yo‘qolmaydi va tartibi buzilmaydi.",
+   "kam": "Har bir paketni tekshirgani uchun UDP ga qaraganda biroz sekinroq; SYN Flood hujumlariga uchrashi mumkin.",
+   "mis": "Fayl yoki rasm yuklaganingizda birorta piksel buzilmasligi aynan TCP sharofati bilan ta’minlanadi.",
+   "sv": [
+    "TCP ulanishni qanday o‘rnatadi?",
+    "3 bosqichli qo‘l siqish (Three-way handshake: SYN, SYN-ACK, ACK) orqali."
+   ],
+   "y": 1974,
+   "tl": "Internet va manzillash: Avval 3 bosqichli «qo‘l siqish» (SYN → SYN-ACK → ACK) bilan ulanish o‘rnatiladi."
+  },
+  {
+   "id": "proto-udp",
+   "cat": "Internet va manzillash",
+   "n": "UDP — Tezkor «qog‘oz samolyot» pochtasi",
+   "yr": "1980",
+   "kim": "David P. Reed",
+   "odd": "UDP xuddi do‘stingga ketma-ket qog‘oz samolyotcha uchirgandek ishlaydi: u «yetib bordimi?» deb kutib o‘tirmaydi, shunchaki juda tez uchiraveradi! Jonli futbol ko‘rayotganingda yoki onlayn o‘yin o‘ynayotganingda 1 soniya oldingi kadrni kutib o‘tirish shart emas — eng muhimi tezlik.",
+   "ta": "Transport darajasidagi (L4) ulanishsiz (connectionless) tezkor protokol — tasdiqlash kutmasdan paketlarni minimal kechikish bilan uzatadi.",
+   "qan": "Qo‘l siqish (handshake) yo‘q, qayta yuborish yo‘q, sarlavhasi juda kichik (atigi 8 bayt). Paketlar to‘g‘ridan-to‘g‘ri oqim ko‘rinishida jo‘natiladi.",
+   "qay": "Onlayn o‘yinlar, videoqo‘ng‘iroqlar (Zoom, Telegram call), jonli efirlar, DNS so‘rovlari.",
+   "afz": "Juda tez va kechikishi (ping/latency) minimal.",
+   "kam": "Yo‘qolgan paketlar qayta yuborilmaydi; ketma-ketlik kafolatlanmaydi.",
+   "mis": "Videoqo‘ng‘iroqda ovoz uzilib qolmasligi uchun eski paketni kutish o‘rniga yangi ovoz paketi UDP orqali darhol uzatiladi.",
+   "sv": [
+    "Nima uchun onlayn o‘yinlar va videoqo‘ng‘iroqlarda TCP emas, UDP ishlatiladi?",
+    "Chunki qo‘l siqish va qayta yuborish kutilmaydi, ma’lumot eng minimal kechikish bilan tez yetib boradi."
+   ],
+   "y": 1980,
+   "tl": "Internet va manzillash: Qo‘l siqish (handshake) yo‘q, qayta yuborish yo‘q, sarlavhasi juda kichik (atigi 8 bayt)."
+  },
+  {
+   "id": "proto-dns",
+   "cat": "Internet va manzillash",
+   "n": "DNS — Internetning telefon kitobi",
+   "yr": "1983",
+   "kim": "Paul Mockapetris",
+   "odd": "Telefoningda do‘stingning 9 ta raqamli raqamini eslab qolish o‘rniga kontaktga «Ali» deb yozib qo‘yasan. DNS ham xuddi shunday: biz brauzerga google.com yoki youtube.com deb odamga qulay nom yozamiz, DNS esa darhol telefon kitobidan qarab, kompyuter tushunadigan IP-manzilni (142.250.185.78) topib beradi!",
+   "ta": "Domain Name System (53-port) — odam o‘qiy oladigan domen nomlarini kompyuterlar tushunadigan IP-manzillarga aylantiruvchi taqsimlangan tizim.",
+   "qan": "Brauzer avval keshdan, so‘ng Recursive DNS resolver, Root (.), TLD (.uz, .com) va Authoritative DNS serverlardan so‘rab domenning A/AAAA yozuvini topadi.",
+   "qay": "Har safar sayt ochganingizda, email yuborganingizda yoki ilova serverga ulanganda.",
+   "afz": "Murakkab raqamli IP-manzillarni yodlash zaruratini yo‘qotadi.",
+   "kam": "Oddiy DNS shifrlanmagan — DNS spoofing (soxtalashtirish) hujumiga ochiq (himoya: DNSSEC va DoH).",
+   "mis": "uzedu.uz yozganingizda DNS server unga mos IP-manzilni qaytaradi va brauzer saytni ochadi.",
+   "sv": [
+    "DNS ning asosiy vazifasi nima?",
+    "Domen nomlarini (masalan, example.com) tegishli IP-manzillarga aylantirish."
+   ],
+   "y": 1983,
+   "tl": "Internet va manzillash: Brauzer avval keshdan, so‘ng Recursive DNS resolver, Root (.), TLD (.uz, .com) va Authoritative DNS serverlardan so‘rab domenning A/AAAA yozuvini topadi."
+  },
+  {
+   "id": "proto-dhcp",
+   "cat": "Internet va manzillash",
+   "n": "DHCP — Tarmoqdagi «navbatchi administrator»",
+   "yr": "1993",
+   "kim": "IETF (Ralph Droms)",
+   "odd": "Maktab oshxonasiga kirganingda navbatchi senga bo‘sh stol raqamini beradi: «Sen 5-stolga o‘tir, boshqalar bilan almashib ketma». Uy yoki maktab Wi-Fi tarmog‘iga ulanganingda DHCP ham xuddi shunday qiladi: telefoningga bo‘sh IP-manzilni avtomatik beradi, shunda ikkita telefon bir xil manzil olib urishib qolmaydi!",
+   "ta": "Dynamic Host Configuration Protocol (67/68-portlar) — tarmoqqa ulangan qurilmalarga IP-manzil, tarmoq niqobi, shlyuz (Gateway) va DNS manzilini avtomatik tayinlovchi protokol.",
+   "qan": "4 bosqichda (DORA) ishlaydi: Discover (qurilma server qidiradi) → Offer (server bo‘sh IP taklif qiladi) → Request (qurilma so‘raydi) → Acknowledge (server tasdiqlaydi).",
+   "qay": "Uy Wi-Fi routerlari, ofis va universitet tarmoqlari, mobil internet.",
+   "afz": "Har bir telefonda IP-manzilni qo‘lda yozish shart emas; IP to‘qnashuvlarining oldini oladi.",
+   "kam": "Tarmoqda soxta DHCP server (Rogue DHCP) paydo bo‘lsa, trafikni hujumchiga yo‘naltirishi mumkin.",
+   "mis": "Uyingizdagi Wi-Fi ga ulanganingizda routeringiz 1 soniya ichida telefoningizga 192.168.1.105 kabi IP beradi.",
+   "sv": [
+    "DHCP qurilmaga nimalarni avtomatik beradi?",
+    "Bo‘sh IP-manzil, tarmoq niqobi, asosiy shlyuz (Gateway) va DNS server manzilini."
+   ],
+   "y": 1993,
+   "tl": "Internet va manzillash: 4 bosqichda (DORA) ishlaydi: Discover (qurilma server qidiradi) → Offer (server bo‘sh IP taklif qiladi) → Request (qurilma so‘raydi) → Acknowledge (server tasdiqlaydi)."
+  },
+  {
+   "id": "proto-icmp",
+   "cat": "Internet va manzillash",
+   "n": "ICMP — «Alo, shu yerdamisan?» tekshiruvi (Ping)",
+   "yr": "1981",
+   "kim": "Jon Postel",
+   "odd": "Qo‘shni xonadagi do‘stingga «Hoy, uydamisan?» deb baqirsang, u «Ha, shu yerdaman!» deb javob qaytaradi. Tarmoqda ping buyrug‘ini yozganingda ICMP protokoli serverga xuddi shunday «Shu yerdamisan?» degan xabar yuboradi va javob necha millisekundda kelganini o‘lchab beradi!",
+   "ta": "Internet Control Message Protocol — tarmoq qurilmalari o‘rtasida xato xabarlari va ulanish holatini tekshirish uchun ishlatiladigan diagnostika protokoli.",
+   "qan": "Ping buyrug‘i ICMP Echo Request yuboradi, manzil qurilma esa ICMP Echo Reply qaytaradi. Traceroute esa paket yo‘ldagi qaysi routerlardan o‘tganini aniqlaydi.",
+   "qay": "Internet ulanishini tekshirish (ping, traceroute), router xatoliklarini xabar qilish.",
+   "afz": "Tarmoq uzilishini 2 soniyada aniqlash imkonini beradi.",
+   "kam": "Hujumchilar ICMP Flood (Ping of Death) orqali serverni band qilishi mumkin.",
+   "mis": "Buyruqlar satrida ping 8.8.8.8 yozsangiz, Google DNS serveri javob berish tezligini (masalan, 18 ms) ko‘rasiz.",
+   "sv": [
+    "Mashhur ping buyrug‘i qaysi protokol asosida ishlaydi?",
+    "ICMP (Echo Request / Echo Reply)."
+   ],
+   "y": 1981,
+   "tl": "Internet va manzillash: Ping buyrug‘i ICMP Echo Request yuboradi, manzil qurilma esa ICMP Echo Reply qaytaradi."
+  },
+  {
+   "id": "proto-arp",
+   "cat": "Internet va manzillash",
+   "n": "ARP — «Bu xonada kimning ismi Ali?»",
+   "yr": "1982",
+   "kim": "David C. Plummer",
+   "odd": "Sinf xonasiga kirding va «192.168.1.5 raqamli daftar kimniki?» deb hammaga ovoz chiqarib so‘rading. Daftar egasi qo‘l ko‘tarib «Meniki, mening partam raqami AA:BB:CC!» deydi. ARP ham lokal Wi-Fi yoki kabel tarmog‘i ichida IP-manzil bo‘yicha qurilmaning zavod raqamini (MAC-manzilini) topib beradi!",
+   "ta": "Address Resolution Protocol — lokal tarmoq (LAN) ichida mantiqiy IP-manzilga mos keluvchi fizik MAC-manzilni aniqlovchi protokol.",
+   "qan": "Qurilma tarmoqdagi barchaga (Broadcast) «Bu IP kimniki?» deb ARP Request yuboradi; mos qurilma o‘z MAC-manzili bilan ARP Reply qaytaradi.",
+   "qay": "Har bir Wi-Fi va Ethernet lokal tarmog‘ida router va kompyuterlar o‘rtasida.",
+   "afz": "Lokal tarmoqda ma’lumotni aniq tarmoq kartasiga yetkazishni ta’minlaydi.",
+   "kam": "Autentifikatsiya yo‘q — hujumchi soxta javob yuborib ARP Spoofing (MITM) hujumini amalga oshirishi mumkin.",
+   "mis": "Kompyuter routerga paket yuborishdan oldin ARP orqali routerning MAC-manzilini bilib oladi.",
+   "sv": [
+    "ARP protokoli nimani aniqlaydi?",
+    "Lokal tarmoqdagi IP-manzilga mos keluvchi qurilmaning MAC-manzilini."
+   ],
+   "y": 1982,
+   "tl": "Internet va manzillash: Qurilma tarmoqdagi barchaga (Broadcast) «Bu IP kimniki?» deb ARP Request yuboradi; mos qurilma o‘z MAC-manzili bilan ARP Reply qaytaradi."
+  },
+  {
+   "id": "proto-http",
+   "cat": "Veb va fayllar",
+   "n": "HTTP — Ochiq otkritkadagi veb-sahifa",
+   "yr": "1991",
+   "kim": "Tim Berners-Lee (CERN)",
+   "odd": "Brauzerda sayt ochganingda kompyutering serverga xat yozadi: «Salom, menga bosh sahifani ko‘rsat!», server esa rasmlar va matnlarni qaytaradi. Bu qoida HTTP. Lekin HTTP xuddi konvertsiz ochiq otkritkaga o‘xshaydi — pochtachi yoki Wi-Fi dagi xaker unda nima yozilganini bemalol o‘qib olishi mumkin!",
+   "ta": "HyperText Transfer Protocol (80-port) — veb-brauzer va veb-server o‘rtasida HTML sahifalar, rasmlar va ma’lumotlarni almashish protokoli.",
+   "qan": "Mijoz GET/POST so‘rovini yuboradi, server esa 200 OK, 404 Not Found kabi javob kodi bilan sahifa tarkibini ochiq matn (plaintext) ko‘rinishida qaytaradi.",
+   "qay": "Faqat ichki o‘quv stendlari yoki eski veb-resurslarda.",
+   "afz": "Oddiy va tushunarli; butun World Wide Web (WWW) asosini yaratgan.",
+   "kam": "Ma’lumotlar umuman shifrlanmagan — parol va kartalar ochiq holda uzatiladi!",
+   "mis": "http://example.com manzilida yuborilgan login va parolni tarmoq snifferi (Wireshark) bir zumda o‘qiy oladi.",
+   "sv": [
+    "HTTP ning asosiy xavfsizlik kamchiligi nima?",
+    "Barcha ma’lumotlar (parollar ham) shifrlanmagan ochiq matn ko‘rinishida uzatiladi."
+   ],
+   "y": 1991,
+   "tl": "Veb va fayllar: Mijoz GET/POST so‘rovini yuboradi, server esa 200 OK, 404 Not Found kabi javob kodi bilan sahifa tarkibini ochiq matn (plaintext) ko‘rinishida qaytaradi."
+  },
+  {
+   "id": "proto-https",
+   "cat": "Veb va fayllar",
+   "n": "HTTPS — Qulflangan po‘lat seyf ichidagi sayt",
+   "yr": "1994",
+   "kim": "Netscape Communications",
+   "odd": "HTTPS — bu o‘sha HTTP ning o‘zi, faqat ustiga TLS nomli mustahkam shifr-qulf osilgan! Endi xat ochiq otkritkada emas, faqat sen va sayt egasida kaliti bor po‘lat seyfda ketadi. Brauzer manzil satridagi kichkina qulfcha belgisi aynan HTTPS ishlayotganini bildiradi!",
+   "ta": "HTTP Secure (443-port) — HTTP protokolining TLS/SSL shifrlash qatlami bilan himoyalangan xavfsiz versiyasi.",
+   "qan": "Avval TLS Handshake orqali server sertifikati tekshiriladi va maxfiy sessiya kaliti yaratiladi, so‘ng barcha veb-trafik AES yoki ChaCha20 bilan shifrlanadi.",
+   "qay": "Barcha zamonaviy saytlar, onlayn banklar, elektron hukumat, internet-do‘konlar.",
+   "afz": "Maxfiylik (trafik o‘qilmaydi), yaxlitlik (o‘zgartirilmaydi) va haqiqiylik (soxta sayt emasligi) kafolatlanadi.",
+   "kam": "To‘g‘ri amal qiluvchi TLS sertifikati talab qilinadi.",
+   "mis": "Bank saytiga kirganingizda brauzerda https:// va qulfcha belgisi chiqadi — parolingiz xakerlardan himoyalangan.",
+   "sv": [
+    "HTTPS oddiy HTTP dan nimasi bilan farq qiladi?",
+    "TLS/SSL yordamida trafikni shifrlaydi va server haqiqiyligini sertifikat bilan tekshiradi."
+   ],
+   "y": 1994,
+   "tl": "Veb va fayllar: Avval TLS Handshake orqali server sertifikati tekshiriladi va maxfiy sessiya kaliti yaratiladi, so‘ng barcha veb-trafik AES yoki ChaCha20 bilan shifrlanadi."
+  },
+  {
+   "id": "proto-ftp",
+   "cat": "Veb va fayllar",
+   "n": "FTP va SFTP — Fayllar tashuvchi yuk mashinasi",
+   "yr": "1971 (FTP); 1997 (SFTP)",
+   "kim": "Abhay Bhushan (FTP); Tatu Ylönen (SFTP)",
+   "odd": "Do‘stingga bitta kichik xat emas, balki 500 ta rasm va katta video papkasini yubormoqchisan. FTP — katta fayllarni serverga yuklash va u yerdan ko‘chirib olish uchun maxsus yuk mashinasi. SFTP esa o‘sha yuk mashinasining zirhlangan va qulflangan (shifrlangan) turi!",
+   "ta": "File Transfer Protocol (21-port) va SSH File Transfer Protocol (22-port) — mijoz va server o‘rtasida fayllar va papkalarni uzatish protokollari.",
+   "qan": "Oddiy FTP parol va fayllarni ochiq matnda yuboradi; SFTP esa SSH shifrlangan tunneli ichida xavfsiz fayl almashinuvini bajaradi.",
+   "qay": "Veb-sayt fayllarini hosting serveriga yuklash, zaxira nusxalarni ko‘chirish.",
+   "afz": "Katta hajmdagi fayl va papkalarni qulay boshqarish (FileZilla, WinSCP).",
+   "kam": "Oddiy FTP xavfsiz emas — har doim SFTP yoki FTPS ishlatish zarur.",
+   "mis": "Dasturchi tayyor sayt fayllarini SFTP orqali serverga xavfsiz yuklaydi.",
+   "sv": [
+    "Nima uchun oddiy FTP o‘rniga SFTP ishlatish tavsiya etiladi?",
+    "Chunki FTP parol va fayllarni shifrlamaydi, SFTP esa SSH orqali to‘liq shifrlaydi."
+   ],
+   "y": 1971,
+   "tl": "Veb va fayllar: Oddiy FTP parol va fayllarni ochiq matnda yuboradi; SFTP esa SSH shifrlangan tunneli ichida xavfsiz fayl almashinuvini bajaradi."
+  },
+  {
+   "id": "proto-ws",
+   "cat": "Veb va fayllar",
+   "n": "WebSocket — Uzilmaydigan jonli telefon qo‘ng‘irog‘i",
+   "yr": "2011",
+   "kim": "Ian Hickson va IETF",
+   "odd": "Oddiy HTTP da sahifa yangi xabar bormi-yo‘qmi bilish uchun har safar qayta-qayta «Yangilik bormi?» deb so‘rashi kerak. WebSocket esa xuddi telefon qo‘ng‘irog‘ini ochib qo‘ygandek: aloqa bir marta ulanadi va uzilmaydi — chatda do‘sting yozishi bilan xabar shu zahoti ekranda paydo bo‘ladi!",
+   "ta": "Bitta TCP ulanish ustida mijoz va server o‘rtasida ikki tomonlama (full-duplex) doimiy jonli aloqa o‘rnatuvchi veb-protokol.",
+   "qan": "HTTP Upgrade so‘rovi bilan boshlanadi, so‘ng aloqa kanali ochiq qoladi va server ham, brauzer ham istalgan soniyada xabar yubora oladi.",
+   "qay": "Onlayn chatlar (Telegram Web), birja narxlari, jonli bildirishnomalar, brauzer o‘yinlari.",
+   "afz": "Qayta-qayta so‘rov yuborish (polling) yo‘q — xabarlar real vaqtda bir zumda keladi.",
+   "kam": "Doimiy ochiq ulanishlarni server xotirasida saqlash resurs talab qiladi.",
+   "mis": "Kriptovalyuta yoki aksiya narxlarining soniya sayin jonli o‘zgarishi WebSocket orqali uzatiladi.",
+   "sv": [
+    "WebSocket ning asosiy ustunligi nimada?",
+    "Mijoz va server o‘rtasida uzilmaydigan ikki tomonlama real-vaqt aloqasini ta’minlaydi."
+   ],
+   "y": 2011,
+   "tl": "Veb va fayllar: HTTP Upgrade so‘rovi bilan boshlanadi, so‘ng aloqa kanali ochiq qoladi va server ham, brauzer ham istalgan soniyada xabar yubora oladi."
+  },
+  {
+   "id": "proto-smtp",
+   "cat": "Elektron pochta",
+   "n": "SMTP — Elektron xatni jo‘natuvchi pochtachi",
+   "yr": "1982",
+   "kim": "Jon Postel",
+   "odd": "Elektron xat yozib «Yuborish» tugmasini bosganingda SMTP ishga tushadi. U xuddi xatni uyingdan olib, qabul qiluvchining pochta bo‘limigacha eltib beradigan pochtachiga o‘xshaydi. Eslab qolish oson: SMTP = Send (yuborish)!",
+   "ta": "Simple Mail Transfer Protocol (25, 465, 587-portlar) — elektron pochta xabarlarini yuborish va pochta serverlari o‘rtasida uzatish protokoli.",
+   "qan": "Jo‘natuvchi pochta dasturi xatni SMTP serverga topshiradi, u esa DNS MX yozuvi orqali qabul qiluvchi serverni topib xatni yetkazadi (zamonaviy tizimlarda STARTTLS bilan shifrlanadi).",
+   "qay": "Gmail, Yandex Mail, Outlook va korporativ pochta serverlarida xat yuborishda.",
+   "afz": "Dunyodagi barcha pochta xizmatlari o‘rtasida yagona xat jo‘natish standarti.",
+   "kam": "SMTP faqat xat yuboradi, xatni qabul qilish/o‘qish uchun IMAP yoki POP3 kerak; SPF/DKIM/DMARC bo‘lmasa spamerlar soxtalashtirishi mumkin.",
+   "mis": "Siz @gmail.com dan @umail.uz manziliga xat yuborganingizda xatni aynan SMTP yetkazib beradi.",
+   "sv": [
+    "SMTP protokoli elektron pochtada qaysi vazifani bajaradi?",
+    "Elektron xatlarni jo‘natish va pochta serverlari o‘rtasida uzatishni."
+   ],
+   "y": 1982,
+   "tl": "Elektron pochta: Jo‘natuvchi pochta dasturi xatni SMTP serverga topshiradi, u esa DNS MX yozuvi orqali qabul qiluvchi serverni topib xatni yetkazadi (zamonaviy tizimlarda STARTTLS bilan shifrlanadi)."
+  },
+  {
+   "id": "proto-imap",
+   "cat": "Elektron pochta",
+   "n": "IMAP va POP3 — Pochta qutisidan xat o‘qish",
+   "yr": "1984 (POP); 1986 (IMAP)",
+   "kim": "Mark Crispin (IMAP)",
+   "odd": "Xat pochtangizga kelib tushgach, uni o‘qish uchun ikki xil usul bor: POP3 xatni pochta qutisidan olib uyingga olib keladi (qutida nusxasi qolmaydi), IMAP esa xatni bulutdagi pochta qutisida saqlaydi — shuning uchun uni ham telefoningdan, ham noutbukingdan bir vaqtda ko‘ra olasan!",
+   "ta": "IMAP (143/993-port) va POP3 (110/995-port) — pochta serveriga kelgan xatlarni foydalanuvchi qurilmasiga yuklab olish va sinxronlash protokollari.",
+   "qan": "IMAP xatlar va papkalarni serverda saqlab, barcha qurilmalarda holatni («o‘qilgan/o‘qilmagan») bir xil ushlab turadi. POP3 esa xatlarni qurilmaga ko‘chirib, serverdan o‘chiradi.",
+   "qay": "Telefon va kompyuterdagi pochta ilovalari (Outlook, Thunderbird, Apple Mail).",
+   "afz": "IMAP bir nechta qurilmadan (telefon, planshet, kompyuter) bir vaqtda pochta bilan ishlash imkonini beradi.",
+   "kam": "IMAP da server xotirasi to‘lib qolishi mumkin; shifrlanmagan portlar o‘rniga har doim IMAPS (993) ishlatish kerak.",
+   "mis": "Telefoningizda o‘qigan xatingiz kompyuteringizda ham «o‘qilgan» bo‘lib ko‘rinishi IMAP tufaylidir.",
+   "sv": [
+    "IMAP va POP3 orasidagi asosiy farq nima?",
+    "IMAP xatlarni serverda saqlab barcha qurilmalarda sinxronlaydi, POP3 esa xatlarni bitta qurilmaga ko‘chirib oladi."
+   ],
+   "y": 1984,
+   "tl": "Elektron pochta: IMAP xatlar va papkalarni serverda saqlab, barcha qurilmalarda holatni («o‘qilgan/o‘qilmagan») bir xil ushlab turadi."
+  },
+  {
+   "id": "proto-ssh",
+   "cat": "Xavfsizlik va masofaviy kirish",
+   "n": "SSH — Boshqa kompyuterni masofadan boshqarish pulti",
+   "yr": "1995",
+   "kim": "Tatu Ylönen",
+   "odd": "Tasavvur qil, kompyutering Toshkentda turibdi, sen esa Samarqanddasan, lekin unga buyruq berishing kerak. SSH senga shifrlangan maxfiy tunnel ochib beradi: sen o‘z ekraningda yozgan buyruqlar to‘g‘ridan-to‘g‘ri uzoqdagi kompyuterda xavfsiz bajariladi!",
+   "ta": "Secure Shell (22-port) — masofaviy kompyuter va serverlarga shifrlangan kanal orqali xavfsiz ulanish va ularni boshqarish protokoli.",
+   "qan": "Eski va xavfsiz bo‘lmagan Telnet o‘rniga yaratilgan. Asimmetrik kalitlar (SSH key) yoki parol orqali autentifikatsiya qiladi va barcha buyruqlarni kuchli shifrlaydi.",
+   "qay": "Linux serverlarni boshqarish, router va tarmoq qurilmalarini sozlash, GitHub ga kod yuklash.",
+   "afz": "Tarmoq orqali uzatilayotgan buyruq va parollarni hech kim ushlab o‘qiy olmaydi.",
+   "kam": "SSH kaliti o‘g‘irlansa yoki oddiy parol qo‘yilsa, brute-force hujumiga uchrashi mumkin.",
+   "mis": "Administrator uydan turib ssh user@server buyrug‘i bilan bulutdagi serverni xavfsiz boshqaradi.",
+   "sv": [
+    "SSH qaysi xavfsiz bo‘lmagan eski protokol o‘rnini egallagan?",
+    "Telnet (chunki Telnet parol va buyruqlarni shifrlamasdan ochiq matnda uzatgan)."
+   ],
+   "y": 1995,
+   "tl": "Xavfsizlik va masofaviy kirish: Eski va xavfsiz bo‘lmagan Telnet o‘rniga yaratilgan."
+  },
+  {
+   "id": "proto-tls",
+   "cat": "Xavfsizlik va masofaviy kirish",
+   "n": "TLS / SSL — Internetdagi maxfiy shifr-konvert",
+   "yr": "1995 (SSL); 1999–2018 (TLS)",
+   "kim": "Netscape va IETF",
+   "odd": "TLS — bu ikki kompyuter gaplashishdan oldin «pasport» (raqamli sertifikat) tekshirib, umumiy maxfiy kod kelishib oladigan qoida. Shundan keyin ularning barcha gapi begonalarga tushunarsiz harflar aralashmasiga aylanadi. U HTTPS, bank ilovalari va messenjerlarni himoya qiladi!",
+   "ta": "Transport Layer Security — tarmoq orqali uzatilayotgan ma’lumotlarning maxfiyligi va yaxlitligini ta’minlovchi kriptografik protokol.",
+   "qan": "TLS 1.3 Handshake jarayonida server o‘z X.509 sertifikatini ko‘rsatadi, tomonlar ECDHE orqali umumiy sessiya kalitini kelishadi va trafikni AES-GCM yoki ChaCha20 bilan shifrlaydi.",
+   "qay": "HTTPS, SMTPS, IMAPS, VPN, mobil bank ilovalari, API aloqalari.",
+   "afz": "O‘rtadagi hujumchi (MITM) trafikka kirsa ham ma’lumotni o‘qiy olmaydi va o‘zgartira olmaydi.",
+   "kam": "Eski SSL 3.0, TLS 1.0 va 1.1 versiyalari eskirgan va zaif — faqat TLS 1.2 va TLS 1.3 ishlatish kerak.",
+   "mis": "Brauzer va server 1 millisekundda TLS qo‘l siqishini bajarib, maxfiy shifrlangan kanal ochadi.",
+   "sv": [
+    "TLS protokoli nimani ta’minlaydi?",
+    "Tarmoq aloqasining shifrlanishi (maxfiylik), ma’lumot yaxlitligi va server autentifikatsiyasini."
+   ],
+   "y": 1995,
+   "tl": "Xavfsizlik va masofaviy kirish: TLS 1.3 Handshake jarayonida server o‘z X.509 sertifikatini ko‘rsatadi, tomonlar ECDHE orqali umumiy sessiya kalitini kelishadi va trafikni AES-GCM yoki ChaCha20 bilan shifrlaydi."
+  },
+  {
+   "id": "proto-vpn",
+   "cat": "Xavfsizlik va masofaviy kirish",
+   "n": "VPN protokollari (WireGuard / OpenVPN) — Yer osti maxfiy tunneli",
+   "yr": "2001 (OpenVPN); 2016 (WireGuard)",
+   "kim": "James Yonan (OpenVPN); Jason A. Donenfeld (WireGuard)",
+   "odd": "Kafedagi ochiq Wi-Fi ga ulanganingda hamma sening qaysi saytga kirayotganingni ko‘rishi mumkin. VPN (WireGuard, OpenVPN) esa sening telefoningdan ishonchli servergacha shifrlangan «yer osti maxfiy tunneli» qazib beradi — tashqaridagilar tunnel ichida nima ketayotganini ko‘ra olmaydi!",
+   "ta": "Virtual Private Network protokollari (WireGuard, OpenVPN, IPsec) — ochiq internet ustida shifrlangan himoyalangan virtual tunnel yaratuvchi protokollar.",
+   "qan": "Qurilmadan chiqayotgan har bir IP-paket shifrlanib, yangi VPN sarlavhasi ichiga joylanadi (encapsulation) va VPN serverga yuboriladi.",
+   "qay": "Ochiq Wi-Fi da himoyalanish, kompaniya ichki tarmog‘iga masofadan xavfsiz ulanish.",
+   "afz": "WireGuard juda tez (atigi ~4000 qator kod) va zamonaviy ChaCha20 shifridan foydalanadi; ochiq tarmoqda trafikni himoyalaydi.",
+   "kam": "Ishonchsiz bepul VPN provayderlar foydalanuvchi ma’lumotlarini yozib olishi mumkin.",
+   "mis": "Xodim uydan turib WireGuard VPN orqali ofis ichki serverlariga xuddi ofisda o‘tirgandek ulanadi.",
+   "sv": [
+    "VPN protokoli ochiq tarmoqda qanday himoya beradi?",
+    "Qurilma va server o‘rtasida barcha trafikni shifrlovchi himoyalangan tunnel yaratadi."
+   ],
+   "y": 2001,
+   "tl": "Xavfsizlik va masofaviy kirish: Qurilmadan chiqayotgan har bir IP-paket shifrlanib, yangi VPN sarlavhasi ichiga joylanadi (encapsulation) va VPN serverga yuboriladi."
+  },
+  {
+   "id": "proto-ntp",
+   "cat": "Xavfsizlik va masofaviy kirish",
+   "n": "NTP — Dunyodagi barcha soatlarni tenglashtiruvchi ustoz",
+   "yr": "1985",
+   "kim": "David L. Mills",
+   "odd": "Agar sinfdagi har bir o‘quvchining soati har xil vaqtni ko‘rsatsa, tanaffus qachon bo‘lishini hech kim bilmay qoladi! NTP internetdagi barcha kompyuter, server va telefonlarning soatini atom soatiga qarab millisekundigacha bir xil qilib to‘g‘rilab turadi!",
+   "ta": "Network Time Protocol (123-UDP port) — tarmoqdagi barcha kompyuter va serverlar soatini yagona aniq vaqt manbai (atom soatlari) bilan sinxronlashtiruvchi protokol.",
+   "qan": "Stratum darajalari (Stratum 0 — atom soati, Stratum 1 — asosiy vaqt serveri) orqali tarmoqdagi kechikishni hisobga olib qurilma soatini millisekund aniqlikda moslaydi.",
+   "qay": "Barcha operatsion tizimlar (Windows, Linux, macOS, Android, iOS), bank tranzaksiyalari, xavfsizlik loglari.",
+   "afz": "Sertifikat muddatlarini to‘g‘ri tekshirish (TLS/HTTPS) va kiberhujum loglarini daqiqama-daqiqa solishtirish uchun juda muhim.",
+   "kam": "Agar qurilma soati noto‘g‘ri bo‘lsa, HTTPS saytlar «sertifikat xatosi» berib ochilmay qoladi.",
+   "mis": "Telefoningizda «Vaqtni avtomatik o‘rnatish» yoqilgan bo‘lsa, u vaqtni aynan NTP serverlardan oladi.",
+   "sv": [
+    "Nima uchun NTP kiberxavfsizlikda muhim?",
+    "Xavfsizlik jurnallari (loglar) va TLS/HTTPS sertifikatlarining amal qilish muddatini aniq tekshirish uchun yagona vaqt kerak."
+   ],
+   "y": 1985,
+   "tl": "Xavfsizlik va masofaviy kirish: Stratum darajalari (Stratum 0 — atom soati, Stratum 1 — asosiy vaqt serveri) orqali tarmoqdagi kechikishni hisobga olib qurilma soatini millisekund aniqlikda moslaydi."
+  },
+  {
+   "id": "proto-ethernet",
+   "cat": "Lokal tarmoq (kanal qatlami)",
+   "n": "Ethernet — Simli tarmoqning «yo‘l qoidasi»",
+   "yr": "1973 (IEEE 802.3 — 1983)",
+   "kim": "Robert Metcalfe (Xerox PARC); keyin IEEE",
+   "odd": "Ofisdagi kompyuterlarni kabel bilan ulaganingizda ular bir-biriga «kadr» deb ataladigan qutilar yuboradi. Har qutiga yuboruvchi va oluvchining nomi yoziladi, xuddi kuryer qutisidagi yorliq kabi. Ethernet — shu qutilar qanday tuzilishi va kabel bo‘ylab qanday yuborilishi haqidagi kelishuv.",
+   "ta": "IEEE 802.3 standarti: simli lokal tarmoqda ma’lumotni kadrlar (frame) ko‘rinishida uzatish qoidalari. OSI modelining 1–2-qatlamlariga (fizik va kanal) kiradi.",
+   "qan": "Kadr ichida oluvchi MAC, yuboruvchi MAC, tur maydoni, ma’lumot va xatoni aniqlash uchun FCS (nazorat yig‘indisi) bo‘ladi. Switch kadrni faqat kerakli portga yuboradi, shu sababli zamonaviy tarmoqda to‘qnashuvlar deyarli yo‘q.",
+   "qay": "Uy va ofis tarmoqlari, serverlar xonasi, routerning LAN portlari (Cat5e/Cat6 kabeli), optik magistral aloqalar.",
+   "afz": "Barqaror, tez (1–100 Gbit/s va undan yuqori) va Wi-Fi ga nisbatan tinch, chunki signal havoga tarqalmaydi.",
+   "kam": "Ethernet o‘zi shifrlamaydi va autentifikatsiya qilmaydi: kabelga ulangan qurilma o‘z segmentidagi trafikni ko‘rishi mumkin. Himoya uchun port xavfsizligi, 802.1X va VLAN ishlatiladi.",
+   "mis": "Noutbukni kabel bilan routerga ulaganingizda aynan Ethernet kadrlari orqali muloqot qilasiz.",
+   "sv": [
+    "Ethernet kadrida qaysi manzillar bo‘ladi?",
+    "Oluvchi va yuboruvchi MAC-manzillar; kadr oxirida xatoni aniqlash uchun FCS bo‘ladi."
+   ],
+   "y": 1983,
+   "tl": "Lokal tarmoq (kanal qatlami): Kadr ichida oluvchi MAC, yuboruvchi MAC, tur maydoni, ma’lumot va xatoni aniqlash uchun FCS (nazorat yig‘indisi) bo‘ladi. Switch kadrni faqat kerakli portga yuboradi, shu"
+  },
+  {
+   "id": "proto-wifi",
+   "cat": "Lokal tarmoq (kanal qatlami)",
+   "n": "Wi-Fi — Havo orqali ulanuvchi «ko‘rinmas kabel»",
+   "yr": "1997 (IEEE 802.11)",
+   "kim": "IEEE 802.11 ishchi guruhi; Wi-Fi Alliance",
+   "odd": "Ethernet — kabel bilan ulangan telefon, Wi-Fi esa radio orqali gaplashish. Hamma bir xil «havoda» gapirgani uchun, gapni boshqalar eshitib qolmasligi uchun uni shifrlash kerak. Parol — shu shifr kaliti.",
+   "ta": "IEEE 802.11 oilasi: radio to‘lqinlar (2.4, 5 va 6 GHz) orqali simsiz lokal tarmoq. Ethernet kabi OSI ning 1–2-qatlamlarida ishlaydi.",
+   "qan": "Qurilma kirish nuqtasi (access point) bilan «assotsiatsiya» qiladi va autentifikatsiyadan o‘tadi. Keyin trafik WPA2 yoki WPA3 bilan shifrlanadi. Radio muhit umumiy bo‘lgani uchun qurilmalar navbat bilan uzatadi.",
+   "qay": "Telefon, noutbuk, aqlli uy qurilmalari, kafe va aeroportlardagi ommaviy tarmoqlar.",
+   "afz": "Kabelsiz qulaylik va harakatchanlik.",
+   "kam": "Signalni tashqaridan ushlash mumkin. Eskirgan WEP va WPA oson buziladi; ochiq (parolsiz) tarmoqda trafik himoyasiz bo‘lishi mumkin. WPA2/WPA3, kuchli parol va yangilangan routerdan foydalaning.",
+   "mis": "Kafedagi ochiq Wi-Fi da bank ilovasini VPN siz ishlatish xavfli, chunki trafikni boshqa foydalanuvchi kuzatishi mumkin.",
+   "sv": [
+    "Qaysi Wi-Fi himoyasidan foydalanish kerak?",
+    "WPA3, bo‘lmasa WPA2 (AES) va kuchli parol; WEP ishlatmang."
+   ],
+   "y": 1997,
+   "tl": "Lokal tarmoq (kanal qatlami): Qurilma kirish nuqtasi (access point) bilan «assotsiatsiya» qiladi va autentifikatsiyadan o‘tadi. Keyin trafik WPA2 yoki WPA3 bilan shifrlanadi. Radio muhit umumiy bo‘lga"
+  },
+  {
+   "id": "proto-mac",
+   "cat": "Lokal tarmoq (kanal qatlami)",
+   "n": "MAC-manzil — Qurilmaning «ismi» (lokal tarmoqda)",
+   "yr": "1980-yillar (IEEE 802)",
+   "kim": "IEEE",
+   "odd": "IP-manzil — uy manzili, u ko‘chib yurganingizda o‘zgaradi. MAC-manzil esa qurilma tarmoq kartasining «ismi»: u lokal tarmoq ichida kim kimga xat berishini aniqlaydi. Pochtachi ko‘chaga kelgach, eshikdagi ism bo‘yicha topadi.",
+   "ta": "48 bitli (6 bayt) manzil, masalan aa:bb:cc:dd:ee:ff, tarmoq interfeysiga beriladi va kanal qatlamida (L2) ishlatiladi. Dastlabki 3 bayt ishlab chiqaruvchini (OUI) bildiradi.",
+   "qan": "Switch kadrdagi MAC bo‘yicha portni topadi. IP dan MAC ni topish uchun ARP ishlatiladi. MAC har routerdan o‘tganda yangilanadi, IP esa (NAT bo‘lmasa) o‘zgarmaydi.",
+   "qay": "Switch MAC jadvali, DHCP rezervatsiyasi, Wi-Fi da qurilmalarni filtrlash, tarmoq jurnallari.",
+   "afz": "Lokal tarmoqda aniq qurilmani yetkazishga imkon beradi.",
+   "kam": "MAC-manzil ochiq uzatiladi va uni dasturiy o‘zgartirish (spoofing) mumkin, shuning uchun MAC filtri haqiqiy himoya emas. Zamonaviy telefonlar maxfiylik uchun tasodifiy MAC ishlatadi.",
+   "mis": "Wi-Fi routerning «ulangan qurilmalar» ro‘yxatida har bir qurilma MAC-manzili bilan ko‘rinadi.",
+   "sv": [
+    "MAC-manzil nima uchun xavfsizlik chorasi bo‘la olmaydi?",
+    "Uni oson o‘zgartirish va kuzatish mumkin, autentifikatsiyani ta’minlamaydi."
+   ],
+   "y": 1983,
+   "tl": "Lokal tarmoq (kanal qatlami): Switch kadrdagi MAC bo‘yicha portni topadi. IP dan MAC ni topish uchun ARP ishlatiladi. MAC har routerdan o‘tganda yangilanadi, IP esa (NAT bo‘lmasa) o‘zgarmaydi."
+  },
+  {
+   "id": "proto-ipsec",
+   "cat": "Xavfsizlik va masofaviy kirish",
+   "n": "IPsec — IP paketlarini qulflaydigan «zirhli mashina»",
+   "yr": "1995–1998 (RFC 1825, keyin RFC 2401, 4301)",
+   "kim": "IETF",
+   "odd": "Oddiy paket ochiq otkritkaga o‘xshaydi. IPsec har bir paketni qulflangan zirhli mashinaga joylab yuboradi: ichini kim yo‘lda o‘qiy olmaydi va qalbaki paket qo‘shib ham bo‘lmaydi.",
+   "ta": "Tarmoq qatlami (L3) da IP paketlarni autentifikatsiya qilish va shifrlash uchun protokollar to‘plami: AH, ESP va kalit almashinuvi uchun IKE. Ko‘pincha VPN uchun ishlatiladi.",
+   "qan": "IKE avval ikki tomonni tekshirib, umumiy kalitlarni kelishadi (SA yaratadi). Keyin ESP paketni shifrlaydi va yaxlitligini tekshiradi. Transport rejimida faqat ma’lumot, tunnel rejimida butun paket yangi IP sarlavha ichiga o‘raladi.",
+   "qay": "Ofislar orasidagi site-to-site VPN, xodimning korporativ tarmoqqa masofaviy ulanishi, IPv6 xavfsizligi.",
+   "afz": "Ilovalarni o‘zgartirmasdan butun trafikni himoyalaydi: shifrlash, yaxlitlik va qayta yuborishdan himoya.",
+   "kam": "Sozlash murakkab, NAT va firewall bilan muammolar bo‘lishi mumkin. Zaif shifr to‘plamlari yoki umumiy parol (PSK) kuchsiz tanlansa, himoya pasayadi.",
+   "mis": "Kompaniya filiali bosh ofisga IPsec tunnel orqali ulanadi va barcha trafik internet orqali shifrlangan holda o‘tadi.",
+   "sv": [
+    "IPsec qaysi qatlamda ishlaydi va ESP nima qiladi?",
+    "Tarmoq qatlamida (L3); ESP paketni shifrlaydi va yaxlitligini tekshiradi."
+   ],
+   "y": 1998,
+   "tl": "Xavfsizlik va masofaviy kirish: IKE avval ikki tomonni tekshirib, umumiy kalitlarni kelishadi (SA yaratadi). Keyin ESP paketni shifrlaydi va yaxlitligini tekshiradi. Transport rejimida faqat ma’lumot,"
+  }
+ ],
+ "crypt": [
+  {
+   "id": "crypt-prng",
+   "cat": "Asosiy tushunchalar",
+   "n": "PRNG va CSPRNG (Tasodifiy sonlar generatorlari)",
+   "yr": "1951 (LCG); NIST SP 800-90A",
+   "kim": "W. E. Thomson, A. Rotenberg, NIST",
+   "ta": "Psevdotasodifiy sonlar generatori (PRNG) boshlang‘ich holat (seed X0) asosida tasodifiy ko‘rinadigan bitlar ketma-ketligini yaratadi.",
+   "qan": "Chiziqli kongruent generator (LCG) formulasi: X_{n+1} = (a · X_n + c) mod m. Bitlar muvozanati monobit statistikasi (0 va 1 lar nisbati) bilan tekshiriladi. Kriptografik kalitlar va nonce uchun oddiy LCG emas, balki NIST SP 800-90A tavsiyalariga mos CSPRNG (yoki operatsion tizimning tayyor generatori) ishlatiladi.",
+   "qay": "Kriptografik kalit generatsiyasi, IV/nonce yaratish, TLS sessiya tokenlari, parol tuzlari (salt).",
+   "afz": "CSPRNG oldindan bashorat qilib bo‘lmaydigan yuqori entropiyali bitlar beradi.",
+   "kam": "Oddiy LCG (PRNG) bir nechta qiymatdan keyin bashorat qilinadi — kriptografiyada xavfli.",
+   "mis": "NIST SP 800-90A kriptografik barqaror tasodifiy bit generatorlari (DRBG) uchun talablarni belgilaydi; FIPS 186 esa raqamli imzo standarti bo‘lib, kalit va nonce hosil qilishda shunday generatorga tayanadi.",
+   "sv": [
+    "LCG formulasida X_{n+1} qanday hisoblanadi?",
+    "(a · X_n + c) mod m."
+   ],
+   "y": 1951,
+   "tl": "Asosiy tushunchalar: Chiziqli kongruent generator (LCG) formulasi: X_{n+1} = (a · X_n + c) mod m."
+  },
+  {
+   "id": "crypt-factor",
+   "cat": "Asimmetrik shifrlash",
+   "n": "Sonlarni faktorizatsiyalash (Faktorizatsiya masalasi)",
+   "yr": "Qadimdan — hozirgacha",
+   "kim": "Eratosthenes, Pollard, Carl Pomerance (QS / GNFS)",
+   "ta": "Murakkab son n ni tub ko‘paytuvchilarga (n = p × q) ajratish masalasi — RSA xavfsizligining matematik asosi.",
+   "qan": "Ikkita katta tub sonni ko‘paytirib n = p × q ni topish millisekundlarda bajariladi, ammo katta n dan p va q ni qayta topish (faktorizatsiyalash) klassik kompyuterlarda juda ko‘p vaqt talab qiladi (ma’lum eng yaxshi algoritm GNFS subeksponensial, polinomial emas).",
+   "qay": "RSA kriptoanalizi, kriptografik kalit uzunligini tanlash (2048+ bit).",
+   "afz": "Asimmetrik kriptografiya uchun bir tomonlama murakkablikni ta’minlaydi.",
+   "kam": "Kichik sonlar (masalan, n = 77 = 7 × 11) bir zumda faktorizatsiyalanadi; kvant Shor algoritmi masalani tez yechadi.",
+   "mis": "n = 77 yarimtub sonining tub ko‘paytuvchilari: 7 va 11 (7 × 11 = 77).",
+   "sv": [
+    "n = 77 ning tub ko‘paytuvchilari juftligi qaysi?",
+    "7 va 11."
+   ],
+   "y": 0,
+   "tl": "Asimmetrik shifrlash: Ikkita katta tub sonni ko‘paytirib n = p × q ni topish millisekundlarda bajariladi, ammo katta n dan p va q ni qayta topish (faktorizatsiyalash) klassik kompyuterlarda eksponensial vaqt talab qiladi."
+  },
+  {
+   "id": "crypt-eds",
+   "cat": "Asimmetrik shifrlash",
+   "n": "Elektron raqamli imzo (ERI)",
+   "yr": "1976–hozirgacha",
+   "kim": "Diffie & Hellman, RSA, ECDSA, GOST R 34.10",
+   "ta": "Hujjatning haqiqiyligi, yaxlitligi va muallifligini (inkor etmaslikni) tasdiqlovchi kriptografik mexanizm.",
+   "qan": "1) Hujjatdan kriptografik xesh olinadi: H = Hash(Doc). 2) Muallif o‘zining yopiq kaliti bilan xeshni imzolaydi: S = H^d mod n. 3) Qabul qiluvchi ochiq kalit bilan tekshiradi: H' = S^e mod n. Agar hujjatda hatto 1 bit o‘zgargan bo‘lsa, yangi xesh mos kelmaydi va imzo tekshiruvi xato chiqadi.",
+   "qay": "E-IMZO, davlat xizmatlari, bank to‘lovlari, dasturiy kod imzolash, shartnomalar.",
+   "afz": "Mualliflikni isbotlaydi (inkor etmaslik) va hujjat o‘zgartirilmaganini kafolatlaydi.",
+   "kam": "Yopiq kalit o‘g‘irlansa, hujumchi egasi nomidan imzo qo‘ya oladi.",
+   "mis": "O‘zbekistonda E-IMZO tizimi elektron hujjatlarga yuridik kuch beruvchi ERI mexanizmidan foydalanadi.",
+   "sv": [
+    "ERI tekshirilganda hujjat 1 bit o‘zgargan bo‘lsa nima bo‘ladi?",
+    "Xesh o‘zgaradi va imzo tekshiruvi xato chiqadi."
+   ],
+   "y": 1976,
+   "tl": "Asimmetrik shifrlash: 1) Hujjatdan kriptografik xesh olinadi: H = Hash(Doc)."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "rootkit",
+      "section": "atk",
+      "n": "Rootkit",
+      "yr": "2005",
+      "t": "Zararli dastur",
+      "davr": "1990-yillar — hozirgacha",
+      "ta": "Operatsion tizimning chuqur qatlamlariga joylashib, o‘zini va boshqa zararli dasturlarni oddiy ko‘rinishdan yashiradigan dastur.",
+      "tas": "Rootkit yadro yoki boshqaruv dasturini o‘zgartirib, fayl, jarayon va tarmoq ulanishlarini tizim ro‘yxatidan yashiradi. Antivirus ham ularni ko‘rmasligi mumkin.",
+      "kel": "Atama Unix’dagi «root» huquqidan kelib chiqqan.",
+      "mua": "Turli mualliflar; ba’zilari tijorat kompaniyalari ham ishlatgan.",
+      "zai": "Yadro darajasidagi kirish va boshqaruv dasturidagi (driver) ishonch.",
+      "mex": "Turlari: foydalanuvchi rejimi, yadro rejimi, bootkit (yuklanish bosqichi), firmware rootkit.",
+      "oqi": "Uzoq muddat yashirin kirish, aniqlash va tozalash murakkabligi.",
+      "re": "2005-yilda Mark Russinovich Sony BMG kompaktdisklari o‘rnatgan rootkit’ni aniqlagan.",
+      "hi": "Secure Boot va ishonchli yuklanish; faqat imzolangan driver; EDR; yaxlitlikni tekshirish (FIM); ishonchsiz qurilmani qayta o‘rnatish",
+      "so": "Bootkit va firmware zararli dasturlari rootkit’ning yanada chuqur turlari.",
+      "L": "R"
+    }
+  ]
+}

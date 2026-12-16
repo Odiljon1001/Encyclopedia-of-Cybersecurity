@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-8021x",
+      "section": "proto",
+      "cat": "Lokal tarmoq (kanal qatlami)",
+      "n": "802.1X — portga asoslangan kirish nazorati",
+      "yr": "2001",
+      "ta": "Foydalanuvchi yoki qurilma autentifikatsiyadan o‘tmaguncha uni kabelli yoki Wi-Fi tarmog‘iga ulamaydigan standart.",
+      "odd": "Bino turniketi: kartani o‘qitmaguncha ichkariga o‘tkazmaydi.",
+      "kim": "IEEE 802.1X; EAP (RFC 3748) bilan ishlaydi",
+      "qan": "Supplicant (mijoz), authenticator (switch/AP) va autentifikatsiya serveri (odatda RADIUS) ishtirok etadi. Tasdiqdan so‘ng port ochiladi.",
+      "qay": "Korporativ Wi-Fi, kommutator portlari, NAC tizimlari.",
+      "afz": "Ruxsatsiz qurilma tarmoqqa ulana olmaydi.",
+      "kam": "Sozlash va sertifikat boshqaruvi murakkab; eski qurilmalar (printer) 802.1X ni qo‘llamasligi mumkin.",
+      "mis": "Xodim ofis rozetkasiga noutbuk ulaydi; autentifikatsiyadan keyingina tarmoq ishlaydi.",
+      "sv": [
+        "802.1X da asosiy rollar qaysilar?",
+        "Supplicant (mijoz), authenticator (switch yoki AP) va autentifikatsiya serveri (odatda RADIUS)."
+      ],
+      "qat": "Kanal (L2)"
+    }
+  ]
+}

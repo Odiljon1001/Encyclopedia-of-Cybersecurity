@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "sim-swap",
+      "section": "atk",
+      "n": "SIM Swap (SIM almashtirish firibgarligi)",
+      "yr": "2019",
+      "t": "Moliyaviy kiberjinoyat",
+      "davr": "2010-yillar — hozirgacha",
+      "ta": "Hujumchi aloqa operatorini aldab, qurbonning telefon raqamini o‘z SIM-kartasiga o‘tkazadi va SMS kodlarini qabul qiladi.",
+      "tas": "Hujumchi shaxsiy ma’lumotlarni yig‘ib, operator xodimini aldaydi yoki pora beradi. Raqam o‘tgach, parolni tiklash va SMS orqali MFA kodlari hujumchiga keladi.",
+      "kel": "Telefon raqami orqali tiklash keng qo‘llanganda ommalashgan.",
+      "mua": "Jinoiy guruhlar.",
+      "zai": "SMS’ga asoslangan MFA va operator xodimlarining aldanishi.",
+      "mex": "Hujumchi pochta, bank yoki kripto akkauntida «parolni unutdim» ni bosadi, kod SMS orqali keladi.",
+      "oqi": "Akkauntlar egallanishi, pul o‘g‘irlanishi.",
+      "re": "2019-yil avgustida Twitter asoschisi Jack Dorsey’ning akkaunti SIM swap orqali egallangan.",
+      "hi": "SMS o‘rniga ilova yoki apparat kalitli MFA (FIDO2); operatorda qo‘shimcha PIN; telefon raqamini ommaviy ko‘rsatmaslik; operator tomonidan o‘zgarishlarga ogohlantirish",
+      "so": "Vishing: telefon orqali aldash.",
+      "L": "S"
+    }
+  ]
+}

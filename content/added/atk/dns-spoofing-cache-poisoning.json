@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "dns-spoofing-cache-poisoning",
+      "section": "atk",
+      "n": "DNS Spoofing (Cache Poisoning)",
+      "yr": "2008",
+      "t": "Zaiflik va ekspluat",
+      "davr": "1990-yillar — hozirgacha",
+      "ta": "DNS keshiga soxta yozuv kiritib, foydalanuvchilarni haqiqiy sayt o‘rniga hujumchi serveriga yo‘naltirish.",
+      "tas": "Rekursiv DNS server javobni keshda saqlaydi. Hujumchi haqiqiy javobdan oldin soxta javob yetkazsa, kesh zararlanadi va barcha mijozlar noto‘g‘ri IP oladi.",
+      "kel": "2008-yil iyulida Den Kaminsky katta imkoniyatli usulni e’lon qilgan; mutaxassislar bir vaqtda tuzatma chiqargan.",
+      "mua": "Dan Kaminsky (tadqiqotchi); hujumlar sinfi.",
+      "zai": "Oddiy DNS shifrlanmagan va javob manbasini kuchli tasdiqlamaydi.",
+      "mex": "Hujumchi kutilayotgan so‘rovga mos tranzaksiya ID va portni topib soxta javob yuboradi. Natijada «bank.uz» soxta IP’ga yo‘naltirilishi mumkin.",
+      "oqi": "Fishing, MITM, zararli yuklab olishlar.",
+      "re": "2008-yilda Kaminsky zaifligi butun internet DNS infratuzilmasiga ta’sir qilgan va koordinatsiyalangan tuzatma talab qilgan.",
+      "hi": "DNSSEC; port va ID tasodifiyligi (source port randomization); DoH/DoT; DNS serverlarini yangilab turish; rekursiyani faqat ichki mijozlarga ruxsat etish",
+      "so": "DNS tunneling — boshqa hujum: DNS orqali yashirin ma’lumot o‘tkazish.",
+      "L": "D"
+    }
+  ]
+}

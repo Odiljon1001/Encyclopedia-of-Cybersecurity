@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fund-iam-basics",
+      "section": "fund",
+      "cat": "Jarayonlar va boshqaruv",
+      "n": "IAM — identifikatsiya va kirish boshqaruvi asoslari",
+      "yr": "2000-yillar",
+      "ta": "IAM kim tizimga kira olishi va nima qila olishini boshqaradi: hisoblar, rollar, huquqlar va ularning hayot sikli (qo‘shish, o‘zgartirish, o‘chirish).",
+      "odd": "Korxona kadrlar bo‘limi va kalit omborini birlashtirgan tizim.",
+      "kim": "NIST SP 800-53 (AC, IA oilalari), ISO/IEC 27001",
+      "qan": "Asosiy tushunchalar: identifikatsiya (kimsiz), autentifikatsiya (isbot), avtorizatsiya (huquq), RBAC (rollar), MFA, SSO, PAM (imtiyozli hisoblar), muntazam huquqlarni ko‘rib chiqish.",
+      "qay": "Har bir tashkilot va bulut muhiti.",
+      "afz": "Eng kam imtiyoz va javobgarlikni ta’minlaydi.",
+      "kam": "Ishdan ketgan xodim hisobi o‘chirilmasa, yashirin xavf qoladi.",
+      "mis": "Xodim bo‘limini o‘zgartirsa, eski huquqlari olib tashlanib, yangilari beriladi.",
+      "sv": [
+        "Ishdan ketgan xodim hisobi nima qilinishi kerak?",
+        "Zudlik bilan o‘chirilishi yoki bloklanishi kerak, chunki qolgan hisob xavf tug‘diradi."
+      ]
+    }
+  ]
+}

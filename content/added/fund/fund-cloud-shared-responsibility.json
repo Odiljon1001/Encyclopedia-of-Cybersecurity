@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fund-cloud-shared-responsibility",
+      "section": "fund",
+      "cat": "Jarayonlar va boshqaruv",
+      "n": "Bulut xavfsizligi va umumiy mas’uliyat modeli",
+      "yr": "2010-yillar",
+      "ta": "Bulutda xavfsizlik provayder va mijoz o‘rtasida bo‘lingan: provayder infratuzilmani, mijoz esa o‘z ma’lumoti, kirish va sozlamalarini himoya qiladi.",
+      "odd": "Ijaraga olingan uy: bino mustahkamligi uy egasida, xonaning qulfi sizda.",
+      "kim": "AWS, Azure va Google Cloud hujjatlaridagi «Shared Responsibility Model»",
+      "qan": "IaaS’da mijoz OS, ilova va ma’lumotga javob beradi; PaaS’da ilova va ma’lumot; SaaS’da asosan hisoblar va ma’lumotlar. Eng ko‘p buzilish noto‘g‘ri sozlamadan keladi.",
+      "qay": "Bulutga o‘tgan har qanday tashkilot.",
+      "afz": "Provayder yuqori darajali fizik himoyani ta’minlaydi.",
+      "kam": "Mijoz mas’uliyatini bilmaslik ochiq bucket va zaif IAM’ga olib keladi.",
+      "mis": "Ochiq S3 bucket orqali ma’lumot sizishi — mijoz sozlamasi xatosi.",
+      "sv": [
+        "Bulutda ma’lumot himoyasi kimning mas’uliyatida?",
+        "Asosan mijozning: provayder infratuzilmani, mijoz esa o‘z ma’lumoti, kirish huquqlari va sozlamalarini himoya qiladi."
+      ]
+    }
+  ]
+}

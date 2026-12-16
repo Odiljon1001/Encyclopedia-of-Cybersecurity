@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-ipv6",
+      "section": "proto",
+      "cat": "Internet va manzillash",
+      "n": "IPv6 — yangi avlod IP-manzillari",
+      "yr": "1998",
+      "ta": "128 bitli manzillarga ega Internet Protokolning yangi versiyasi. IPv4 manzillari tugagani uchun yaratilgan.",
+      "odd": "Telefon raqamlari yetmay qolgach, juda uzun yangi raqamlash tizimiga o‘tish.",
+      "kim": "IETF (RFC 8200)",
+      "qan": "Manzil sakkizta 16 bitli guruh sifatida yoziladi (masalan, 2001:db8::1). Avtomatik sozlash (SLAAC), ICMPv6 va neighbor discovery ARP o‘rnini bosadi.",
+      "qay": "Zamonaviy provayderlar, mobil tarmoqlar, bulut xizmatlari.",
+      "afz": "Manzillar deyarli cheksiz; NAT’ga ehtiyoj kamayadi.",
+      "kam": "Sozlamalar ko‘pincha IPv4 bilan ikki tomonlama (dual-stack): ikkala protokol uchun alohida firewall qoidasi kerak; soxta Router Advertisement hujumi mumkin.",
+      "mis": "Ko‘p tashkilotlar IPv4 uchun firewall sozlab, IPv6 ni himoyasiz qoldiradi.",
+      "sv": [
+        "IPv6 manzil necha bitdan iborat?",
+        "128 bit (IPv4 esa 32 bit)."
+      ],
+      "qat": "Tarmoq (L3)"
+    }
+  ]
+}

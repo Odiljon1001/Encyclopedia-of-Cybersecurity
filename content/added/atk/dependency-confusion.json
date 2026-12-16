@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "dependency-confusion",
+      "section": "atk",
+      "n": "Dependency Confusion va Typosquatting",
+      "yr": "2021",
+      "t": "Ta’minot zanjiri",
+      "davr": "2021-yil",
+      "ta": "Dasturchining paket menejerini aldab, ichki kutubxona o‘rniga ochiq registrdagi zararli paketni o‘rnatish (yoki mashhur paket nomiga o‘xshash nom bilan aldash).",
+      "tas": "Kompaniya ichki paketlari nomini hujumchi ochiq registrda (npm, PyPI) yuqori versiya bilan e’lon qiladi. Paket menejeri yuqori versiyani tanlab, zararli kodni yuklab oladi. Typosquatting’da esa nomdagi xatodan foydalaniladi.",
+      "kel": "2021-yil fevralida Alex Birsan Apple, Microsoft, PayPal va boshqa kompaniyalarda buni namoyish etgan.",
+      "mua": "Alex Birsan (tadqiqotchi).",
+      "zai": "Paket manbalarini cheklamaslik va ichki hamda ochiq nomlar to‘qnashuvi.",
+      "mex": "Zararli paket o‘rnatilganda ish jarayonidagi skript ishlab, CI/CD yoki dasturchi mashinasida kod bajaradi.",
+      "oqi": "Ishlab chiqarish va maxfiy kodga kirish, ta’minot zanjirining buzilishi.",
+      "re": "2021-yilda Birsan o‘nlab yirik kompaniyalar ichki tizimlarida kod bajarishga erishgan va bug bounty mukofotlari olgan.",
+      "hi": "Ichki paketlarni alohida registr yoki scope bilan cheklash; versiyalarni qotirish (lock file); paket imzosi va tekshiruvi; SBOM; nomlarni qo‘lda tekshirish",
+      "so": "SolarWinds va XZ Utils — ta’minot zanjiri hujumlarining boshqa ko‘rinishlari.",
+      "L": "D"
+    }
+  ]
+}

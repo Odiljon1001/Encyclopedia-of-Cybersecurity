@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "business-email-compromise",
+      "section": "atk",
+      "n": "BEC (Business Email Compromise)",
+      "yr": "2015",
+      "t": "Moliyaviy kiberjinoyat",
+      "davr": "2010-yillar — hozirgacha",
+      "ta": "Rahbar, hamkor yoki yetkazib beruvchi nomidan soxta xat yuborib, xodimni pul o‘tkazishga yoki ma’lumot berishga aldash.",
+      "tas": "Hujumchi pochta akkauntini buzadi yoki domenga o‘xshash soxta manzildan yozadi va shoshilinch to‘lov so‘raydi. Zararli fayl bo‘lmagani uchun filtrlar ko‘pincha ushlamaydi.",
+      "kel": "FBI IC3 hisobotlarida eng zararli kiberjinoyat turlaridan biri sifatida ko‘rsatilgan.",
+      "mua": "Uyushgan jinoiy guruhlar.",
+      "zai": "Odamga ishonch, ikkinchi tasdiqlash tartibi yo‘qligi.",
+      "mex": "Hujumchi tarixni o‘rganib, to‘lov vaqtiga to‘g‘rilab yozadi; hisob raqamini o‘zgartirishni so‘raydi.",
+      "oqi": "Katta moliyaviy yo‘qotish.",
+      "re": "2015-yilda Ubiquiti Networks BEC hujumi tufayli 46,7 million dollar yo‘qotgan.",
+      "hi": "To‘lov rekvizitini ikkinchi kanalda (telefon) tasdiqlash; ikki shaxs ruxsati; DMARC va domen himoyasi; pochta akkauntlarida MFA; xodimlarni o‘qitish",
+      "so": "Phishing’ning maxsus turi; deepfake bilan kuchaymoqda.",
+      "L": "B"
+    }
+  ]
+}

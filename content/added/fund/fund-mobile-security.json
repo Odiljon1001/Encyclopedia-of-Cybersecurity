@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fund-mobile-security",
+      "section": "fund",
+      "cat": "Jarayonlar va boshqaruv",
+      "n": "Mobil qurilmalar xavfsizligi",
+      "yr": "2010-yillar",
+      "ta": "Telefon va planshetni himoya qilish: ekran qulfi, yangilanishlar, ilova ruxsatlarini cheklash, rasmiy do‘kon va masofadan o‘chirish.",
+      "odd": "Telefon — cho‘ntagimizdagi kichik kompyuter va barcha parollarimiz saqlanadigan joy.",
+      "kim": "iOS va Android xavfsizlik modellari (sandbox)",
+      "qan": "Ilovalar sandbox’da ishlaydi va ruxsat so‘raydi. Qurilma shifrlanadi, qulf ekrani va biometriya kirishni cheklaydi. Zararli ilova, soxta Wi-Fi va SMS orqali fishing asosiy xavflar.",
+      "qay": "Shaxsiy va ishchi (BYOD) qurilmalar.",
+      "afz": "Ko‘p himoya sukut bo‘yicha yoqilgan.",
+      "kam": "Foydalanuvchi ruxsatlarni beparvo beradi; jailbreak/root himoyani zaiflashtiradi.",
+      "mis": "Fonar ilovasi kontaktlar ruxsatini so‘rasa, bu shubhali.",
+      "sv": [
+        "Mobil ilova ruxsatlariga nisbatan qanday yondashuv to‘g‘ri?",
+        "Faqat ilova vazifasiga zarur ruxsatni berish va ortiqchalarini rad etish."
+      ]
+    }
+  ]
+}

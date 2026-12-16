@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "crypt-zero-knowledge",
+      "section": "crypt",
+      "cat": "Kelajak kriptografiyasi",
+      "n": "Zero-Knowledge Proof (Nol bilimli isbot)",
+      "yr": "1985",
+      "ta": "Biror narsani bilishingizni, uni oshkor qilmasdan isbotlash usuli. Masalan, parolni aytmasdan, uni bilishingizni ko‘rsatish.",
+      "odd": "G‘orda yashirin eshikni bilishni, eshik kodini aytmasdan ko‘rsatish.",
+      "kim": "Goldwasser, Micali va Rackoff (1985)",
+      "qan": "Tekshiruvchi tasodifiy savollar beradi, isbotlovchi faqat sirni bilsa to‘g‘ri javob bera oladi. Ko‘p takrorlashda aldash ehtimoli yo‘qoladi. Zamonaviy variantlar: zk-SNARK, zk-STARK.",
+      "qay": "Maxfiy blokcheynlar, shaxsni tasdiqlash (yoshni oshkor qilmay), autentifikatsiya.",
+      "afz": "Maxfiylikni saqlab tekshirish imkonini beradi.",
+      "kam": "Hisoblash murakkabligi; ba’zi sxemalarda «ishonchli sozlash» (trusted setup) talab qilinadi.",
+      "mis": "Foydalanuvchi 18 yoshdan kattaligini tug‘ilgan sanasini ko‘rsatmay isbotlay oladi.",
+      "sv": [
+        "Zero-knowledge isbotining g‘oyasi nima?",
+        "Bilimni oshkor qilmasdan, uni bilishni isbotlash."
+      ]
+    }
+  ]
+}

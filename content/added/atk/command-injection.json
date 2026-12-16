@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "command-injection",
+      "section": "atk",
+      "n": "Command Injection (OS buyruq injeksiyasi)",
+      "yr": "2014",
+      "t": "Zaiflik va ekspluat",
+      "davr": "Hozirgacha",
+      "ta": "Ilova foydalanuvchi matnini operatsion tizim buyrug‘iga qo‘shib bajarganda, hujumchi o‘z buyruqlarini ishga tushirishi.",
+      "tas": "Dastur ping yoki fayl konvertatsiya kabi buyruqni shell orqali chaqiradi va foydalanuvchi matnini tekshirmaydi. Hujumchi «;» yoki «&&» orqali qo‘shimcha buyruq qo‘shadi.",
+      "kel": "OWASP Top 10 injeksiya toifasi tarkibida.",
+      "mua": "Hujumlar sinfi.",
+      "zai": "Foydalanuvchi ma’lumotini shell buyrug‘iga qo‘shib yuborish.",
+      "mex": "Misol: ping uchun «8.8.8.8; cat /etc/passwd» kiritilsa, server ikkinchi buyruqni ham bajaradi.",
+      "oqi": "Serverda to‘liq buyruq bajarish (RCE), ma’lumot o‘g‘irlash, botnetga qo‘shish.",
+      "re": "2014-yilda Bash’dagi Shellshock (CVE-2014-6271) zaifligi shu turdagi masofaviy buyruq bajarishga olib kelgan (bu bazada alohida mavzu).",
+      "hi": "Shell chaqirmaslik; argumentlarni massiv sifatida uzatish; allowlist bilan tekshirish; minimal huquqli hisob; ilovani konteynerda izolyatsiya qilish",
+      "so": "SQL injection bilan bir oilada: ma’lumotni buyruq sifatida talqin qilish.",
+      "L": "C"
+    }
+  ]
+}

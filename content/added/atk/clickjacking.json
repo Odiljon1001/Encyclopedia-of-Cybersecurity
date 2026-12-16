@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "clickjacking",
+      "section": "atk",
+      "n": "Clickjacking (UI Redressing)",
+      "yr": "2008",
+      "t": "Zaiflik va ekspluat",
+      "davr": "2008 — hozirgacha",
+      "ta": "Foydalanuvchini ko‘rinmas yoki yashirin elementga bosishga majburlab, u bilmagan amalni bajartirish.",
+      "tas": "Hujumchi haqiqiy saytni shaffof iframe ichida o‘z sahifasi ustiga qo‘yadi. Foydalanuvchi o‘yin tugmasini bosyapman deb o‘ylaydi, aslida «Like» yoki «O‘tkazish» tugmasini bosadi.",
+      "kel": "Atamani 2008-yilda Jeremiah Grossman va Robert Hansen kiritgan.",
+      "mua": "Jeremiah Grossman, Robert Hansen (tadqiqotchilar).",
+      "zai": "Saytni boshqa domen ichidagi iframe’da ochishga ruxsat berilishi.",
+      "mex": "Zararli sahifa maqsadli saytni iframe orqali yuklab, opacity=0 qilib yashiradi va ustidan yolg‘on tugma qo‘yadi.",
+      "oqi": "Istalmagan obuna, ruxsat berish, pul yuborish, sozlamalarni o‘zgartirish.",
+      "re": "2009-yilda Twitter’dagi «Don’t Click» hodisasi clickjacking orqali xabarlarning o‘z-o‘zidan tarqalishiga olib kelgan.",
+      "hi": "X-Frame-Options yoki CSP frame-ancestors sarlavhasi; muhim amallarda tasdiqlash; SameSite cookie",
+      "so": "CSRF ga o‘xshaydi, ammo foydalanuvchining haqiqiy bosishidan foydalanadi.",
+      "L": "C"
+    }
+  ]
+}

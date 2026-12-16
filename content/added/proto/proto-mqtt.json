@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-mqtt",
+      "section": "proto",
+      "cat": "Internet va manzillash",
+      "n": "MQTT — IoT qurilmalari uchun yengil protokol",
+      "yr": "1999",
+      "ta": "Datchik va qurilmalar o‘rtasida kam resurs bilan xabar almashinuv (publish/subscribe) protokoli. 1883-port, TLS bilan 8883.",
+      "odd": "Gazeta obunasi: nashriyot (publisher) chiqaradi, obunachilar (subscriber) oladi, o‘rtada «pochta bo‘limi» (broker).",
+      "kim": "Andy Stanford-Clark va Arlen Nipper (IBM/Eurotech); OASIS standarti",
+      "qan": "Qurilmalar broker’ga mavzu (topic) bo‘yicha xabar yuboradi, obunachilar shu mavzuga obuna bo‘ladi. Sifat darajalari (QoS 0, 1, 2) yetkazib berishni belgilaydi.",
+      "qay": "Aqlli uy, sanoat IoT, telemetriya, transport.",
+      "afz": "Yengil va tez; beqaror tarmoqda yaxshi ishlaydi.",
+      "kam": "Sukut bo‘yicha autentifikatsiya va shifrlashsiz ishlashi mumkin; ochiq broker xavfli.",
+      "mis": "Ochiq broker’ga hamma ulanib, datchik xabarlarini o‘qiy yoki qurilmaga buyruq yubora oladi.",
+      "sv": [
+        "MQTT da «publish/subscribe» modeli nimani bildiradi?",
+        "Yuboruvchi xabarni mavzuga yuboradi, qabul qiluvchi esa shu mavzuga obuna bo‘ladi; o‘rtada broker turadi."
+      ],
+      "qat": "Ilova (L7), TCP/1883 va 8883"
+    }
+  ]
+}

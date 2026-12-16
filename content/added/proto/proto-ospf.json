@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-ospf",
+      "section": "proto",
+      "cat": "Internet va manzillash",
+      "n": "OSPF — ichki marshrutlash protokoli",
+      "yr": "1989",
+      "ta": "Bir tashkilot tarmog‘i ichidagi routerlar o‘zaro tarmoq xaritasini almashib, eng qisqa yo‘lni hisoblaydigan marshrutlash protokoli.",
+      "odd": "Shahar xaritasi: har bir yo‘l boshqaruvchisi barcha ko‘chalarni biladi va eng yaxshi yo‘nalishni tanlaydi.",
+      "kim": "IETF (RFC 2328, OSPFv2)",
+      "qan": "Routerlar qo‘shnilar bilan hello paketlarini almashadi, havola holatlari (link-state) bazasini yig‘adi va Dijkstra algoritmi bilan yo‘llarni hisoblaydi. Tarmoq «area»larga bo‘linadi.",
+      "qay": "Korxona va provayder ichki tarmoqlari.",
+      "afz": "Tez moslashadi, yo‘l uzilsa avtomatik qayta hisoblaydi.",
+      "kam": "Autentifikatsiyasiz bo‘lsa, soxta marshrut e’lon qilish mumkin; sozlash murakkab.",
+      "mis": "Router uzilganda OSPF zaxira yo‘ldan trafikni avtomatik yo‘naltiradi.",
+      "sv": [
+        "OSPF qanday turdagi marshrutlash protokoli?",
+        "Link-state (havola holati) protokoli, u Dijkstra algoritmi bilan eng qisqa yo‘lni hisoblaydi."
+      ],
+      "qat": "Tarmoq (L3), IP protokol 89"
+    }
+  ]
+}

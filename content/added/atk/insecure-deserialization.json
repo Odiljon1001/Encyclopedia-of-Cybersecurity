@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "insecure-deserialization",
+      "section": "atk",
+      "n": "Insecure Deserialization",
+      "yr": "2015",
+      "t": "Zaiflik va ekspluat",
+      "davr": "2015 — hozirgacha",
+      "ta": "Ilova ishonchsiz manbadan kelgan serializatsiya qilingan obyektni tekshirmay qayta tiklaganda, hujumchi kod bajarishi.",
+      "tas": "Dastur obyektni baytlar ketma-ketligidan tiklaganda hujumchi tayyorlagan obyektlar zanjiri (gadget chain) bajarilib, ilova ichidagi kod hujumchi nazoratiga o‘tadi.",
+      "kel": "2015-yilda Java Commons Collections gadget zanjirlari bo‘yicha taqdimot (AppSecCali) ko‘plab serverlarga ta’sir qilganini ko‘rsatgan.",
+      "mua": "Gabriel Lawrence, Chris Frohoff (tadqiqotchilar).",
+      "zai": "Ishonchsiz ma’lumotni obyektga o‘girish va kutubxonalardagi xavfli sinflar.",
+      "mex": "Hujumchi cookie, so‘rov yoki fayl ichidagi serializatsiya qilingan obyektni almashtiradi.",
+      "oqi": "Masofaviy kod bajarish, huquqlarni oshirish.",
+      "re": "2015-yildan boshlab WebLogic, JBoss kabi Java serverlarida shu turdagi zaifliklar keng aniqlangan.",
+      "hi": "Ishonchsiz ma’lumotni deserializatsiya qilmaslik; JSON kabi sodda formatlar; raqamli imzo; deserializatsiya uchun allowlist; kutubxonalarni yangilash",
+      "so": "Log4Shell ham ishonchsiz ma’lumot bajarilishiga oid.",
+      "L": "I"
+    }
+  ]
+}

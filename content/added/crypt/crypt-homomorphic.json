@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "crypt-homomorphic",
+      "section": "crypt",
+      "cat": "Kelajak kriptografiyasi",
+      "n": "Gomomorf shifrlash",
+      "yr": "2009",
+      "ta": "Ma’lumotni shifrdan chiqarmasdan, shifrlangan holatda hisoblash imkonini beruvchi kriptografiya. Natija ochilganda hisob-kitobning haqiqiy natijasiga teng bo‘ladi.",
+      "odd": "Qulflangan seyfga qo‘lqop orqali ish qilish: ichidagini ko‘rmay narsalarni tartibga solish.",
+      "kim": "Craig Gentry birinchi to‘liq gomomorf sxemani taklif qilgan (2009)",
+      "qan": "Shifrlangan sonlar ustida qo‘shish va ko‘paytirish bajariladi. To‘liq gomomorf shifrlash (FHE) ixtiyoriy hisob-kitobni qo‘llaydi, lekin hozircha sekin.",
+      "qay": "Bulutda maxfiy hisoblash, tibbiy va moliyaviy tahlil, maxfiy mashina o‘rganish.",
+      "afz": "Bulut provayderiga ma’lumotni ochmasdan hisoblatish mumkin.",
+      "kam": "Oddiy hisoblashdan yuz-minglab marta sekin; amaliy qo‘llanishi cheklangan.",
+      "mis": "Klinika shifrlangan bemor ma’lumotini bulutga yuboradi; bulut tahlil qiladi, lekin mazmunni ko‘rmaydi.",
+      "sv": [
+        "Gomomorf shifrlash nimani imkon beradi?",
+        "Ma’lumotni ochmasdan, shifrlangan holda hisoblash."
+      ]
+    }
+  ]
+}

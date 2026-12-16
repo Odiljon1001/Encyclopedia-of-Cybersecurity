@@ -1,0 +1,6 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "ignorePaths": ["node_modules", "dist", "src/**", "legacy/**", "index.html", "README.md", "*.generated.json"],
+  "words": []
+}

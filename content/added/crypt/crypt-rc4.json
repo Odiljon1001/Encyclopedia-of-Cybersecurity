@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "crypt-rc4",
+      "section": "crypt",
+      "cat": "Simmetrik shifrlash",
+      "n": "RC4 (buzilgan oqim shifri)",
+      "yr": "1987",
+      "ta": "Ron Rivest yaratgan oqim shifri. Tez va sodda bo‘lgani uchun WEP va eski TLS’da keng ishlatilgan, lekin kuchli zaifliklar topilgan va undan foydalanish taqiqlangan.",
+      "odd": "Qisqa kalitdan cheksiz «tasodifiy ko‘rinadigan» oqim hosil qiluvchi mashina, ammo oqimda naqsh sezilib qoladi.",
+      "kim": "Ron Rivest (RSA Security), 1987",
+      "qan": "Kalitdan 256 baytli holat jadvali tuziladi va har bir bayt uchun psevdotasodifiy bayt chiqariladi; u ochiq matn bilan XOR qilinadi.",
+      "qay": "Tarixiy: WEP (Wi-Fi), SSL/TLS, Microsoft Office eski versiyalari.",
+      "afz": "Juda tez va oddiy edi.",
+      "kam": "Boshlang‘ich baytlarda tarafkashlik; WEP’ni daqiqalarda buzish mumkin; RFC 7465 (2015) TLS’da RC4 ni taqiqlagan.",
+      "mis": "WEP shifrlangan Wi-Fi’ni RC4 zaifligi tufayli tez buzishgan.",
+      "sv": [
+        "RC4 nima uchun endi ishlatilmaydi?",
+        "Uning chiqish oqimida statistik tarafkashlik va WEP’dagi kabi jiddiy zaifliklar topilgan; TLS’da RFC 7465 uni taqiqlagan."
+      ]
+    }
+  ]
+}

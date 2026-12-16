@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fund-encryption-states",
+      "section": "fund",
+      "cat": "Asosiy tushunchalar",
+      "n": "Ma’lumotning uch holati: uzatishda, saqlashda, ishlatishda",
+      "yr": "Hozirgacha",
+      "ta": "Ma’lumot uch holatda bo‘ladi: tarmoqda uzatilayotganda (in transit), diskda saqlanayotganda (at rest) va xotirada ishlatilayotganda (in use). Har biri uchun alohida himoya kerak.",
+      "odd": "Pul: bank o‘tkazmasi, seyfdagi pul va qo‘lingizdagi pul uchun turli himoya.",
+      "kim": "NIST va bulut xavfsizligi yo‘riqnomalari",
+      "qan": "In transit — TLS, VPN, SSH. At rest — disk va ma’lumotlar bazasi shifrlash (AES-256), kalitni alohida saqlash. In use — kirish nazorati, xotira himoyasi va maxfiy hisoblash (confidential computing).",
+      "qay": "Barcha ma’lumotlar bilan ishlovchi tizimlar.",
+      "afz": "Muammoni bosqichlarga bo‘lib hal qilish imkonini beradi.",
+      "kam": "Faqat bir holatni himoya qilish yetarli emas.",
+      "mis": "Bank ilovasi HTTPS (uzatishda) va shifrlangan baza (saqlashda) ishlatadi.",
+      "sv": [
+        "Diskdagi ma’lumotni qaysi himoya turi qoplaydi?",
+        "At rest shifrlash (masalan, BitLocker yoki baza shifrlash)."
+      ]
+    }
+  ]
+}

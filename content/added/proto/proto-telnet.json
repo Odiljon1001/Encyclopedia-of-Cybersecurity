@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-telnet",
+      "section": "proto",
+      "cat": "Xavfsizlik va masofaviy kirish",
+      "n": "Telnet — shifrlanmagan masofaviy terminal (eski)",
+      "yr": "1969",
+      "ta": "Masofadagi kompyuter buyruq satriga ulanish protokoli (23-port). Barcha ma’lumot, jumladan parol ham ochiq matnda uzatiladi, shuning uchun SSH bilan almashtirilgan.",
+      "odd": "Telnet — ochiq ko‘cha bo‘ylab baqirib gaplashish; SSH esa yopiq xonadagi suhbat.",
+      "kim": "ARPANET davrida ishlab chiqilgan (RFC 15, keyinroq RFC 854)",
+      "qan": "Mijoz 23-portga TCP orqali ulanadi va klaviatura bosishlari serverga matn sifatida yuboriladi. Shifrlash va server autentifikatsiyasi yo‘q.",
+      "qay": "Eski tarmoq uskunalari, sanoat qurilmalari va IoT’da hanuzgacha uchraydi; zamonaviy tizimlarda o‘chirib qo‘yish tavsiya etiladi.",
+      "afz": "Oddiy va yengil; deyarli barcha qurilmada bor.",
+      "kam": "Parol va buyruqlar tarmoqda ochiq ko‘rinadi (sniffing), MITM’ga ochiq.",
+      "mis": "Wireshark’da Telnet seansini ochsangiz, login va parolni oddiy matn sifatida ko‘rasiz.",
+      "sv": [
+        "Nima uchun Telnet o‘rniga SSH ishlatiladi?",
+        "Telnet ma’lumotni, jumladan parolni shifrlamasdan uzatadi, SSH esa kanalni shifrlaydi va serverni tekshiradi."
+      ],
+      "qat": "Ilova (L7), TCP/23"
+    }
+  ]
+}

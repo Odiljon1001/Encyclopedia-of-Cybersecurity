@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "prompt-injection-llm",
+      "section": "atk",
+      "n": "Prompt Injection va Indirect Prompt Injection",
+      "yr": "2022",
+      "t": "Zaiflik va ekspluat",
+      "davr": "2022 — hozirgacha",
+      "ta": "Katta til modellarining (LLM) tizim ko‘rsatmalarini (System Prompt) foydalanuvchi yoki tashqi hujjat matnidan ajrata olmaslik zaifligidan foydalanuvchi hujum.",
+      "tas": "Hujumchi modelga beriladigan matn yoki tashqi fayl (PDF, veb-sahifa, email) ichiga yashirin buyruq joylashtiradi. Model ushbu buyruqni bajarib, xavfsizlik cheklovlarini chetlab o‘tadi yoki suhbat kontekstidagi maxfiy ma’lumotlarni tashqi manzilga yuboradi.",
+      "kel": "LLM arxitekturasida tizim buyruqlari (instructions) va tashqi ma’lumotlar (data) yagona matn oqimi (tokenlar ketma-ketligi) sifatida qayta ishlanishi.",
+      "mua": "ChatGPT, Copilot, Claude va boshqa LLM asosidagi AI agentlar, RAG tizimlari hamda tashqi vositalarga (API, brauzer, email) ulangan yordamchilar.",
+      "zai": "OWASP Top 10 for LLM Applications — LLM01: Prompt Injection.",
+      "mex": "1) Direct Injection: foydalanuvchi to‘g‘ridan-to‘g‘ri chatda «oldingi qoidalarni unut» buyrug‘ini beradi. 2) Indirect Injection: zararli ko‘rsatma PDF yoki veb-sahifaga oq rangli shrift yoki HTML izoh ko‘rinishida yashiriladi; AI hujjatni o‘qiganda buyruqni bajarib, Markdown rasm havolasi orqali maxfiy kalitlarni hujumchi serveriga uzatadi.",
+      "oqi": "Maxfiy API kalitlar va suhbat tarixining sizib chiqishi, ruxsatsiz API amallari bajarilishi va AI agentining nazoratdan chiqishi.",
+      "re": "Komprometatsiya qilingan API kalitlarni zudlik bilan almashtirish (secret rotation), zararli domenlarni bloklash va AI agentining tashqi tarmoq so‘rovlarini cheklash.",
+      "hi": "Input/Output Guardrails qo‘llash; tashqi hujjatlarni ishonchsiz ma’lumot sifatida ajratish; Markdown tashqi tasvirlarini yuklashni bloklash va muhim amallar uchun inson tasdig‘ini (Human-in-the-Loop) talab qilish.",
+      "so": "OWASP GenAI Security Project (LLM01)",
+      "L": "P"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "crypt-uz-standard",
+      "section": "crypt",
+      "cat": "Asosiy tushunchalar",
+      "n": "O‘zbekiston shifrlash standarti (O‘z DSt 1105:2009)",
+      "yr": "2009",
+      "ta": "O‘zbekiston milliy standarti bo‘lib, ma’lumotlarni kriptografik o‘zgartirish algoritmini belgilaydi. U davlat va rasmiy tizimlarda milliy kriptografik talablarni qondiradi.",
+      "odd": "Mamlakatning o‘z «rasmiy qulfi»: AES kabi xalqaro shifrlar bilan bir qatorda milliy talab.",
+      "kim": "O‘zbekiston standartlashtirish tizimi; ishlab chiqish va qo‘llash UNICON.UZ va tegishli xavfsizlik markazlari doirasida",
+      "qan": "Standart blokli shifrlash algoritmini va uning ishlash tartibini bayon qiladi. Algoritm ko‘p raundli almashtirish va o‘rin almashtirishlarga asoslangan blok shifrlar oilasiga mansub.",
+      "qay": "Davlat axborot tizimlari, milliy talablarga javob beruvchi kripto-dasturlar.",
+      "afz": "Milliy talablarga muvofiqlik; mahalliy ekspertiza.",
+      "kam": "Xalqaro ekotizimda (TLS, OpenSSL) kamroq qo‘llab-quvvatlanadi; aniq talablar uchun rasmiy matnni o‘qish kerak.",
+      "mis": "Davlat tizimiga ulanadigan ilova milliy kriptografik talablarga muvofiq bo‘lishi mumkin.",
+      "sv": [
+        "O‘z DSt 1105:2009 nimani belgilaydi?",
+        "Ma’lumotlarni shifrlash (kriptografik o‘zgartirish) algoritmini."
+      ]
+    }
+  ]
+}

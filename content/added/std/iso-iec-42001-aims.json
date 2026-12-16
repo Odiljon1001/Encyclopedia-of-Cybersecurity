@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "iso-iec-42001-aims",
+      "section": "std",
+      "cat": "Xalqaro standartlar",
+      "yr": "2023",
+      "n": "ISO/IEC 42001:2023 — Sun’iy intellekt boshqaruv tizimi (AIMS)",
+      "ta": "Sun’iy intellekt tizimlarini xavfsiz, shaffof, etik va mas’uliyatli ishlab chiqish hamda boshqarish bo‘yicha dunyodagi birinchi xalqaro standart.",
+      "qan": "PDCA (Plan-Do-Check-Act) sikli asosida AI tizimlarining hayotiy siklini boshqaradi: o‘qitish ma’lumotlari sifati va konfidensialligi, algoritmik xolislik (bias nazorati), tushuntiriluvchanlik (explainability) va inson nazorati (Human-in-the-Loop) talablarini belgilaydi.",
+      "qay": "AI mahsulotlari yaratuvchi IT kompaniyalar, tibbiyot, moliya va davlat boshqaruvida sun’iy intellekt qo‘llovchi tashkilotlarda ishlatiladi.",
+      "afz": "EU AI Act kabi qonunlar talablariga tayyorlanish va mijozlar oldida AI xavfsizligini rasmiy sertifikat bilan tasdiqlash imkonini beradi.",
+      "kam": "AI modellari har yangilanganda (fine-tuning) xavf baholash hujjatlarini qayta ko‘rib chiqish talab etiladi.",
+      "mis": "Fintech kompaniya kredit skoring AI tizimini ISO/IEC 42001 bo‘yicha sertifikatlab, modelning kamsituvchi qarorlar chiqarmasligi va mijoz ma’lumotlari himoyalanganini isbotlaydi.",
+      "sv": [
+        "ISO/IEC 42001 standarti nimani tartibga soladi?",
+        "Tashkilotlarda sun’iy intellekt boshqaruv tizimini (AIMS) xavfsiz, etik va shaffof joriy etish talablarini."
+      ]
+    }
+  ]
+}

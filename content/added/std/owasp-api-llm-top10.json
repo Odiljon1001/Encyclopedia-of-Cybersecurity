@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "owasp-api-llm-top10",
+      "section": "std",
+      "cat": "Texnik ramkalar",
+      "yr": "2025",
+      "n": "OWASP Top 10: API Security (2023) va LLM Applications (2025)",
+      "ta": "Zamonaviy API interfeyslari hamda katta til modellari (LLM) ilovalaridagi eng xavfli 10 ta zaiflikni belgilovchi xalqaro standartlar.",
+      "qan": "OWASP API Top 10 BOLA (Broken Object Level Authorization), zaif autentifikatsiya va cheklanmagan resurs iste’molini yoritadi. OWASP LLM Top 10 (2025) esa Prompt Injection (LLM01), Sensitive Information Disclosure (LLM02), System Prompt Leakage (LLM07) va Unbounded Consumption (LLM10) kabi AI zaifliklarini tasniflaydi.",
+      "qay": "Veb va mobil API ishlab chiqishda, AI chatbot va agentlarni xavfsizlik auditidan o‘tkazishda (DevSecOps / Pentest) qo‘llaniladi.",
+      "afz": "Zamonaviy mikroservis va AI tizimlari uchun aniq zaifliklar xaritasi va himoya chek-listini beradi.",
+      "kam": "Texnologiyalar tez o‘zgargani uchun hujum texnikalari har yili yangilanib boradi.",
+      "mis": "Dasturchilar jamoasi yangi AI yordamchini ishlab chiqarishga chiqarishdan oldin uni LLM01 (Prompt Injection) va LLM07 (System Prompt sizishi) bo‘yicha testlaydi.",
+      "sv": [
+        "OWASP API Security Top 10 ro‘yxatida 1-o‘rinda turuvchi eng keng tarqalgan zaiflik qaysi?",
+        "BOLA (Broken Object Level Authorization — obyekt darajasidagi avtorizatsiya buzilishi)."
+      ]
+    }
+  ]
+}

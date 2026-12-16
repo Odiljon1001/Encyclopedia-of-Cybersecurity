@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "nist-csf-2-0",
+      "section": "std",
+      "cat": "Texnik ramkalar",
+      "yr": "2024",
+      "n": "NIST Cybersecurity Framework (CSF) 2.0",
+      "ta": "Tashkilotlarning kiberxavfsizlik risklarini boshqarish uchun 6 ta asosiy funksiyaga ega yangilangan xalqaro metodologik ramka.",
+      "qan": "Avvalgi 5 ta funksiyaga (Identify, Protect, Detect, Respond, Recover) markaziy 6-funksiya — Govern (Boshqaruv) qo‘shildi. Govern rahbariyat mas’uliyati, kiberxavfsizlik strategiyasi, siyosatlar va ta’minot zanjiri (Supply Chain) risklarini boshqarishni barcha bosqichlarga bog‘laydi.",
+      "qay": "Barcha hajmdagi davlat idoralari, banklar, IT kompaniyalar va kiberxavfsizlik dasturini noldan qurayotgan tashkilotlarda qo‘llaniladi.",
+      "afz": "Texnik jamoa va rahbariyat (CISO / Board) o‘rtasida umumiy til yaratadi; ta’minot zanjiri xavfsizligiga alohida urg‘u beradi.",
+      "kam": "Sertifikatsiya standarti emas (ISO 27001 dan farqli o‘laroq rasmiy audit sertifikati berilmaydi).",
+      "mis": "Kompaniya NIST CSF 2.0 asosida o‘z yetuklik darajasini baholab, birinchi navbatda Govern va Supply Chain risklarini boshqarish siyosatini joriy etadi.",
+      "sv": [
+        "NIST CSF 2.0 versiyasida avvalgi 5 ta funksiyaga qaysi yangi 6-funksiya qo‘shildi?",
+        "Govern (Kiberxavfsizlik boshqaruvi va strategiyasi)."
+      ]
+    }
+  ]
+}

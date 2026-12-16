@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "proto-smb",
+      "section": "proto",
+      "cat": "Veb va fayllar",
+      "n": "SMB — Windows fayl va printer almashuvi",
+      "yr": "1983",
+      "ta": "Tarmoqdagi fayl, papka va printerlarga kirish protokoli (445-port). Windows tarmoqlarining asosiy qismi.",
+      "odd": "Ofisdagi umumiy papka: boshqa kompyuterdan unga ulanib fayl olasiz.",
+      "kim": "IBM, keyin Microsoft; hozirgi versiyalar SMB 2 va SMB 3",
+      "qan": "Mijoz serverga ulanib seans ochadi, so‘ng fayllar bilan ishlaydi. SMB 3 shifrlash va imzolashni qo‘llab-quvvatlaydi.",
+      "qay": "Windows fayl serverlari, Samba (Linux), NAS qurilmalar.",
+      "afz": "Oddiy umumiy kirish; domen bilan integratsiya.",
+      "kam": "Eski SMBv1 jiddiy zaif; internetga ochiq 445-port juda xavfli; yon harakat (lateral movement) vositasi.",
+      "mis": "WannaCry (2017) SMBv1 dagi EternalBlue zaifligi orqali tarqalgan.",
+      "sv": [
+        "Nima uchun SMBv1 o‘chirilishi kerak?",
+        "U eski va EternalBlue kabi jiddiy zaifliklarga ega; WannaCry shu orqali tarqalgan."
+      ],
+      "qat": "Ilova (L7), TCP/445"
+    }
+  ]
+}

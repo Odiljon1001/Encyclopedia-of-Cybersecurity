@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "ot-ics-industrial-firewall",
+      "section": "fw",
+      "cat": "Joylashuvi va arxitektura",
+      "n": "OT / ICS / IIoT sanoat firewallari",
+      "qat": "L2–L7 (Sanoat boshqaruv tizimlari va SCADA darajasi)",
+      "kim": "Sanoat kiberxavfsizligi muhandislari va kritik infratuzilma operatorlari",
+      "ta": "Korporativ IT tarmog‘ini ishlab chiqarish (OT) tarmog‘idan ajratuvchi va sanoat protokollarini (Modbus, DNP3, IEC 61850, OPC UA) chuqur tekshiruvchi maxsus firewall.",
+      "qan": "Purdue modeli bo‘yicha IT va OT zonalari o‘rtasida DMZ yaratadi. Sanoat protokollarining buyruq kodlarini (masalan, PLC kontrolleriga yangi dastur yozish buyrug‘ini) DPI orqali tekshirib, faqat ruxsat etilgan o‘qish amallarini o‘tkazadi.",
+      "qay": "Elektr stansiyalari, neft-gaz zavodlari, suv ta’minoti, temir yo‘l va aqlli ishlab chiqarish (IIoT) tizimlarida qo‘llaniladi.",
+      "afz": "Korporativ tarmoqqa tushgan ransomware’ning zavod uskunalari va PLC kontrollerlariga o‘tishini to‘xtatadi.",
+      "kam": "Eski sanoat uskunalari shifrlashni qo‘llab-quvvatlamagani uchun konfiguratsiyani o‘ta ehtiyotkorlik bilan (uzilishsiz) sozlash kerak.",
+      "mis": "Ofis kompyuteridan SCADA tarmog‘idagi Siemens PLC kontrolleriga Modbus `Write Single Register` buyrug‘i yuborilganda, OT firewall uni bloklaydi.",
+      "sv": [
+        "Nega oddiy ofis firewalli zavod va elektr stansiyalari (OT/ICS) uchun yetarli emas?",
+        "Chunki oddiy firewall Modbus, DNP3 yoki IEC 61850 kabi sanoat protokollarining ichki buyruqlarini tushunmaydi va zararli boshqaruv komandasini farqlay olmaydi."
+      ]
+    }
+  ]
+}

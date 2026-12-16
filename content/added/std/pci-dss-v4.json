@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "pci-dss-v4",
+      "section": "std",
+      "cat": "Xalqaro standartlar",
+      "yr": "2024",
+      "n": "PCI DSS v4.0 / v4.0.1 — To‘lov tizimlari xavfsizligi",
+      "ta": "Bank kartalari ma’lumotlarini qayta ishlovchi barcha tashkilotlar uchun 2025-yil martdan to‘liq majburiy bo‘lgan yangilangan to‘lov xavfsizligi standarti.",
+      "qan": "Karta ma’lumotlari muhitiga (CDE) barcha kirishlar uchun MFA majburiy qilindi; veb-to‘lov sahifalarida bajariladigan barcha JavaScript skriptlarni inventarizatsiya qilish va yaxlitligini tekshirish (e-skimming / Magecart himoyasi) hamda autentifikatsiya qilingan zaiflik skanerlash talabi kiritildi.",
+      "qay": "Banklar, protsessing markazlari, to‘lov shlyuzlari (Uzcard, Humo, Visa, Mastercard hamkorlari) va onlayn do‘konlarda qo‘llaniladi.",
+      "afz": "Brauzer ichidagi zararli JavaScript skriptlar orqali karta raqamlarini o‘g‘irlash (Magecart) va parol buzish hujumlarini keskin kamaytiradi.",
+      "kam": "To‘lov sahifasidagi har bir uchinchi tomon skriptini (analitika, chat vidjetlar) nazorat qilish va asoslash murakkab.",
+      "mis": "Internet-do‘kon to‘lov sahifasiga begona skript qo‘shilganda, PCI DSS v4.0 talabiga ko‘ra o‘rnatilgan CSP va skript-monitoring tizimi darhol ogohlantirish beradi.",
+      "sv": [
+        "PCI DSS v4.0 da onlayn to‘lov sahifalaridagi JavaScript skriptlarni nazorat qilish talabi qaysi hujumga qarshi kiritilgan?",
+        "E-skimming (Magecart) — brauzer sahifasiga zararli skript kiritib karta ma’lumotlarini o‘g‘irlash hujumiga qarshi."
+      ]
+    }
+  ]
+}

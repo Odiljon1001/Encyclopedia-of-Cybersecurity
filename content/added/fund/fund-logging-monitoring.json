@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fund-logging-monitoring",
+      "section": "fund",
+      "cat": "Jarayonlar va boshqaruv",
+      "n": "Loglash va monitoring asoslari",
+      "yr": "2000-yillar",
+      "ta": "Tizim va tarmoq hodisalarini yozib borish (log) va ularni kuzatib, shubhali faoliyatni aniqlash. Hujumni tekshirish uchun log bo‘lishi shart.",
+      "odd": "Binodagi kuzatuv kameralari va jurnal: nima, qachon, kim qilganini ko‘rsatadi.",
+      "kim": "NIST SP 800-92, CIS Controls",
+      "qan": "Manbalar: OS, firewall, ilova va autentifikatsiya loglari. Loglar markazlashtiriladi (SIEM), vaqt NTP bilan sinxronlanadi, saqlanish muddati belgilanadi va o‘zgartirilishdan himoyalanadi.",
+      "qay": "SOC, audit, hodisani tekshirish.",
+      "afz": "Tezroq aniqlash va dalil yig‘ish.",
+      "kam": "Loglar ko‘pligi shovqin tug‘diradi; noto‘g‘ri sozlangan monitoring hujumni o‘tkazib yuboradi.",
+      "mis": "Bir akkauntdan 100 ta muvaffaqiyatsiz kirish logi brute force’ni ko‘rsatadi.",
+      "sv": [
+        "Loglarni markaziy serverda saqlash nima uchun kerak?",
+        "Hujumchi lokal logni o‘chirsa ham, markazdagi nusxa hodisani tekshirishga imkon beradi."
+      ]
+    }
+  ]
+}

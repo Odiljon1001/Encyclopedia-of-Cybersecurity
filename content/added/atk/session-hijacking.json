@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "session-hijacking",
+      "section": "atk",
+      "n": "Session Hijacking (Sessiyani o‘g‘irlash)",
+      "yr": "2010",
+      "t": "Zaiflik va ekspluat",
+      "davr": "Hozirgacha",
+      "ta": "Foydalanuvchining kirgan holatini bildiruvchi sessiya identifikatorini (cookie, token) tutib olib, uning nomidan tizimga kirish.",
+      "tas": "Veb-sayt parol o‘rniga sessiya ID bilan foydalanuvchini taniydi. Hujumchi bu ID’ni tutib olsa yoki taxmin qilsa, parolsiz ham xuddi shu odam sifatida ishlaydi.",
+      "kel": "Usul eski, ammo 2010-yilda Firesheep kengaytmasi ochiq Wi-Fi’da uni oddiy foydalanuvchiga ham ko‘rsatgan.",
+      "mua": "Hujumlar sinfi; Firesheep muallifi Eric Butler.",
+      "zai": "Shifrlanmagan HTTP, XSS, bashorat qilinadigan sessiya ID, cookie’da himoya bayroqlari yo‘qligi.",
+      "mex": "Yo‘llari: tarmoqda tutib olish (sniffing), XSS bilan o‘g‘irlash, session fixation (ID oldindan o‘rnatiladi), infostealer zararli dasturi.",
+      "oqi": "Akkauntni egallash, MFA ni chetlab o‘tish (kirish allaqachon amalga oshgan bo‘lgani uchun).",
+      "re": "2010-yilda Firesheep ochiq Wi-Fi’da Facebook va Twitter sessiyalarini tutib olishni ommaga ko‘rsatgan va saytlarni HTTPS’ga o‘tishga undagan.",
+      "hi": "To‘liq HTTPS va HSTS; Secure, HttpOnly, SameSite cookie; kirishdan keyin sessiya ID’ni yangilash; qisqa sessiya muddati; qurilmaga bog‘lash",
+      "so": "Pass-the-cookie — infostealer bilan o‘g‘irlangan cookie’dan foydalanish.",
+      "L": "S"
+    }
+  ]
+}

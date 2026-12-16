@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "ai-ethics-privacy-governance",
+      "section": "fund",
+      "cat": "Jarayonlar va boshqaruv",
+      "n": "Sun’iy intellekt etikasi, qonunchiligi va ma’lumotlar konfidensialligi",
+      "ta": "AI tizimlariga yuboriladigan so‘rovlar (prompt) yo‘li, shaxsiy va korporativ ma’lumotlar konfidensialligini himoyalash mexanizmlari hamda xalqaro va milliy huquqiy tartibga solish asoslari.",
+      "qan": "Foydalanuvchi yuborgan so‘rov TLS 1.3 orqali shifrlanib bulutli GPU klasterlarida (Inference) qayta ishlanadi va AES-256 bilan himoyalanadi. Bepul tariflarda so‘rovlar modelni qayta o‘qitish (RLHF) uchun ishlatilishi mumkin; korporativ (Enterprise) va API rejimida esa Zero Data Retention (ZDR) va DPA shartnomasi asosida ma’lumotlar o‘qitishga ishlatilmaydi. Himoya birgalikdagi mas’uliyat modeli (Shared Responsibility) asosida provayderning SOC 2 / ISO 27001 standartlari va foydalanuvchining maxfiy ma’lumotlarni kiritmaslik intizomi bilan ta’minlanadi.",
+      "qay": "Korporativ AI yordamchilarini joriy etishda, davlat va bank tizimlarida LLM modellaridan foydalanishda, EU AI Act, GDPR, ISO/IEC 42001 hamda O‘zbekistonning «Shaxsga doir ma’lumotlar to‘g‘risida»gi (O‘RQ-547) qonuni talablariga rioya qilishda qo‘llaniladi.",
+      "mis": "Tashkilot xodimlari ichki moliyaviy hisobot yoki mijozlar bazasini ommaviy bepul AI chatiga yuklashi ma’lumot sizishiga olib kelishi mumkin; buning o‘rniga DPA shartnomali Enterprise API yoki lokal serverdagi (on-premise) LLM modellaridan foydalaniladi.",
+      "sv": [
+        "Nega maxfiy hujjat va parollarni bepul ommaviy AI chatlariga kiritish xavfli?",
+        "Chunki bepul tariflarda so‘rovlar tarixda saqlanishi, modelni qayta o‘qitishda ishlatilishi va Zero Data Retention (ZDR) kafolati bo‘lmasligi sababli konfidensial ma’lumotlar uchinchi shaxslar javoblarida aks etib qolishi mumkin."
+      ]
+    }
+  ]
+}

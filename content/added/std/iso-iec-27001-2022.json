@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "iso-iec-27001-2022",
+      "section": "std",
+      "cat": "Xalqaro standartlar",
+      "yr": "2022",
+      "n": "ISO/IEC 27001:2022 — Yangilangan ISMS standarti",
+      "ta": "Axborot xavfsizligini boshqarish tizimi (ISMS) uchun 2025-yil oktabrdan yagona amaldagi xalqaro sertifikatsiya standarti.",
+      "qan": "Avvalgi 2013-yilgi versiyadagi 114 ta nazorat chorasi 4 ta mavzuli blokka (Tashkiliy, Inson, Fizik, Texnologik) 93 ta nazorat sifatida birlashtirildi. 11 ta zamonaviy nazorat qo‘shildi: Threat Intelligence, Cloud Security, ICT Readiness, Data Masking, Data Leakage Prevention (DLP) va Web Filtering.",
+      "qay": "Xalqaro bozorga chiquvchi IT kompaniyalar, banklar, bulut provayderlar va davlat tashkilotlarida qo‘llaniladi.",
+      "afz": "Bulutli infratuzilma, DLP va kiberrazvedka (Threat Intelligence) kabi zamonaviy talablarni qamrab oladi.",
+      "kam": "Barcha 93 ta nazoratni hujjatlashtirish va tashqi auditorlik tekshiruvidan o‘tkazish ko‘p vaqt va resurs talab qiladi.",
+      "mis": "Kompaniya ISO/IEC 27001:2022 sertifikatini olish uchun SOC monitoringida Threat Intelligence kanallarini va chiqish trafikida DLP tizimini joriy etadi.",
+      "sv": [
+        "ISO/IEC 27001:2022 versiyasida nechta nazorat chorasi (controls) mavjud va nechta yangi nazorat qo‘shilgan?",
+        "4 ta blokda jami 93 ta nazorat chorasi mavjud, shundan 11 tasi yangi qo‘shilgan."
+      ]
+    }
+  ]
+}

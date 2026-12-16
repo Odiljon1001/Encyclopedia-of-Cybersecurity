@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "xxe-xml-external-entity",
+      "section": "atk",
+      "n": "XXE (XML External Entity)",
+      "yr": "2014",
+      "t": "Zaiflik va ekspluat",
+      "davr": "2010-yillar — hozirgacha",
+      "ta": "XML tahlilchisi tashqi obyektlarni (entity) qayta ishlashiga ruxsat berganda, hujumchi serverdagi fayllarni o‘qishi yoki ichki so‘rovlar yuborishi.",
+      "tas": "Hujumchi XML hujjatiga tashqi fayl yoki URL’ga ishora qiluvchi entity qo‘shadi. Tahlilchi uni ochib, mazmunni javobga qo‘shadi yoki xizmatga so‘rov yuboradi.",
+      "kel": "OWASP Top 10 (2017) da alohida toifa bo‘lgan, keyin «Security Misconfiguration» ga qo‘shilgan.",
+      "mua": "Hujumlar sinfi.",
+      "zai": "Eski XML tahlilchilarida DTD va tashqi entity sukut bo‘yicha yoqilgan.",
+      "mex": "XML qabul qiluvchi API yoki fayl yuklash (Office, SVG) orqali yuboriladi.",
+      "oqi": "Serverdagi fayllarni o‘qish, SSRF, xizmatni to‘xtatish.",
+      "re": "2014-yilda Facebook’dagi XXE zaifligi bug bounty dasturi orqali xabar qilingan va tuzatilgan.",
+      "hi": "DTD va tashqi entity’larni o‘chirish; zamonaviy kutubxonalarning xavfsiz sozlamalari; JSON afzal ko‘rish; yangilash",
+      "so": "SSRF bilan bog‘liq: XXE orqali ichki so‘rov yuborish mumkin.",
+      "L": "X"
+    }
+  ]
+}

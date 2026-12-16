@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "biometric-template-protection",
+      "section": "crypt",
+      "cat": "Imzo va yaxlitlik",
+      "yr": "2011",
+      "n": "Biometrik shablonlarni shifrlash (ISO/IEC 24745 va TEE)",
+      "ta": "Biometrik vektorlarni qaytarib bo‘lmaydigan va bekor qilinadigan (cancelable) ko‘rinishda shifrlash hamda apparat anklavlarida saqlash arxitekturasi.",
+      "qan": "Oddiy SHA-256 xeshlash biometriyada ishlamaydi (har skanda 1–2% shovqin bo‘ladi). Shuning uchun BioHashing (Cancelable Biometrics) va Fuzzy Extractors (BCH/Reed-Solomon kodlari) qo‘llaniladi. Shablon qurilmaning Secure Enclave / TEE chipida AES-256-GCM bilan shifrlanadi; serverga faqat ECDSA/Ed25519 imzosi uzatiladi. Server bazalarida esa Envelope Encryption (HSM) yoki gomomorf shifrlash (CKKS/BFV) ishlatiladi.",
+      "qay": "WebAuthn/Passkeys, milliy ID va biometrik pasport chiplari, bulutli AFIS/ABIS identifikatsiya tizimlarida qo‘llaniladi.",
+      "afz": "Asl biometrik rasm tiklanmaydi; shablon sizib chiqsa tokenni o‘zgartirib qayta chiqarish (revocation) mumkin; TEE ichida operatsion tizim yadrosi ham shablonga kira olmaydi.",
+      "kam": "Gomomorf shifrlash katta hisoblash resursi talab qiladi; apparat anklaviga bog‘langan shablon qurilma yo‘qolganda boshqa qurilmaga ko‘chirilmaydi.",
+      "mis": "Apple FaceID va Android BiometricPrompt shablonni faqat Secure Enclave / TrustZone ichida AES-256 bilan saqlaydi va tashqariga chiqarmaydi.",
+      "sv": [
+        "Nega biometrik ma’lumotlarni parollar kabi SHA-256 bilan xeshlab saqlab bo‘lmaydi?",
+        "Chunki biometrik skan har safar kichik farq bilan o‘qiladi, kriptografik xesh esa 1 bit o‘zgarsa ham mutlaqo boshqa natija beradi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "idor-broken-access-control",
+      "section": "atk",
+      "n": "IDOR va Broken Access Control",
+      "yr": "2021",
+      "t": "Zaiflik va ekspluat",
+      "davr": "Hozirgacha",
+      "ta": "Ilova foydalanuvchining o‘z ma’lumotlariga kirish huquqini to‘g‘ri tekshirmasligi sababli boshqa odam ma’lumotiga ID o‘zgartirish bilan kirish.",
+      "tas": "URL yoki so‘rovdagi ID (masalan, /order/1001) ni o‘zgartirib, hujumchi boshqa foydalanuvchining buyurtmasi yoki profilini ochadi, chunki server egasini tekshirmaydi.",
+      "kel": "OWASP Top 10 (2021) da «Broken Access Control» birinchi o‘rinda.",
+      "mua": "Hujumlar sinfi.",
+      "zai": "Server tomonida avtorizatsiya tekshiruvi yo‘qligi, bashorat qilinadigan ketma-ket ID’lar.",
+      "mex": "Hujumchi ID’ni ketma-ket o‘zgartirib (enumeration) ko‘p yozuvni avtomatik yuklab oladi.",
+      "oqi": "Shaxsiy ma’lumotlarning ommaviy sizishi.",
+      "re": "2021-yilda Parler platformasida ketma-ket ID’lar orqali ommaviy ma’lumotlar yuklab olingani xabar qilingan.",
+      "hi": "Har bir so‘rovda server tomonida egalikni tekshirish; tasodifiy (UUID) ID’lar; eng kam imtiyoz; avtomatlashtirilgan so‘rovlarni cheklash; avtorizatsiya testlari",
+      "so": "Autentifikatsiya «kim siz?», avtorizatsiya «nima qilishga haqqingiz bor?» savoliga javob beradi.",
+      "L": "I"
+    }
+  ]
+}

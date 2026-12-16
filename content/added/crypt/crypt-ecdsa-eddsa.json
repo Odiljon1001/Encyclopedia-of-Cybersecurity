@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "crypt-ecdsa-eddsa",
+      "section": "crypt",
+      "cat": "Imzo va yaxlitlik",
+      "n": "ECDSA va EdDSA (Ed25519) imzolari",
+      "yr": "1992–2011",
+      "ta": "Elliptik egri chiziqlarga asoslangan raqamli imzo algoritmlari. Ed25519 tez, kalitlari qisqa va tasodifiy son xatolariga chidamli.",
+      "odd": "Qisqa, lekin juda kuchli imzo: RSA’ning 3072 bitli imzosi o‘rniga 256 bitli kalit yetadi.",
+      "kim": "ECDSA — NIST/ANSI; Ed25519 — Daniel J. Bernstein va hammualliflar (2011)",
+      "qan": "Imzolovchi maxfiy kalit bilan xabar xeshiga imzo qo‘yadi, tekshiruvchi ochiq kalit bilan tekshiradi. ECDSA har imzoda yaxshi tasodifiy son talab qiladi; Ed25519 uni determinlangan usulda hosil qiladi.",
+      "qay": "TLS sertifikatlari, SSH kalitlari, kriptovalyutalar, Signal.",
+      "afz": "Kichik kalit va imzo; yuqori tezlik.",
+      "kam": "Kvant kompyuterlari uchun zaif (Shor algoritmi); ECDSA’da tasodifiy son xatosi maxfiy kalitni oshkor qiladi.",
+      "mis": "«ssh-keygen -t ed25519» zamonaviy SSH kalit yaratish buyrug‘i.",
+      "sv": [
+        "Ed25519 ECDSA’dan qaysi afzalligi bilan ajralib turadi?",
+        "U har imzo uchun tasodifiy son talab qilmaydi (determinlangan), shuning uchun tasodifiy son xatosidan kelib chiqadigan kalit sizishidan himoyalangan."
+      ]
+    }
+  ]
+}

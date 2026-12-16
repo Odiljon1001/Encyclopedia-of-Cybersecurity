@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "mfa-fatigue",
+      "section": "atk",
+      "n": "MFA Fatigue (Push Bombing)",
+      "yr": "2022",
+      "t": "Moliyaviy kiberjinoyat",
+      "davr": "2022 — hozirgacha",
+      "ta": "Hujumchi buzilgan parol bilan ketma-ket MFA tasdiqlash so‘rovlarini yuborib, foydalanuvchi charchab yoki adashib tasdiqlashini kutadi.",
+      "tas": "Parol o‘g‘irlangach, MFA bosqichi qoladi. Hujumchi tunda yoki ko‘p marta push-bildirish yuboradi va ba’zan «IT xodimi» sifatida tasdiqlashni so‘raydi.",
+      "kel": "Push-bildirishnomali MFA keng tarqalgach paydo bo‘lgan.",
+      "mua": "Lapsus$ va boshqa guruhlar.",
+      "zai": "Oddiy «Tasdiqlash» tugmasi, raqam moslashtirmaslik.",
+      "mex": "Foydalanuvchi tinchlanish uchun yoki xato bilan «Approve» ni bosadi.",
+      "oqi": "MFA chetlab o‘tilib, akkaunt egallanadi.",
+      "re": "2022-yilda Uber va Cisco’ga qarshi hujumlarda MFA charchoq usuli ishlatilgani xabar qilingan.",
+      "hi": "Raqam moslashtirish (number matching); FIDO2/passkey; urinishlar sonini cheklash; shubhali so‘rov haqida xodimni o‘qitish; xavfsizlik xizmatiga xabar berish tartibi",
+      "so": "Phishing-chidamli MFA (FIDO2) bu hujumdan himoya qiladi.",
+      "L": "M"
+    }
+  ]
+}

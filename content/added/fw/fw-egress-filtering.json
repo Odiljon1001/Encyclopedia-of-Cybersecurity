@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fw-egress-filtering",
+      "section": "fw",
+      "cat": "Amaliyot va sozlash",
+      "n": "Egress filtering — chiquvchi trafikni cheklash",
+      "yr": "2000-yillar",
+      "ta": "Ichki tarmoqdan tashqariga ketayotgan trafikni ham tekshirish va faqat kerakligini ruxsat etish. Zararli dasturning hujumchi serveriga ulanishini to‘xtatadi.",
+      "odd": "Binodan chiqish eshigini ham nazorat qilish: faqat kirishni emas.",
+      "kim": "Tarmoq xavfsizligi amaliyoti (CIS Controls, NIST tavsiyalari)",
+      "qan": "Firewall qoidalarida ichkaridan tashqariga ruxsat faqat kerakli portlar va manzillarga beriladi (masalan, 80/443, korporativ DNS). Qolganlari bloklanadi va loglanadi.",
+      "qay": "Korporativ chegara firewalllari, serverlar, ishlab chiqarish tarmoqlari.",
+      "afz": "Zararli dastur C2 aloqasi va ma’lumot sizishi to‘xtatiladi.",
+      "kam": "Qoidalarni saqlash va foydalanuvchi ehtiyojlarini hisobga olish murakkab; HTTPS ichida yashirilgan trafikni tekshirish uchun qo‘shimcha vosita kerak.",
+      "mis": "Server faqat yangilanish serveriga chiqa oladi; boshqa chiqish bloklanadi, zararli dastur esa tashqariga bog‘lana olmaydi.",
+      "sv": [
+        "Egress filtering nimadan himoya qiladi?",
+        "Zararli dasturning tashqi serverga ulanishi (C2) va ma’lumot sizishidan."
+      ],
+      "qat": "L3–L7"
+    }
+  ]
+}

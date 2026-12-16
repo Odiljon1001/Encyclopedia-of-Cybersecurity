@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fw-transparent-bridge",
+      "section": "fw",
+      "cat": "Joylashuvi va arxitektura",
+      "n": "Transparent (bridge) rejimidagi firewall",
+      "yr": "1990-yillar",
+      "ta": "L2 darajada «ko‘prik» sifatida o‘rnatiladigan firewall: IP-manzillarni o‘zgartirmasdan trafikni tekshiradi, shuning uchun tarmoq tuzilishini o‘zgartirish shart emas.",
+      "odd": "Yo‘l o‘rtasidagi ko‘rinmas qo‘riqlash posti: yo‘lni o‘zgartirmaydi, lekin o‘tuvchilarni tekshiradi.",
+      "kim": "Firewall ishlab chiqaruvchilarning standart ishlash rejimi",
+      "qan": "Firewall ikki interfeys orasida L2 ko‘prik bo‘lib ishlaydi, o‘zi IP-manzilga ega bo‘lmasligi ham mumkin. Qoidalar ko‘prik orqali o‘tayotgan paketlarga qo‘llanadi.",
+      "qay": "Mavjud tarmoqqa tez qo‘shish kerak bo‘lgan joylar; yashirin (stealth) himoya.",
+      "afz": "Router sozlamasini o‘zgartirmasdan o‘rnatiladi; hujumchiga kam ko‘rinadi.",
+      "kam": "NAT va marshrutlash vazifalarini bajarmaydi; ba’zi qo‘shimcha funksiyalar cheklangan.",
+      "mis": "Mavjud tarmoq oldiga bridge rejimida firewall qo‘yilib, IP o‘zgartirilmaydi.",
+      "sv": [
+        "Transparent firewall qanday ishlaydi?",
+        "U L2 ko‘prik sifatida trafikni IP-manzillarni o‘zgartirmasdan tekshiradi."
+      ],
+      "qat": "L2–L4"
+    }
+  ]
+}

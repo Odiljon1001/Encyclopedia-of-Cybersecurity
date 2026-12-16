@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "wireguard-masque-vpn",
+      "section": "proto",
+      "cat": "Xavfsizlik va masofaviy kirish",
+      "yr": "2022",
+      "n": "WireGuard va MASQUE (RFC 9298) tarmoq tunnellari",
+      "ta": "Eski IPsec va OpenVPN o‘rnini egallayotgan yuqori tezlikdagi kriptografik VPN protokoli (WireGuard) hamda HTTP/3 ustidan proksi-tunnel protokoli (MASQUE).",
+      "qan": "WireGuard Linux yadrosida ~4000 qator kod bilan ChaCha20-Poly1305, Curve25519 va BLAKE2s algoritmlaridan foydalanib, har bir tugunni ochiq kalit (Cryptokey Routing) bilan bog‘laydi. MASQUE esa HTTP/3 (QUIC) ichida IP va UDP paketlarni proksi qilish imkonini beradi.",
+      "qay": "Bulutli infratuzilmalar, Tailscale/NetBird mesh-tarmoqlari, Apple iCloud Private Relay va Zero Trust shlyuzlarida qo‘llaniladi.",
+      "afz": "WireGuard soniyaning ulushida ulanadi va tinch holatda hech qanday paket yubormaydi (port skanerlashga ko‘rinmaydi); MASQUE esa qat’iy firewallardan o‘ta oladi.",
+      "kam": "Standart WireGuard statik ichki IP tayinlashni talab qiladi (korporativ boshqaruv uchun Tailscale/NetBird kabi boshqaruv qatlami kerak).",
+      "mis": "Ikki bulutli server (AWS va lokal Data Center) o‘rtasida IPsec o‘rniga WireGuard tuneli o‘rnatilganda tarmoq o‘tkazuvchanligi 2–3 barobar oshadi.",
+      "sv": [
+        "Nega WireGuard protokoli tashqi port skanerlariga ko‘rinmaydi (stealth)?",
+        "Chunki u autentifikatsiya qilinmagan yoki noto‘g‘ri kalitli paketlarga umuman javob qaytarmaydi."
+      ],
+      "odd": "VPN — ikki kompyuter orasidagi yopiq quvur: ichidagi hamma narsa shifrlangan. WireGuard shu quvurni juda sodda va tez quradi, noto‘g‘ri kalit bilan kelganga esa umuman javob bermaydi."
+    }
+  ]
+}

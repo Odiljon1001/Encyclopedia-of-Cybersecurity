@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "add": [
+    {
+      "id": "fw-anti-ddos-rate-limit",
+      "section": "fw",
+      "cat": "Amaliyot va sozlash",
+      "n": "Anti-DDoS va Rate Limiting",
+      "yr": "2000-yillar",
+      "ta": "Firewall yoki tarmoq chegarasida so‘rovlar tezligini cheklash va hajmiy hujumlarni filtrlash. Server resursi qonuniy foydalanuvchilar uchun saqlanadi.",
+      "odd": "Do‘kon kirishida navbat: bir vaqtda faqat belgilangan miqdorda odam kiradi.",
+      "kim": "Firewall, WAF va CDN/anti-DDoS xizmatlari",
+      "qan": "Bir IP’dan sekundiga so‘rovlar soni yoki yarim ochiq ulanishlar cheklanadi (rate limit, SYN cookies). Katta hajmdagi hujumlar provayder yoki bulut «tozalash markazi»ga yo‘naltiriladi.",
+      "qay": "Veb-saytlar, API, o‘yin va to‘lov xizmatlari.",
+      "afz": "Hujum paytida xizmat ishlashda qoladi.",
+      "kam": "Katta hajmli hujumlar lokal firewall’ni to‘ldirib yuboradi; faqat provayder yoki bulut himoyasi yordam beradi.",
+      "mis": "Login sahifasiga bir IP’dan daqiqasiga 5 tadan ortiq urinish bloklanadi.",
+      "sv": [
+        "Rate limiting nimadan himoya qiladi?",
+        "So‘rovlar tezligini cheklab, brute force va ayrim DDoS hujumlaridan himoya qiladi."
+      ],
+      "qat": "L3–L7"
+    }
+  ]
+}
