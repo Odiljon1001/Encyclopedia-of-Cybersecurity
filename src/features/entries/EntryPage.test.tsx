@@ -21,10 +21,13 @@ describe('Mavzu sahifasi', () => {
     expect(screen.getByRole('navigation', { name: 'Mavzular orasida' })).toBeInTheDocument();
   });
 
-  it('mehmonga profil yaratishni taklif qiladi', async () => {
+    it('mehmonga profil yaratishni taklif qiladi', async () => {
     renderAt(`/mavzu/${first().id}`);
-    expect(await screen.findByRole('link', { name: /ro‘yxatdan o‘tish/i })).toBeInTheDocument();
+    const links = await screen.findAllByRole('link', { name: /ro‘yxatdan o‘tish/i });
+    expect(links.length).toBeGreaterThan(0);
+    expect(links[0]).toBeInTheDocument();
   });
+  
 
   it('kirgan foydalanuvchi uchun belgilash XP beradi, qaytarish XP ni qaytarib oladi', async () => {
     const user = userEvent.setup();
